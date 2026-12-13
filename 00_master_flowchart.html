@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>00｜組織學整體切片判讀流程圖 (Master Flowchart)</title>
+  <link rel="stylesheet" href="assets/histo_core.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand-block">
+          <span class="chapter-tag">00｜FLOWCHART</span>
+          <div>
+            <h1>組織學整體切片判讀流程圖（Master Decision Tree）</h1>
+            <div class="sub">看到一張未知 H&amp;E 切片時，如何從 4x 低倍 → 40x 高倍 10 秒鎖定器官與組織名稱</div>
+          </div>
+        </div>
+        <div class="tool-actions">
+          <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
+          <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+        </div>
+      </div>
+
+      <div class="nav-search-row">
+        <nav class="tab-nav">
+          <button type="button" class="tab-btn active" data-tab="tree">🗺️ 4 步互動判讀樹</button>
+          <button type="button" class="tab-btn" data-tab="pk">⚔️ 跨章易混淆切片 PK 總表</button>
+          <button type="button" class="tab-btn" data-tab="exam">⌨️ 實驗考作答與破題 SOP</button>
+        </nav>
+        <div class="page-search-wrap">
+          <input type="text" class="page-search-input" placeholder="🔍 篩選本頁判讀線索或 PK 項目..." />
+          <span class="search-cnt"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- TAB 1: INTERACTIVE SVG MASTER FLOWCHART -->
+    <section id="tab-tree" class="tab-panel active">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🧭 全局破題口訣：「先低倍定架構（表面／管腔／實質／囊泡）→ 再高倍看上皮與細胞核 → 最後用附屬地標做雙重驗證」</div>
+        <p>點擊下方流程圖任一節點，右側檢視卡會立即顯示低倍／高倍判讀特徵、容易誤認的陷阱，並可直接跳轉已上線的章節複習！</p>
+      </div>
+
+      <div class="svg-split">
+        <div class="svg-stage">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+            <strong style="font-size:0.95rem;">未知 H&amp;E 切片 4 步決策樹（點擊任一節點查看破題線索）</strong>
+            <div style="display:flex;gap:8px;font-size:11.5px;color:var(--text-sub);flex-wrap:wrap;">
+              <span>🔵 起點</span>
+              <span>🟠 表面分層（皮膚）</span>
+              <span>🟢 管腔與小球（泌尿）</span>
+              <span>🟣 管腔與囊泡（生殖／內分泌）</span>
+            </div>
+          </div>
+
+          <svg id="master-flow-svg" class="histo-svg" viewBox="0 0 840 610" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="組織學整體切片判讀流程圖">
+            <defs>
+              <marker id="arr-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker>
+              <marker id="arr-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b"/></marker>
+              <marker id="arr-e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#10b981"/></marker>
+              <marker id="arr-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/></marker>
+            </defs>
+
+            <!-- Connectors from Root -->
+            <path d="M 420 76 L 420 100 L 115 100 L 115 126" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-a)"/>
+            <path d="M 420 76 L 420 100 L 320 100 L 320 126" fill="none" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+            <path d="M 420 76 L 420 100 L 525 100 L 525 126" fill="none" stroke="#a855f7" stroke-width="2" marker-end="url(#arr-v)"/>
+            <path d="M 420 76 L 420 100 L 725 100 L 725 126" fill="none" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr-c)"/>
+
+            <!-- Branch 1: Surface / Skin -->
+            <line x1="115" y1="196" x2="115" y2="232" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-a)"/>
+            <line x1="115" y1="302" x2="115" y2="338" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-a)"/>
+            <line x1="115" y1="408" x2="115" y2="446" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-a)"/>
+
+            <!-- Branch 2: Kidney & Urinary Tract -->
+            <line x1="320" y1="196" x2="320" y2="232" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+            <line x1="320" y1="302" x2="320" y2="338" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+            <line x1="320" y1="408" x2="320" y2="446" stroke="#10b981" stroke-width="2" marker-end="url(#arr-e)"/>
+
+            <!-- Branch 3: Reproductive -->
+            <line x1="525" y1="196" x2="525" y2="232" stroke="#a855f7" stroke-width="2" marker-end="url(#arr-v)"/>
+            <line x1="525" y1="302" x2="525" y2="338" stroke="#a855f7" stroke-width="2" marker-end="url(#arr-v)"/>
+            <line x1="525" y1="408" x2="525" y2="446" stroke="#a855f7" stroke-width="2" marker-end="url(#arr-v)"/>
+
+            <!-- Branch 4: Endocrine -->
+            <line x1="725" y1="196" x2="725" y2="232" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr-c)"/>
+            <line x1="725" y1="302" x2="725" y2="338" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr-c)"/>
+            <line x1="725" y1="408" x2="725" y2="446" stroke="#38bdf8" stroke-width="2" marker-end="url(#arr-c)"/>
+
+            <!-- ROOT -->
+            <g class="svg-node selected" data-node="root">
+              <rect class="node-ring" x="236" y="10" width="368" height="68" rx="14" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="240" y="14" width="360" height="60" rx="11" fill="#0d1b2a" stroke="#38bdf8" stroke-width="1.8"/>
+              <text x="420" y="37" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">STEP 1｜4x 低倍鏡全域掃描</text>
+              <text class="svg-title-txt" x="420" y="58" text-anchor="middle" fill="#f8fafc" font-size="13.5" font-weight="800">這張切片的主要架構屬於哪一型？</text>
+            </g>
+
+            <!-- COLUMN 1: SKIN (AMBER) -->
+            <g class="svg-node" data-node="c1_top">
+              <rect class="node-ring" x="18" y="126" width="194" height="72" rx="12" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+              <rect class="node-bg" x="22" y="130" width="186" height="64" rx="10" fill="#1e160a" stroke="#f59e0b" stroke-width="1.6"/>
+              <text x="115" y="152" text-anchor="middle" fill="#f59e0b" font-size="11.5" font-weight="800">A｜單側自由表面覆蓋</text>
+              <text class="svg-title-txt" x="115" y="172" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">複層扁平角質化上皮</text>
+              <text x="115" y="186" text-anchor="middle" fill="#94a3b8" font-size="10.5">→ 鎖定皮膚系統 (Skin)</text>
+            </g>
+            <g class="svg-node" data-node="skin_thick">
+              <rect class="node-ring" x="18" y="232" width="194" height="72" rx="12" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+              <rect class="node-bg" x="22" y="236" width="186" height="64" rx="10" fill="#1e160a" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="115" y="257" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="800">極厚角質層＋透明層</text>
+              <text class="svg-title-txt" x="115" y="276" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">厚皮 Thick Skin（手掌）</text>
+              <text x="115" y="291" text-anchor="middle" fill="#94a3b8" font-size="10">無毛囊／無皮脂腺／有汗腺</text>
+            </g>
+            <g class="svg-node" data-node="skin_thin">
+              <rect class="node-ring" x="18" y="338" width="194" height="72" rx="12" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+              <rect class="node-bg" x="22" y="342" width="186" height="64" rx="10" fill="#1e160a" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="115" y="363" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="800">薄角質＋毛囊＋皮脂腺</text>
+              <text class="svg-title-txt" x="115" y="382" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">薄皮 Thin Skin（頭皮/體表）</text>
+              <text x="115" y="397" text-anchor="middle" fill="#94a3b8" font-size="10">無透明層／見豎毛肌</text>
+            </g>
+            <g class="svg-node" data-node="skin_special">
+              <rect class="node-ring" x="18" y="446" width="194" height="72" rx="12" fill="none" stroke="#f59e0b" stroke-width="2.5"/>
+              <rect class="node-bg" x="22" y="450" width="186" height="64" rx="10" fill="#1e160a" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="115" y="471" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="800">深部特殊地標辨認</text>
+              <text class="svg-title-txt" x="115" y="490" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">大小汗腺・Meissner/Pacinian</text>
+              <text x="115" y="505" text-anchor="middle" fill="#94a3b8" font-size="10">腋窩見大管腔頂漿汗腺</text>
+            </g>
+
+            <!-- COLUMN 2: URINARY (EMERALD) -->
+            <g class="svg-node" data-node="c2_top">
+              <rect class="node-ring" x="223" y="126" width="194" height="72" rx="12" fill="none" stroke="#10b981" stroke-width="2.5"/>
+              <rect class="node-bg" x="227" y="130" width="186" height="64" rx="10" fill="#081e18" stroke="#10b981" stroke-width="1.6"/>
+              <text x="320" y="152" text-anchor="middle" fill="#10b981" font-size="11.5" font-weight="800">B｜球狀小體或星形移形上皮</text>
+              <text class="svg-title-txt" x="320" y="172" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">腎小體／滿滿小管／尿道</text>
+              <text x="320" y="186" text-anchor="middle" fill="#94a3b8" font-size="10.5">→ 鎖定泌尿系統 (Urinary)</text>
+            </g>
+            <g class="svg-node" data-node="uri_cortex">
+              <rect class="node-ring" x="223" y="232" width="194" height="72" rx="12" fill="none" stroke="#10b981" stroke-width="2.5"/>
+              <rect class="node-bg" x="227" y="236" width="186" height="64" rx="10" fill="#081e18" stroke="#10b981" stroke-width="1.5"/>
+              <text x="320" y="257" text-anchor="middle" fill="#34d399" font-size="11" font-weight="800">見圓形腎小體（白環包球）</text>
+              <text class="svg-title-txt" x="320" y="276" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">腎皮質 Cortex＋JGA</text>
+              <text x="320" y="291" text-anchor="middle" fill="#94a3b8" font-size="10">辨別 PCT(毛毛紅) vs DCT(亮)</text>
+            </g>
+            <g class="svg-node" data-node="uri_medulla">
+              <rect class="node-ring" x="223" y="338" width="194" height="72" rx="12" fill="none" stroke="#10b981" stroke-width="2.5"/>
+              <rect class="node-bg" x="227" y="342" width="186" height="64" rx="10" fill="#081e18" stroke="#10b981" stroke-width="1.5"/>
+              <text x="320" y="363" text-anchor="middle" fill="#34d399" font-size="11" font-weight="800">無腎小體・平行直管陣列</text>
+              <text class="svg-title-txt" x="320" y="382" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">腎髓質 Medulla</text>
+              <text x="320" y="397" text-anchor="middle" fill="#94a3b8" font-size="10">集尿管(界線清)／細段／直血管</text>
+            </g>
+            <g class="svg-node" data-node="uri_tract">
+              <rect class="node-ring" x="223" y="446" width="194" height="72" rx="12" fill="none" stroke="#10b981" stroke-width="2.5"/>
+              <rect class="node-bg" x="227" y="450" width="186" height="64" rx="10" fill="#081e18" stroke="#10b981" stroke-width="1.5"/>
+              <text x="320" y="471" text-anchor="middle" fill="#34d399" font-size="11" font-weight="800">圓頂傘狀細胞 (Urothelium)</text>
+              <text class="svg-title-txt" x="320" y="490" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">輸尿管・膀胱・尿道</text>
+              <text x="320" y="505" text-anchor="middle" fill="#94a3b8" font-size="10">星狀管腔(輸尿管) vs 厚肌層(膀胱)</text>
+            </g>
+
+            <!-- COLUMN 3: REPRO (VIOLET) -->
+            <g class="svg-node" data-node="c3_top">
+              <rect class="node-ring" x="428" y="126" width="194" height="72" rx="12" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+              <rect class="node-bg" x="432" y="130" width="186" height="64" rx="10" fill="#190e26" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="525" y="152" text-anchor="middle" fill="#c084fc" font-size="11.5" font-weight="800">C｜特殊生精管・濾泡・複雜褶皺</text>
+              <text class="svg-title-txt" x="525" y="172" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">男女生殖系統</text>
+              <text x="525" y="186" text-anchor="middle" fill="#94a3b8" font-size="10.5">→ 已上線！點選可跳轉</text>
+            </g>
+            <g class="svg-node" data-node="repro_male">
+              <rect class="node-ring" x="428" y="232" width="194" height="72" rx="12" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+              <rect class="node-bg" x="432" y="236" width="186" height="64" rx="10" fill="#190e26" stroke="#a855f7" stroke-width="1.5"/>
+              <text x="525" y="257" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="800">精子尾巴／靜纖毛／星形厚肌</text>
+              <text class="svg-title-txt" x="525" y="276" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">睪丸・副睪・輸精管</text>
+              <text x="525" y="291" text-anchor="middle" fill="#94a3b8" font-size="10">副睪平滑齊整 vs 輸出小管鋸齒</text>
+            </g>
+            <g class="svg-node" data-node="repro_glands">
+              <rect class="node-ring" x="428" y="338" width="194" height="72" rx="12" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+              <rect class="node-bg" x="432" y="342" width="186" height="64" rx="10" fill="#190e26" stroke="#a855f7" stroke-width="1.5"/>
+              <text x="525" y="363" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="800">澱粉樣小體 vs 蜂巢迷宮褶皺</text>
+              <text class="svg-title-txt" x="525" y="382" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">攝護腺 vs 儲精囊</text>
+              <text x="525" y="397" text-anchor="middle" fill="#94a3b8" font-size="10">Corpora amylacea 必考地標</text>
+            </g>
+            <g class="svg-node" data-node="repro_female">
+              <rect class="node-ring" x="428" y="446" width="194" height="72" rx="12" fill="none" stroke="#a855f7" stroke-width="2.5"/>
+              <rect class="node-bg" x="432" y="450" width="186" height="64" rx="10" fill="#190e26" stroke="#a855f7" stroke-width="1.5"/>
+              <text x="525" y="471" text-anchor="middle" fill="#c084fc" font-size="11" font-weight="800">卵泡分期／子宮內膜／輸卵管</text>
+              <text class="svg-title-txt" x="525" y="490" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">卵巢・子宮・輸卵管・乳腺</text>
+              <text x="525" y="505" text-anchor="middle" fill="#94a3b8" font-size="10">增生期直管 vs 分泌期鋸齒</text>
+            </g>
+
+            <!-- COLUMN 4: ENDOCRINE (CYAN) -->
+            <g class="svg-node" data-node="c4_top">
+              <rect class="node-ring" x="633" y="126" width="190" height="72" rx="12" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+              <rect class="node-bg" x="637" y="130" width="182" height="64" rx="10" fill="#0c1b2c" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="728" y="152" text-anchor="middle" fill="#38bdf8" font-size="11.5" font-weight="800">D｜無排泄管・實心索狀或膠體</text>
+              <text class="svg-title-txt" x="728" y="172" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">內分泌腺體</text>
+              <text x="728" y="186" text-anchor="middle" fill="#94a3b8" font-size="10.5">→ 已上線！點選可跳轉</text>
+            </g>
+            <g class="svg-node" data-node="endo_thyroid">
+              <rect class="node-ring" x="633" y="232" width="190" height="72" rx="12" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+              <rect class="node-bg" x="637" y="236" width="182" height="64" rx="10" fill="#0c1b2c" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="728" y="257" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">粉紅均質膠體大濾泡</text>
+              <text class="svg-title-txt" x="728" y="276" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">甲狀腺 &amp; 副甲狀腺</text>
+              <text x="728" y="291" text-anchor="middle" fill="#94a3b8" font-size="10">主細胞＋嗜酸細胞＋脂肪</text>
+            </g>
+            <g class="svg-node" data-node="endo_adrenal">
+              <rect class="node-ring" x="633" y="338" width="190" height="72" rx="12" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+              <rect class="node-bg" x="637" y="342" width="182" height="64" rx="10" fill="#0c1b2c" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="728" y="363" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">三層皮質（GFR）＋中心髓質</text>
+              <text class="svg-title-txt" x="728" y="382" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">腎上腺 Adrenal Gland</text>
+              <text x="728" y="397" text-anchor="middle" fill="#94a3b8" font-size="10">束狀帶海綿細胞(脂質滴)</text>
+            </g>
+            <g class="svg-node" data-node="endo_pit">
+              <rect class="node-ring" x="633" y="446" width="190" height="72" rx="12" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+              <rect class="node-bg" x="637" y="450" width="182" height="64" rx="10" fill="#0c1b2c" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="728" y="471" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="800">紅藍白三色 vs 神經纖維＋赫氏體</text>
+              <text class="svg-title-txt" x="728" y="490" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">腦垂體・松果體・胰島</text>
+              <text x="728" y="505" text-anchor="middle" fill="#94a3b8" font-size="10">松果體見腦砂 Brain sand</text>
+            </g>
+
+            <!-- BOTTOM BANNER INSIDE SVG -->
+            <rect x="22" y="540" width="796" height="52" rx="10" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.35)" stroke-dasharray="5 4"/>
+            <text x="420" y="562" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">STEP 4｜黃金雙重驗證（Double-Check）</text>
+            <text x="420" y="581" text-anchor="middle" fill="#94a3b8" font-size="11.5">切勿只憑單一細胞亂猜！請同時核對「上皮類型 ＋ 管壁肌層排列 ＋ 特有包涵體／附屬結構」，再輸入正確英文拼字。</text>
+          </svg>
+        </div>
+
+        <aside class="inspector-card" id="flow-inspector" aria-live="polite"></aside>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span>🧭 其他系統快速導覽（全學期 06–11 章直達）</span><span class="badge b-emerald">已全數整合 76 題考題考點</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn btn-cyan" data-histo-nav="exam3_extra/06">🫁 06 呼吸系統（聲帶/細支氣管/Type II）</button>
+          <button type="button" class="btn btn-cyan" data-histo-nav="exam3_extra/07">👁️ 07 眼與耳（角膜輪部/視網膜/耳蝸毛細胞）</button>
+          <button type="button" class="btn btn-emerald" data-histo-nav="midterm_organs/08">🍽️ 08 消化道（胃/Brunner/Peyer's/Auerbach）</button>
+          <button type="button" class="btn btn-amber" data-histo-nav="midterm_organs/09">🧫 09 肝膽胰（肝腺泡/Kupffer/Ito/泡心細胞）</button>
+          <button type="button" class="btn btn-rose" data-histo-nav="midterm_organs/10">🩸 10 循環與淋巴免疫（HEV/胸腺/FDC/大靜脈）</button>
+          <button type="button" class="btn" data-histo-nav="midterm_organs/11">⚡ 11 四大基本組織與神經（Schwann/小腦/髓鞘）</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CROSS-CHAPTER CONFUSABLE PK TABLE -->
+    <section id="tab-pk" class="tab-panel">
+      <div class="card">
+        <div class="card-title">
+          <span>⚔️ 全考區最常搞混的「雙胞胎切片」一秒 PK 總表</span>
+          <span class="badge b-rose">開啟上方「背誦遮罩」即可當盲測題庫</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>容易搞混的組合</th>
+                <th>A 側必殺特徵</th>
+                <th>B 側必殺特徵</th>
+                <th>一秒區分關鍵</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-searchable>
+                <td><strong>厚皮 Thick Skin</strong><br/>vs.<br/><strong>薄皮 Thin Skin</strong></td>
+                <td><span class="recall">超厚 Stratum corneum＋有 Stratum lucidum；完全無毛囊與皮脂腺</span></td>
+                <td><span class="recall">無 Stratum lucidum；真皮可見毛囊、皮脂腺與豎毛肌</span></td>
+                <td>先找「透明層」與「毛囊／皮脂腺」</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>小汗腺 Eccrine</strong><br/>vs.<br/><strong>大汗腺 Apocrine</strong></td>
+                <td><span class="recall">管腔窄小；分泌部淺亮（clear/dark cells）配深染兩層立方導管</span></td>
+                <td><span class="recall">管腔極寬大、常見粉紅分泌物與頂端出芽（apical blebs）</span></td>
+                <td>看管腔大小＋出芽現象（腋窩切片常同時出現！）</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>近曲小管 PCT</strong><br/>vs.<br/><strong>遠曲小管 DCT</strong></td>
+                <td><span class="recall">強嗜酸性（較紅）、明顯刷狀緣使管腔毛糙狹小、單一橫切核較少</span></td>
+                <td><span class="recall">染色較淡、無刷狀緣、管腔乾淨寬敞、單一橫切細胞核較多</span></td>
+                <td>紅毛糙（PCT）vs 淡乾淨（DCT）</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>亨利氏環細段 Thin Limb</strong><br/>vs.<br/><strong>直血管 Vasa Recta</strong></td>
+                <td><span class="recall">單層扁平上皮，管壁略厚、細胞核較圓突出管腔，內無紅血球</span></td>
+                <td><span class="recall">極薄內皮細胞，管腔內常直接看到粉紅無核的紅血球（RBC）</span></td>
+                <td>找管腔內有無紅血球＋管壁厚度</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>輸尿管 Ureter</strong><br/>vs.<br/><strong>輸精管 Ductus Deferens</strong></td>
+                <td><span class="recall">移形上皮（Urothelium，傘狀細胞）；肌層較薄（上段內縱外環）</span></td>
+                <td><span class="recall">偽複層柱狀＋靜纖毛；極厚三層平滑肌（內縱、中環、外縱）</span></td>
+                <td>看上皮有無靜纖毛＋肌層厚度誇張程度</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>輸尿管 Ureter</strong><br/>vs.<br/><strong>膀胱 Urinary Bladder</strong></td>
+                <td><span class="recall">整圈星狀折疊小管腔，平滑肌分層相對整齊</span></td>
+                <td><span class="recall">視野僅見單側弧形壁、極厚交織難分層的逼尿肌（Detrusor）</span></td>
+                <td>低倍能否一次看完整個圓管截面</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>攝護腺 Prostate</strong><br/>vs.<br/><strong>儲精囊 Seminal Vesicle</strong></td>
+                <td><span class="recall">管腔內可見同心圓粉紅澱粉樣小體（Corpora amylacea），間質富含平滑肌</span></td>
+                <td><span class="recall">黏膜極度複雜分枝如蜂巢迷宮，無澱粉樣小體</span></td>
+                <td>找澱粉樣小體＋纖維肌性間質比例</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>甲狀腺 Thyroid</strong><br/>vs.<br/><strong>泌乳期乳腺</strong></td>
+                <td><span class="recall">圓形濾泡充滿均質粉紅膠體（Colloid），無導管系統</span></td>
+                <td><span class="recall">肺泡狀腺泡含脂肪滴空泡，可見小葉間結締組織與排泄導管</span></td>
+                <td>有無排泄導管＋腔內是否為均質膠體</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: EXAM SOP -->
+    <section id="tab-exam" class="tab-panel">
+      <div class="grid-2">
+        <div class="info-box" data-searchable>
+          <h4>🎯 電腦實驗考（E-learning）4 大保命規則</h4>
+          <ul>
+            <li><strong>英文拼字零容錯：</strong>拼錯一個字母（例如把 <code>granulosum</code> 打成 <code>granulsum</code>、<code>juxtaglomerular</code> 少打 <code>a</code>）整題不給分，請務必使用每章第 4 分頁的「拼字測驗」反覆手打！</li>
+            <li><strong>考圖不限上課玻片：</strong>不要硬背某張圖的「顏色偏紫或偏紅」，不同染色批次顏色會變，要認的是<strong>構造幾何形狀與空間相對位置</strong>。</li>
+            <li><strong>看清題幹問「構造」還是「器官」：</strong>例如指在腎小體旁的緻密斑，問構造答 <code>Macula densa</code>，問器官答 <code>Kidney</code>，問分區答 <code>Renal cortex</code>。</li>
+            <li><strong>複數與單數習慣：</strong>常見專有名詞（如 <code>Podocyte</code>、<code>Stratum lucidum</code>、<code>Transitional epithelium</code>）記住標準單數與教材慣用寫法。</li>
+          </ul>
+        </div>
+        <div class="info-box" data-searchable>
+          <h4>⚡ 本站高效刷題順序建議</h4>
+          <ul>
+            <li><strong>第 1 輪（建立視覺框架）：</strong>先點開各章第 1 分頁的「互動 SVG 結構圖」，把每層由淺到深或血流／濾液動線在腦中排整齊。</li>
+            <li><strong>第 2 輪（真實切片對照）：</strong>切到第 2 分頁「真實切片圖庫」，點大圖看細節，並點「🔬 虛擬顯微鏡」實際拉近拉遠練手感。</li>
+            <li><strong>第 3 輪（遮罩＋PK 排雷）：</strong>按右上角「👁️ 背誦遮罩」掃過第 3 分頁的易混淆比較表。</li>
+            <li><strong>第 4 輪（手打英文拼字）：</strong>進第 4 分頁把所有高頻名詞打到 100% 全對，再用「🎯 只練錯題」清空弱點！</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/histo_core.js"></script>
+  <script>
+    const FLOW_DATA = {
+      root: {
+        tag: 'STEP 1｜全局起點',
+        badgeClass: 'b-cyan',
+        title: '4x 低倍鏡先定大方向',
+        en: 'Low-Power Pattern Recognition',
+        clues: '拿到未知切片先別急著放大！先在 4x 確認：① 有沒有單側自由表面（皮膚、消化道、膀胱壁）？② 有沒有整圈管腔（輸尿管、輸精管、血管）？③ 是實質器官充滿小管與小球（腎臟）？④ 還是無排泄管的內分泌實質／濾泡？',
+        trap: '最常見失誤：一上來只盯著一小塊上皮猜，結果把厚皮跟食道、把輸尿管跟輸精管搞混。永遠先看周圍間質、肌層與附屬構造！'
+      },
+      c1_top: {
+        tag: 'BRANCH A｜皮膚系統',
+        badgeClass: 'b-amber',
+        title: '單側自由表面：角質化複層扁平上皮',
+        en: 'Keratinized Stratified Squamous Epithelium',
+        clues: '表面可見無細胞核、呈層狀剝落的嗜酸性角質層（Stratum corneum），下方緊接波浪狀的真皮乳頭（Dermal papillae）與緻密不規則結締組織。',
+        trap: '若表面扁平細胞「仍有細胞核」，則是「非角質化」複層扁平上皮（食道、陰道、口腔），不是皮膚！',
+        jump: { reg: 'exam_focus', mod: '01', label: '01 皮膚系統', href: 'exam_focus/01_skin.html' }
+      },
+      skin_thick: {
+        tag: 'SKIN｜厚皮',
+        badgeClass: 'b-amber',
+        title: '厚皮（手掌、腳底）',
+        en: 'Thick Skin (Palm / Sole)',
+        clues: '角質層厚到常常超過其他表皮層總和；顆粒層下方、角質層上方夾著一條明亮均質的透明層（Stratum lucidum）；真皮深部可見小汗腺與 Pacinian 小體。',
+        trap: '「厚皮」指的是表皮（特別是角質層）厚，不是真皮厚！背部皮膚真皮很厚但屬於薄皮。厚皮絕無毛囊、無皮脂腺、無豎毛肌。',
+        jump: { reg: 'exam_focus', mod: '01', label: '01 皮膚系統', href: 'exam_focus/01_skin.html' }
+      },
+      skin_thin: {
+        tag: 'SKIN｜薄皮',
+        badgeClass: 'b-amber',
+        title: '薄皮（頭皮、身體各處）',
+        en: 'Thin Skin (Scalp / Body Skin)',
+        clues: '角質層較薄、缺少透明層（Stratum lucidum）；真皮與皮下層遍布斜切或縱切的毛囊（Hair follicles）、泡沫狀皮脂腺（Sebaceous glands）與豎毛肌（Arrector pili）。',
+        trap: '切面若剛好沒切到毛幹，看到淡白泡沫狀腺泡直接開口於毛囊頸部就是皮脂腺（全漿分泌 Holocrine）。',
+        jump: { reg: 'exam_focus', mod: '01', label: '01 皮膚系統', href: 'exam_focus/01_skin.html' }
+      },
+      skin_special: {
+        tag: 'SKIN｜腺體與受器',
+        badgeClass: 'b-amber',
+        title: '汗腺與觸壓覺小體',
+        en: 'Eccrine / Apocrine Glands & Corpuscles',
+        clues: 'Meissner 小體位在真皮乳頭頂端（橫向堆疊 Schwann 細胞）；Pacinian 小體在深真皮／皮下層，呈巨大同心圓洋蔥切面；腋窩切片可見超大管腔的頂漿汗腺（Apocrine）緊鄰小管腔外泌汗腺（Eccrine）。',
+        trap: '小汗腺的「分泌部」與「導管」常切在一起：導管染色較深、管腔更窄、由兩層立方上皮構成（Stratified cuboidal），且周圍無肌上皮細胞。',
+        jump: { reg: 'exam_focus', mod: '01', label: '01 皮膚系統', href: 'exam_focus/01_skin.html' }
+      },
+      c2_top: {
+        tag: 'BRANCH B｜泌尿系統',
+        badgeClass: 'b-emerald',
+        title: '腎臟實質或移形上皮尿道',
+        en: 'Urinary System (Kidney, Ureter, Bladder)',
+        clues: '實質器官內散布圓球狀腎小體（Renal corpuscles）被一圈白色鮑氏囊腔包圍 → 100% 鎖定腎臟皮質；若見帶圓頂大細胞（Umbrella cells）的多層上皮 → 鎖定腎盞／輸尿管／膀胱。',
+        trap: '別把腎髓質當成某種外分泌腺體！髓質沒有腎小體，但有大量高度平行的集尿管、亨利氏環細段與含紅血球的直血管。',
+        jump: { reg: 'exam_focus', mod: '04', label: '04 泌尿系統', href: 'exam_focus/04_urinary.html' }
+      },
+      uri_cortex: {
+        tag: 'URINARY｜腎皮質',
+        badgeClass: 'b-emerald',
+        title: '腎皮質：腎小體、JGA 與曲小管',
+        en: 'Renal Cortex, JGA, PCT & DCT',
+        clues: '腎小體周圍多數（約 70–80%）是強嗜酸性、管腔毛糙的近曲小管（PCT）；少數較淺色、管腔寬闊乾淨的是遠曲小管（DCT）；血管極旁緊貼著核密集排列的緻密斑（Macula densa）。',
+        trap: 'JGA 近腎絲球器三巨頭＝緻密斑（DCT）＋JG 細胞（輸入小動脈平滑肌特化，非內皮！）＋絲球體外系膜細胞（非絲球體內！）。',
+        jump: { reg: 'exam_focus', mod: '04', label: '04 泌尿系統', href: 'exam_focus/04_urinary.html' }
+      },
+      uri_medulla: {
+        tag: 'URINARY｜腎髓質',
+        badgeClass: 'b-emerald',
+        title: '腎髓質：集尿管、亨利氏環與直血管',
+        en: 'Renal Medulla & Papilla',
+        clues: '集尿管（Collecting duct）細胞質淡白、細胞間界線極清晰，從單層立方一路向腎乳頭變高成單層柱狀（Duct of Bellini）；亨利氏環細段為單層扁平上皮。',
+        trap: '亨利氏環細段（無紅血球、核略凸出）與直血管 Vasa recta（內含紅血球、內皮極扁）是實驗考高頻對照題！',
+        jump: { reg: 'exam_focus', mod: '04', label: '04 泌尿系統', href: 'exam_focus/04_urinary.html' }
+      },
+      uri_tract: {
+        tag: 'URINARY｜排尿管道',
+        badgeClass: 'b-emerald',
+        title: '輸尿管、膀胱與尿道',
+        en: 'Ureter, Urinary Bladder & Urethra',
+        clues: '輸尿管橫切面呈星狀摺疊管腔，平滑肌上 2/3 為「內縱外環」（與消化道相反！）；膀胱壁極厚且三層逼尿肌交錯難分，表面為移形上皮＋傘狀細胞。',
+        trap: '膀胱膨脹時移形上皮會被拉平變薄（看似 2–3 層扁平），但表層仍保有具雙核特徵的大傘狀細胞與 Uroplakin 斑塊。',
+        jump: { reg: 'exam_focus', mod: '04', label: '04 泌尿系統', href: 'exam_focus/04_urinary.html' }
+      },
+      c3_top: {
+        tag: 'BRANCH C｜男女生殖（預留槽）',
+        badgeClass: 'b-violet',
+        title: '男性與女性生殖系統速覽',
+        en: 'Male & Female Reproductive Systems',
+        clues: '男性看生精上皮分層、長靜纖毛（副睪）與厚肌層（輸精管）；女性看卵母細胞與濾泡分期（卵巢）、隨月經週期變化的子宮內膜腺體。',
+        trap: '請務必熟練男性生殖管道演變（輸出小管 vs 副睪）與女性濾泡 4 期特徵！',
+        jump: { reg: 'exam_focus', mod: '02', label: '02 男性生殖系統', href: 'exam_focus/02_male_repro.html' }
+      },
+      repro_male: {
+        tag: 'MALE REPRO｜預留重點',
+        badgeClass: 'b-violet',
+        title: '睪丸、輸出小管、副睪與輸精管',
+        en: 'Testis, Efferent Ductules, Epididymis, Vas Deferens',
+        clues: '生精小管內見各期生精細胞與 Sertoli 細胞，間質見嗜酸性 Leydig 細胞；輸出小管管腔呈「鋸齒波浪狀（高柱纖毛＋矮立方）」；副睪管腔極平整且有長靜纖毛（Stereocilia）與精子團。',
+        trap: '副睪的 Stereocilia 是長微絨毛（含肌動蛋白），不會擺動，不是真的纖毛！',
+        jump: { reg: 'exam_focus', mod: '02', label: '02 男性生殖系統', href: 'exam_focus/02_male_repro.html' }
+      },
+      repro_glands: {
+        tag: 'MALE REPRO｜預留重點',
+        badgeClass: 'b-violet',
+        title: '攝護腺 vs. 儲精囊',
+        en: 'Prostate vs. Seminal Vesicle',
+        clues: '攝護腺間質富含緻密平滑肌，腺泡腔內常見同心圓鈣化的粉紅澱粉樣小體（Corpora amylacea）；儲精囊則呈現極為錯綜複雜的蜂巢狀黏膜褶皺。',
+        trap: '別把儲精囊跟輸卵管壺腹部搞混：儲精囊上皮含脂褐素（黃棕色素）且外層平滑肌非常厚實。',
+        jump: { reg: 'exam_focus', mod: '02', label: '02 男性生殖系統', href: 'exam_focus/02_male_repro.html' }
+      },
+      repro_female: {
+        tag: 'FEMALE REPRO｜預留重點',
+        badgeClass: 'b-violet',
+        title: '卵巢、輸卵管與子宮內膜',
+        en: 'Ovary, Oviduct & Endometrium',
+        clues: '卵巢皮質可見原始、初級、次級（含濾泡腔 Antrum）與成熟濾泡；子宮增生期腺體呈直管狀，分泌期呈鋸齒狀（Saw-toothed）且見螺旋動脈。',
+        trap: '白體（Corpus albicans）是一團淡粉無細胞的緻密膠原疤痕，常在低倍被誤認成平滑肌瘤或纖維瘤。',
+        jump: { reg: 'exam_focus', mod: '03', label: '03 女性生殖系統', href: 'exam_focus/03_female_repro.html' }
+      },
+      c4_top: {
+        tag: 'BRANCH D｜內分泌系統（預留槽）',
+        badgeClass: 'b-cyan',
+        title: '無排泄管的內分泌腺體',
+        en: 'Endocrine Glands (Ductless)',
+        clues: '核心特徵：完全沒有外分泌導管（Ductless），細胞排列成實心團塊、條索（Cords）或濾泡，周圍緊貼密集的有孔微血管（Fenestrated capillaries）。',
+        trap: '內分泌腺體均為 Ductless，重點考甲狀腺膠體、腎上腺 G-F-R、腦垂體前後葉與胰島 β 細胞。',
+        jump: { reg: 'exam_focus', mod: '05', label: '05 內分泌系統', href: 'exam_focus/05_endocrine.html' }
+      },
+      endo_thyroid: {
+        tag: 'ENDOCRINE｜預留重點',
+        badgeClass: 'b-cyan',
+        title: '甲狀腺與副甲狀腺',
+        en: 'Thyroid & Parathyroid Glands',
+        clues: '甲狀腺是唯一把荷爾蒙儲存在細胞外膠體（Colloid）的內分泌腺；副甲狀腺由密集小顆主細胞（Chief cells）、較大粉紅嗜酸細胞（Oxyphil cells）與隨年齡增加的脂肪細胞構成。',
+        trap: '濾泡旁細胞（C cells）位於濾泡基底膜內側但未接觸膠體，細胞質較淡，分泌降鈣素（Calcitonin）。',
+        jump: { reg: 'exam_focus', mod: '05', label: '05 內分泌系統', href: 'exam_focus/05_endocrine.html' }
+      },
+      endo_adrenal: {
+        tag: 'ENDOCRINE｜預留重點',
+        badgeClass: 'b-cyan',
+        title: '腎上腺（皮質三帶＋髓質）',
+        en: 'Adrenal Gland (G-F-R + Medulla)',
+        clues: '由外而內口訣 G-F-R：球狀帶（Glomerulosa，弧形團塊）→ 最厚的束狀帶（Fasciculata，直行條索＋充滿脂質滴呈空泡海綿狀 Spongiocytes）→ 網狀帶（Reticularis，深染交織網）→ 髓質（Medulla，嗜鉻細胞＋大型中央髓質靜脈）。',
+        trap: '束狀帶因富含膽固醇脂滴，在石蠟切片溶掉後呈現大片「海綿空泡狀」，是辨認腎上腺皮質最快的地標。',
+        jump: { reg: 'exam_focus', mod: '05', label: '05 內分泌系統', href: 'exam_focus/05_endocrine.html' }
+      },
+      endo_pit: {
+        tag: 'ENDOCRINE｜預留重點',
+        badgeClass: 'b-cyan',
+        title: '腦垂體、松果體與胰島',
+        en: 'Pituitary, Pineal & Islets of Langerhans',
+        clues: '腦垂體前葉（Pars distalis）呈紅（嗜酸）、藍（嗜鹼）、白（嫌色）三色混合；後葉（Pars nervosa）像神經組織，含 Pituicytes 與嗜酸性 Herring bodies；松果體可見深紫色同心圓鈣化「腦砂（Corpora arenacea）」。',
+        trap: '腦垂體中間部（Pars intermedia）常見含膠體的小囊泡（Rathke pouch cysts），別誤認成甲狀腺！',
+        jump: { reg: 'exam_focus', mod: '05', label: '05 內分泌系統', href: 'exam_focus/05_endocrine.html' }
+      }
+    };
+
+    window.addEventListener('DOMContentLoaded', () => {
+      window.HistoCore.initSvgInspector('#master-flow-svg', 'flow-inspector', FLOW_DATA, 'root');
+    });
+  </script>
+</body>
+</html>

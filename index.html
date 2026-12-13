@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>組織學全學期互動判讀與刷題總控台 v2｜Histology Atlas</title>
+  <style>
+    :root {
+      --bg-app: #05070b;
+      --bg-topbar: #0c121e;
+      --bg-sidebar: #0a0f18;
+      --bg-card: #111827;
+      --bg-hover: #182337;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --text-main: #f1f5f9;
+      --text-sub: #94a3b8;
+      --text-muted: #64748b;
+      --cyan: #38bdf8;
+      --amber: #f59e0b;
+      --emerald: #10b981;
+      --violet: #a855f7;
+      --rose: #f43f5e;
+      --sidebar-w: 292px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100dvh; overflow: hidden;
+      background: var(--bg-app); color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+      display: flex; flex-direction: column; -webkit-font-smoothing: antialiased;
+    }
+
+    .btn {
+      appearance: none; background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--text-main);
+      border-radius: 8px; padding: 6px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease; white-space: nowrap; text-decoration: none;
+    }
+    .btn:hover { background: var(--bg-hover); border-color: var(--cyan); color: #fff; }
+    .btn.primary { background: rgba(16, 185, 129, 0.16); border-color: rgba(16, 185, 129, 0.55); color: #6ee7b7; }
+    .btn.primary:hover { background: rgba(16, 185, 129, 0.28); border-color: var(--emerald); color: #fff; }
+    .btn.exam-btn { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.55); color: #fde68a; }
+    .btn.exam-btn:hover { background: rgba(245, 158, 11, 0.30); border-color: var(--amber); color: #fff; }
+    .btn-sm { padding: 4px 8px; font-size: 11.5px; }
+
+    /* ---------------- VIEW 1: HOME HUB ---------------- */
+    #home-view {
+      flex: 1; overflow-y: auto; padding: 22px 18px 48px;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.10), transparent 38%),
+        radial-gradient(circle at 86% 14%, rgba(16, 185, 129, 0.09), transparent 36%),
+        radial-gradient(circle at 50% 95%, rgba(245, 158, 11, 0.07), transparent 42%),
+        var(--bg-app);
+    }
+    #home-view.hidden { display: none; }
+    .home-container { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+
+    .hero-card {
+      background: linear-gradient(135deg, #0e1628 0%, #101a30 55%, #0c1424 100%);
+      border: 1px solid var(--border-strong); border-radius: 16px; padding: 20px 22px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+    .hero-title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .hero-card h1 { font-size: 21px; font-weight: 800; color: #f8fafc; }
+    .hero-tag {
+      font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.4); color: #bae6fd;
+    }
+    .hero-sub { font-size: 12.8px; color: var(--text-sub); margin-top: 6px; line-height: 1.55; max-width: 680px; }
+
+    .hero-stats { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .stat-box { background: rgba(5, 7, 11, 0.55); border: 1px solid var(--border); border-radius: 12px; padding: 9px 13px; min-width: 132px; }
+    .stat-val { font-size: 17px; font-weight: 800; color: #fff; }
+    .stat-lbl { font-size: 11px; color: var(--text-sub); margin-top: 2px; }
+    .global-bar { width: 100%; height: 6px; background: #1e293b; border-radius: 99px; overflow: hidden; margin-top: 6px; }
+    .global-bar-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--emerald)); transition: width 0.3s ease; }
+
+    .search-panel { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 10px; }
+    .search-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .search-input {
+      flex: 1; min-width: 220px; background: #080d17; border: 1px solid var(--border-strong);
+      color: #fff; border-radius: 10px; padding: 9px 13px; font-size: 13px; outline: none;
+    }
+    .search-input:focus { border-color: var(--cyan); }
+    .search-results { display: none; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 8px; max-height: 260px; overflow-y: auto; }
+    .search-results.open { display: grid; }
+    .search-hit {
+      background: #0b111f; border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px;
+      cursor: pointer; transition: all 0.14s ease; display: flex; flex-direction: column; gap: 3px;
+    }
+    .search-hit:hover { background: var(--bg-hover); border-color: var(--cyan); }
+    .search-hit-top { display: flex; justify-content: space-between; font-size: 11px; }
+    .search-hit-title { font-size: 13px; font-weight: 700; color: #f8fafc; }
+    .search-hit-note { font-size: 11px; color: var(--text-sub); }
+
+    .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .section-heading h2 { font-size: 13.5px; font-weight: 700; color: var(--text-sub); letter-spacing: 0.03em; }
+
+    .regions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 14px; }
+    .region-card {
+      background: linear-gradient(180deg, #111a2c 0%, #0c1322 100%);
+      border: 1px solid var(--border-strong); border-radius: 16px; padding: 18px;
+      display: flex; flex-direction: column; gap: 12px; transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .region-card:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45); }
+    .region-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .region-icon-title { display: flex; align-items: center; gap: 11px; }
+    .region-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .region-name { font-size: 16.5px; font-weight: 800; color: #f8fafc; }
+    .region-en { font-size: 11px; color: var(--text-sub); margin-top: 1px; }
+    .region-count-badge { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: #17233a; border: 1px solid var(--border-strong); color: #cbd5e1; white-space: nowrap; }
+    .region-mnemonic { font-size: 11.5px; font-weight: 700; padding: 5px 10px; border-radius: 8px; display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; }
+    .region-desc { font-size: 12.5px; color: var(--text-sub); line-height: 1.55; flex: 1; }
+    .region-progress-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 11.5px; color: var(--text-sub); }
+    .region-bar { flex: 1; height: 6px; background: #1e293b; border-radius: 99px; overflow: hidden; }
+    .region-bar-fill { height: 100%; width: 0%; border-radius: 99px; transition: width 0.3s ease; }
+
+    .quick-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .q-chip {
+      appearance: none; background: #0a1120; border: 1px solid var(--border-strong); color: #e2e8f0;
+      border-radius: 8px; padding: 5px 9px; font-size: 11.5px; font-weight: 700; cursor: pointer; transition: all 0.14s ease;
+    }
+    .q-chip:hover { background: var(--bg-hover); border-color: var(--cyan); color: #fff; }
+    .enter-btn { width: 100%; justify-content: center; padding: 10px 14px; font-size: 13px; font-weight: 700; border-radius: 10px; margin-top: 2px; }
+
+    /* ---------------- VIEW 2: WORKSPACE ---------------- */
+    #workspace-view { flex: 1; display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+    #workspace-view.hidden { display: none; }
+
+    .topbar {
+      height: 52px; flex-shrink: 0; background: var(--bg-topbar); border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; padding: 0 12px; gap: 8px; z-index: 30;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .region-switcher { display: flex; align-items: center; gap: 5px; overflow-x: auto; scrollbar-width: none; }
+    .reg-pill {
+      appearance: none; background: var(--bg-card); border: 1px solid var(--border); color: var(--text-sub);
+      border-radius: 999px; padding: 5px 10px; font-size: 12px; font-weight: 700; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+    }
+    .reg-pill.active { color: #fff; }
+    .topbar-right { display: flex; align-items: center; gap: 7px; flex-shrink: 0; }
+    .progress-pill {
+      display: flex; align-items: center; gap: 7px; background: var(--bg-card); border: 1px solid var(--border);
+      padding: 4px 10px; border-radius: 999px; font-size: 11.5px; color: var(--text-sub);
+    }
+    .progress-track { width: 64px; height: 6px; background: #1e293b; border-radius: 99px; overflow: hidden; }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--cyan), var(--emerald)); transition: width 0.25s ease; }
+
+    .tab-strip {
+      flex-shrink: 0; background: #080c13; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; gap: 6px; padding: 6px 12px; overflow-x: auto;
+    }
+    .tab-pill {
+      flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px;
+      border-radius: 8px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-sub);
+      font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap;
+    }
+    .tab-pill:hover { background: var(--bg-hover); color: var(--text-main); }
+    .tab-pill.active { background: rgba(56, 189, 248, 0.16); border-color: var(--cyan); color: #fff; }
+    .tab-pill .dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .tab-pill .done-mark { color: var(--emerald); font-size: 11px; }
+
+    .workspace-body { flex: 1; display: flex; min-height: 0; overflow: hidden; position: relative; }
+    .sidebar {
+      width: var(--sidebar-w); flex-shrink: 0; background: var(--bg-sidebar); border-right: 1px solid var(--border);
+      display: flex; flex-direction: column; overflow: hidden; transition: width 0.2s ease, transform 0.22s ease, opacity 0.2s ease; z-index: 40;
+    }
+    .sidebar.collapsed { width: 0; border-right: none; opacity: 0; pointer-events: none; }
+    .sidebar-head { padding: 10px 12px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; background: #0d1422; }
+    .sidebar-head-title { font-size: 13px; font-weight: 700; color: #f8fafc; }
+    .sidebar-scroll { flex: 1; overflow-y: auto; padding: 8px 10px 24px; }
+    .stage-title { font-size: 11px; font-weight: 700; color: var(--text-muted); padding: 10px 8px 5px; }
+
+    .nav-item {
+      display: flex; align-items: center; gap: 8px; padding: 8px 9px; margin-bottom: 4px;
+      border-radius: 9px; border: 1px solid transparent; cursor: pointer;
+    }
+    .nav-item:hover { background: var(--bg-hover); border-color: var(--border); }
+    .nav-item.active { background: rgba(56, 189, 248, 0.13); border-color: rgba(56, 189, 248, 0.55); }
+    .nav-item input[type="checkbox"] { width: 15px; height: 15px; accent-color: var(--emerald); cursor: pointer; flex-shrink: 0; }
+    .nav-badge { font-family: ui-monospace, monospace; font-size: 11px; font-weight: 800; padding: 2px 6px; border-radius: 5px; flex-shrink: 0; }
+    .b-cyan { background: rgba(56, 189, 248, 0.15); color: var(--cyan); }
+    .b-amber { background: rgba(245, 158, 11, 0.15); color: var(--amber); }
+    .b-emerald { background: rgba(16, 185, 129, 0.15); color: var(--emerald); }
+    .b-violet { background: rgba(168, 85, 247, 0.15); color: var(--violet); }
+    .b-rose { background: rgba(244, 63, 94, 0.16); color: var(--rose); }
+    .nav-text { min-width: 0; flex: 1; }
+    .nav-name { font-size: 12.5px; font-weight: 600; color: var(--text-main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nav-sub { font-size: 10.5px; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sidebar-footer { padding: 9px 12px; border-top: 1px solid var(--border); font-size: 11px; color: var(--text-sub); background: #080c13; line-height: 1.48; }
+
+    .resizer { width: 5px; cursor: col-resize; background: transparent; flex-shrink: 0; z-index: 35; }
+    .resizer:hover, .resizer.dragging { background: rgba(56, 189, 248, 0.55); }
+    .sidebar.collapsed + .resizer { display: none; }
+    .sidebar-backdrop { display: none; position: absolute; inset: 0; background: rgba(2, 6, 15, 0.65); z-index: 35; }
+    .sidebar-backdrop.show { display: block; }
+
+    .viewer-area { flex: 1; display: flex; flex-direction: column; min-width: 0; background: var(--bg-app); }
+    .viewer-toolbar {
+      height: 36px; flex-shrink: 0; background: #0a0f18; border-bottom: 1px solid var(--border);
+      padding: 0 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px;
+    }
+    .current-file-info { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .current-file-info strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .current-file-info code { font-family: ui-monospace, monospace; font-size: 11px; color: var(--cyan); background: rgba(56, 189, 248, 0.1); padding: 2px 7px; border-radius: 5px; }
+    .viewer-frame-wrap { flex: 1; position: relative; width: 100%; height: 100%; }
+    iframe#atlas-frame { width: 100%; height: 100%; border: none; display: block; background: #05070b; }
+
+    /* Modal & Exam Hub */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(2, 6, 15, 0.82); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; z-index: 120; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: min(920px, 100%); max-height: 88dvh; background: #0e1525; border: 1px solid var(--border-strong);
+      border-radius: 14px; display: flex; flex-direction: column; overflow: hidden;
+    }
+    .modal-head { padding: 13px 16px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .modal-head h3 { font-size: 15px; font-weight: 800; }
+    .modal-body { padding: 16px; overflow-y: auto; font-size: 13px; line-height: 1.62; color: #cbd5e1; display: flex; flex-direction: column; gap: 12px; }
+    .modal-body pre { background: #070b14; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-size: 11.5px; overflow-x: auto; color: #bae6fd; font-family: ui-monospace, monospace; }
+
+    .exam-hub-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+    .exam-hub-item {
+      background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border-strong); border-radius: 10px;
+      padding: 11px 13px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .exam-hub-head { font-weight: 800; font-size: 12.8px; color: var(--amber); display: flex; justify-content: space-between; gap: 6px; }
+    .exam-hub-desc { font-size: 12px; color: var(--text-sub); line-height: 1.55; }
+    .exam-hub-desc strong { color: var(--text-main); }
+    .exam-hub-go {
+      align-self: flex-start; appearance: none; background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.45);
+      color: #bae6fd; border-radius: 6px; padding: 4px 9px; font-size: 11px; font-weight: 700; cursor: pointer;
+    }
+    .exam-hub-go:hover { background: #0284c7; color: #fff; }
+
+    /* Theme toggle & Light mode */
+    .theme-seg { display: inline-flex; align-items: center; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 9px; padding: 2px; gap: 2px; }
+    .theme-opt { appearance: none; border: none; background: transparent; color: var(--text-sub); font-size: 11.5px; font-weight: 700; padding: 4px 8px; border-radius: 6px; cursor: pointer; }
+    .theme-opt.active { background: rgba(56, 189, 248, 0.20); color: #fff; }
+
+    html.atlas-light {
+      --bg-app: #eef2f6; --bg-topbar: #ffffff; --bg-sidebar: #f8fafc; --bg-card: #ffffff;
+      --bg-hover: #e2e8f0; --border: #cbd5e1; --border-strong: #94a3b8;
+      --text-main: #0f172a; --text-sub: #475569; --text-muted: #64748b;
+      --cyan: #0284c7; --amber: #d97706; --emerald: #059669;
+    }
+    html.atlas-light .theme-opt.active { background: #0284c7; color: #fff; }
+    html.atlas-light .btn { background: #fff; border-color: #cbd5e1; color: #0f172a; }
+    html.atlas-light .btn:hover { background: #e2e8f0; border-color: #0284c7; color: #0f172a; }
+    html.atlas-light .btn.primary { background: rgba(5, 150, 105, 0.12); color: #047857; }
+    html.atlas-light .btn.exam-btn { background: #fef3c7; color: #92400e; }
+    html.atlas-light #home-view { background: #eef2f6; }
+    html.atlas-light .hero-card { background: linear-gradient(135deg, #fff 0%, #f8fafc 60%, #eff6ff 100%); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07); }
+    html.atlas-light .hero-card h1, html.atlas-light .stat-val, html.atlas-light .region-name, html.atlas-light .search-hit-title, html.atlas-light .sidebar-head-title { color: #0f172a; }
+    html.atlas-light .hero-tag { background: rgba(2, 132, 199, 0.12); color: #0369a1; }
+    html.atlas-light .stat-box, html.atlas-light .search-input, html.atlas-light .search-hit, html.atlas-light .q-chip, html.atlas-light .exam-hub-item { background: #f8fafc; color: #0f172a; border-color: #cbd5e1; }
+    html.atlas-light .region-card { background: #fff; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
+    html.atlas-light .region-count-badge, html.atlas-light .tab-strip, html.atlas-light .sidebar-head, html.atlas-light .sidebar-footer, html.atlas-light .viewer-toolbar { background: #f1f5f9; color: #334155; }
+    html.atlas-light .region-mnemonic, html.atlas-light .enter-btn, html.atlas-light .reg-pill.active { color: #0f172a !important; }
+    html.atlas-light .tab-pill { background: #fff; color: #475569; }
+    html.atlas-light .tab-pill.active { background: rgba(2, 132, 199, 0.14); color: #0369a1; }
+    html.atlas-light .modal-card { background: #fff; }
+    html.atlas-light .modal-body { color: #334155; }
+    html.atlas-light .modal-body pre { background: #f1f5f9; color: #0369a1; }
+    html.atlas-light .exam-hub-go { background: #e0f2fe; border-color: #0284c7; color: #0369a1; }
+    html.atlas-light iframe#atlas-frame { background: #eef2f6; }
+
+    @media (max-width: 860px) {
+      .progress-pill, .current-file-info code, .resizer { display: none !important; }
+      .sidebar { position: absolute; top: 0; bottom: 0; left: 0; width: min(84vw, 310px) !important; box-shadow: 12px 0 36px rgba(0,0,0,0.8); }
+      .sidebar.collapsed { transform: translateX(-105%); opacity: 0; pointer-events: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- VIEW 1: LANDING HOME HUB -->
+  <section id="home-view" aria-label="組織學總首頁">
+    <div class="home-container">
+      <div class="hero-card">
+        <div>
+          <div class="hero-title-row">
+            <h1 id="site-title">組織學全學期互動判讀與刷題總控台 v2</h1>
+            <span class="hero-tag" id="total-models-tag">12 個互動模組</span>
+          </div>
+          <p class="hero-sub" id="site-subtitle">
+            全學期 11 大系統＋整體判讀流程圖一次整合！所有章節皆含互動 SVG 圖、Wikimedia 開放授權真實切片、虛擬顯微鏡直達、本機 Ctrl+V 私有貼圖槽、英文零容錯拼字測驗，以及 4 份考題完整中英文考點整理。
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <div class="stat-val" id="global-progress-val">0 / 11</div>
+            <div class="stat-lbl">全站已熟練章節</div>
+            <div class="global-bar"><div class="global-bar-fill" id="global-progress-fill"></div></div>
+          </div>
+          <div class="theme-seg" role="group" aria-label="背景底色切換">
+            <button class="theme-opt active" data-set-theme="dark" type="button">🌙 黑底</button>
+            <button class="theme-opt" data-set-theme="light" type="button">☀️ 白底</button>
+          </div>
+          <button class="btn exam-btn" id="btn-open-exam-home" type="button">📝 4 份考題中英文速查</button>
+          <button class="btn primary" id="btn-open-guide" type="button">🚀 GitHub 部署教學</button>
+        </div>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-row">
+          <input type="text" id="global-search" class="search-input" placeholder="🔍 跨全站快速搜尋（輸入：Balbiani、Sertoli、JGA、Birbeck、Type II、limbus、stria vascularis、Brunner、Kupffer、HEV、FDC、Purkinje...）" />
+          <button class="btn btn-sm" id="btn-clear-search" type="button">清除</button>
+        </div>
+        <div class="search-results" id="search-results"></div>
+      </div>
+
+      <div class="section-heading">
+        <h2>選擇考區與系統 · SELECT HISTOLOGY MODULE</h2>
+        <span style="font-size:12px;color:var(--text-muted);">優先衝刺左側「⭐ 期末核心五大重點」，隨時切換呼吸眼耳與全學期章節</span>
+      </div>
+      <div class="regions-grid" id="regions-grid"></div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: WORKSPACE VIEW -->
+  <section id="workspace-view" class="hidden" aria-label="組織學工作區">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="btn" id="btn-go-home" type="button">🏠 首頁</button>
+        <button class="btn" id="btn-toggle-sidebar" type="button">☰ 目錄</button>
+        <div class="region-switcher" id="region-switcher"></div>
+      </div>
+      <div class="topbar-right">
+        <button class="btn exam-btn btn-sm" id="btn-open-exam-ws" type="button">📝 考題速查</button>
+        <div class="theme-seg" role="group" aria-label="背景底色切換">
+          <button class="theme-opt active" data-set-theme="dark" type="button">🌙 黑底</button>
+          <button class="theme-opt" data-set-theme="light" type="button">☀️ 白底</button>
+        </div>
+        <button class="btn btn-sm" id="btn-prev" type="button" title="上一頁">◀</button>
+        <button class="btn btn-sm" id="btn-next" type="button" title="下一頁">▶</button>
+        <div class="progress-pill" title="本考區複習進度（存於本機）">
+          <span id="region-progress-label">0 / 0</span>
+          <div class="progress-track"><div class="progress-fill" id="region-progress-fill"></div></div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tab-strip" id="tab-strip" aria-label="分頁切換列"></nav>
+
+    <div class="workspace-body">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <span class="sidebar-head-title" id="sidebar-region-title">目錄</span>
+          <button class="btn btn-sm" id="btn-close-sidebar" type="button">✕ 收合</button>
+        </div>
+        <div class="sidebar-scroll" id="sidebar-list"></div>
+        <div class="sidebar-footer" id="sidebar-footer"></div>
+      </aside>
+      <div class="resizer" id="sidebar-resizer" title="左右拖曳調整目錄寬度（雙擊復原）"></div>
+      <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+      <main class="viewer-area">
+        <div class="viewer-toolbar">
+          <div class="current-file-info">
+            <strong id="cur-title">載入中...</strong>
+            <code id="cur-path"></code>
+          </div>
+          <div style="display:flex;gap:6px;flex-shrink:0;">
+            <button class="btn btn-sm" id="btn-reload" type="button">↻ 重載</button>
+            <a class="btn btn-sm" id="btn-open-new" href="#" target="_blank" rel="noopener">↗ 獨立開啟</a>
+          </div>
+        </div>
+        <div class="viewer-frame-wrap">
+          <iframe id="atlas-frame" src="about:blank" title="Histology Atlas Viewer"></iframe>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- EXAM HUB MODAL -->
+  <div class="modal-backdrop" id="exam-modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>📝 新增 4 份考題中英文高頻考點總覽（共 76 題精萃）</h3>
+        <button class="btn btn-sm" id="btn-close-exam" type="button">✕ 關閉</button>
+      </div>
+      <div class="modal-body">
+        <div style="font-size:12.5px;color:var(--text-sub);">
+          已將你上傳的兩大份考卷（共 4 頁、76 題單選）完整核對正確答案並拆解為中英文高頻考點，除了嵌入各章節底部的「📝 考題提示卡」，也可在此直接跨章速查並一鍵跳轉複習：
+        </div>
+        <div class="exam-hub-grid" id="exam-hub-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE MODAL -->
+  <div class="modal-backdrop" id="guide-modal" aria-hidden="true">
+    <div class="modal-card" style="max-width:660px;">
+      <div class="modal-head">
+        <h3>🚀 GitHub Pages 上傳與本機貼圖指南</h3>
+        <button class="btn btn-sm" id="btn-close-guide" type="button">✕ 關閉</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <strong>1. 一鍵部署至 GitHub Pages</strong><br/>
+          將解壓縮後的全部檔案與資料夾（<code>index.html</code>、<code>histo_registry.js</code>、<code>00_master_flowchart.html</code>、<code>assets/</code>、<code>exam_focus/</code>、<code>other_chapters/</code>）上傳至 GitHub 倉庫根目錄，再到 <strong>Settings → Pages → Branch: main / (root) → Save</strong> 即可產生公開網址。
+        </div>
+        <div>
+          <strong>2. 開放授權真實切片 ＋ 本機私有 Ctrl+V 貼圖槽</strong><br/>
+          預設嵌入之顯微照片均來自 <strong>Wikimedia Commons 開放授權</strong>，公開放上 GitHub 無版權疑慮。若想在自己裝置加入學校虛擬玻片截圖，點卡片的「📋 貼上本機圖」再按 <code>Ctrl+V</code> 即可，圖片只存在你自己的瀏覽器 IndexedDB，絕不上傳 GitHub。
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="histo_registry.js"></script>
+  <script>
+    (function () {
+      const REG = window.HISTO_REGISTRY;
+      const homeView = document.getElementById('home-view');
+      const workspaceView = document.getElementById('workspace-view');
+      const regionsGrid = document.getElementById('regions-grid');
+      const globalSearch = document.getElementById('global-search');
+      const searchResults = document.getElementById('search-results');
+
+      const regionSwitcher = document.getElementById('region-switcher');
+      const tabStrip = document.getElementById('tab-strip');
+      const sidebar = document.getElementById('sidebar');
+      const sidebarList = document.getElementById('sidebar-list');
+      const sidebarRegionTitle = document.getElementById('sidebar-region-title');
+      const sidebarFooter = document.getElementById('sidebar-footer');
+      const sidebarBackdrop = document.getElementById('sidebar-backdrop');
+      const sidebarResizer = document.getElementById('sidebar-resizer');
+      const frame = document.getElementById('atlas-frame');
+      const curTitle = document.getElementById('cur-title');
+      const curPath = document.getElementById('cur-path');
+      const btnOpenNew = document.getElementById('btn-open-new');
+      const guideModal = document.getElementById('guide-modal');
+      const examModal = document.getElementById('exam-modal');
+
+      let currentRegionId = null;
+      let currentModuleId = null;
+      function isMobile() { return window.innerWidth <= 860; }
+
+      function getCompletedSet(region) {
+        try { const raw = JSON.parse(localStorage.getItem(region.storageKey) || '[]'); return new Set(Array.isArray(raw) ? raw : []); }
+        catch (e) { return new Set(); }
+      }
+      function saveCompletedSet(region, setObj) {
+        try { localStorage.setItem(region.storageKey, JSON.stringify(Array.from(setObj))); } catch (e) {}
+      }
+      function getRegionStats(region) {
+        const set = getCompletedSet(region);
+        const countables = region.modules.filter(m => m.countable);
+        const done = countables.filter(m => set.has(m.id)).length;
+        const pct = countables.length ? Math.round((done / countables.length) * 100) : 0;
+        return { done, total: countables.length, pct, set };
+      }
+      function updateGlobalStats() {
+        let totalModules = 0, doneCount = 0, countableTotal = 0;
+        REG.regions.forEach(r => {
+          totalModules += r.modules.length;
+          const st = getRegionStats(r);
+          doneCount += st.done;
+          countableTotal += st.total;
+        });
+        const pct = countableTotal ? Math.round((doneCount / countableTotal) * 100) : 0;
+        document.getElementById('total-models-tag').textContent = `${totalModules} 個互動網頁`;
+        document.getElementById('global-progress-val').textContent = `${doneCount} / ${countableTotal} (${pct}%)`;
+        document.getElementById('global-progress-fill').style.width = `${pct}%`;
+      }
+
+      function renderHome() {
+        updateGlobalStats();
+        regionsGrid.innerHTML = REG.regions.map(r => {
+          const st = getRegionStats(r);
+          const featured = (r.featuredIds || []).map(fid => r.modules.find(m => m.id === fid)).filter(Boolean);
+          return `
+            <article class="region-card" style="border-color:${r.accentBorder};">
+              <div class="region-top">
+                <div class="region-icon-title">
+                  <div class="region-icon" style="background:${r.accentSoft};border:1px solid ${r.accentBorder};">${r.icon}</div>
+                  <div>
+                    <div class="region-name">${r.name}</div>
+                    <div class="region-en">${r.enName}</div>
+                  </div>
+                </div>
+                <span class="region-count-badge">${r.modules.length} 份互動頁</span>
+              </div>
+              <div class="region-mnemonic" style="background:${r.accentSoft};border:1px solid ${r.accentBorder};color:#f8fafc;">
+                <span>★</span><span>${r.mnemonic}</span>
+              </div>
+              <p class="region-desc">${r.description}</p>
+              <div class="region-progress-row">
+                <span>複習進度：${st.done} / ${st.total} (${st.pct}%)</span>
+                <div class="region-bar"><div class="region-bar-fill" style="width:${st.pct}%;background:${r.accent};"></div></div>
+              </div>
+              <div class="quick-chips">
+                ${featured.map(m => `<button class="q-chip" data-jump-reg="${r.id}" data-jump-mod="${m.id}" type="button">${m.id} ${m.title}</button>`).join('')}
+              </div>
+              <button class="btn enter-btn" data-enter-reg="${r.id}" type="button" style="background:${r.accentSoft};border-color:${r.accentBorder};color:#fff;">
+                進入「${r.name}」工作區 →
+              </button>
+            </article>
+          `;
+        }).join('');
+        regionsGrid.querySelectorAll('[data-enter-reg]').forEach(b => b.addEventListener('click', () => openRegion(b.dataset.enterReg)));
+        regionsGrid.querySelectorAll('[data-jump-reg]').forEach(b => b.addEventListener('click', () => openRegion(b.dataset.jumpReg, b.dataset.jumpMod)));
+      }
+
+      function runGlobalSearch() {
+        const q = (globalSearch.value || '').trim().toLowerCase();
+        if (!q) { searchResults.classList.remove('open'); searchResults.innerHTML = ''; return; }
+        const hits = [];
+        REG.regions.forEach(r => {
+          r.modules.forEach(m => {
+            const hay = `${r.name} ${m.id} ${m.title} ${m.note} ${m.keywords || ''}`.toLowerCase();
+            if (hay.includes(q)) hits.push({ region: r, mod: m });
+          });
+        });
+        searchResults.classList.add('open');
+        if (!hits.length) {
+          searchResults.innerHTML = '<div style="font-size:12px;color:var(--text-muted);padding:6px;">找不到符合項目，試試英文縮寫或中文關鍵字（如：JGA、Birbeck、Brunner、HEV、limbus）。</div>';
+          return;
+        }
+        searchResults.innerHTML = hits.map(({ region, mod }) => `
+          <div class="search-hit" data-hit-reg="${region.id}" data-hit-mod="${mod.id}">
+            <div class="search-hit-top">
+              <span style="color:${region.accent};font-weight:700;">${region.icon} ${region.name}</span>
+              <span style="color:var(--text-muted);font-family:monospace;">${mod.id}</span>
+            </div>
+            <div class="search-hit-title">${mod.title}</div>
+            <div class="search-hit-note">${mod.note}</div>
+          </div>
+        `).join('');
+        searchResults.querySelectorAll('[data-hit-reg]').forEach(el => el.addEventListener('click', () => openRegion(el.dataset.hitReg, el.dataset.hitMod)));
+      }
+      globalSearch.addEventListener('input', runGlobalSearch);
+      document.getElementById('btn-clear-search').addEventListener('click', () => { globalSearch.value = ''; runGlobalSearch(); });
+
+      function showHome(updateHash = true) {
+        homeView.classList.remove('hidden'); workspaceView.classList.add('hidden');
+        frame.src = 'about:blank'; currentRegionId = null; currentModuleId = null;
+        renderHome();
+        if (updateHash) history.replaceState(null, '', '#home');
+      }
+      function setSidebarOpen(open) {
+        sidebar.classList.toggle('collapsed', !open);
+        sidebarBackdrop.classList.toggle('show', open && isMobile());
+      }
+      function renderRegionSwitcher() {
+        regionSwitcher.innerHTML = REG.regions.map(r => {
+          const isAct = r.id === currentRegionId;
+          const style = isAct ? `background:${r.accentSoft};border-color:${r.accentBorder};color:#fff;` : '';
+          return `<button class="reg-pill ${isAct ? 'active' : ''}" data-switch-reg="${r.id}" style="${style}" type="button">${r.icon} ${r.name}</button>`;
+        }).join('');
+        regionSwitcher.querySelectorAll('[data-switch-reg]').forEach(btn => btn.addEventListener('click', () => openRegion(btn.dataset.switchReg)));
+      }
+      function renderRegionProgress(region) {
+        const st = getRegionStats(region);
+        document.getElementById('region-progress-label').textContent = `${st.done} / ${st.total} (${st.pct}%)`;
+        document.getElementById('region-progress-fill').style.width = `${st.pct}%`;
+      }
+      function renderTabs(region) {
+        const completed = getCompletedSet(region);
+        tabStrip.innerHTML = region.modules.map(m => `
+          <button class="tab-pill ${m.id === currentModuleId ? 'active' : ''}" data-tab-id="${m.id}" type="button">
+            <span class="dot" style="background:${m.hex};"></span>
+            <span>${m.id} ${m.title}</span>
+            ${completed.has(m.id) ? '<span class="done-mark">✓</span>' : ''}
+          </button>
+        `).join('');
+        tabStrip.querySelectorAll('[data-tab-id]').forEach(btn => btn.addEventListener('click', () => selectModule(region, btn.dataset.tabId)));
+      }
+      function renderSidebar(region) {
+        const completed = getCompletedSet(region);
+        sidebarRegionTitle.textContent = `${region.icon} ${region.name}`;
+        sidebarFooter.innerHTML = `<strong>口訣：</strong>${region.mnemonic}<br/><span style="color:var(--text-muted);">勾選進度存於本機瀏覽器。</span>`;
+        const stages = [...new Set(region.modules.map(m => m.stage))];
+        let html = '';
+        stages.forEach(st => {
+          html += `<div class="stage-title">${st}</div>`;
+          region.modules.filter(m => m.stage === st).forEach(m => {
+            const isChecked = completed.has(m.id);
+            html += `
+              <div class="nav-item ${m.id === currentModuleId ? 'active' : ''}" data-nav-id="${m.id}">
+                ${m.countable
+                  ? `<input type="checkbox" data-check="${m.id}" ${isChecked ? 'checked' : ''} title="標記已熟練" />`
+                  : `<span style="width:15px;text-align:center;color:${region.accent};">★</span>`}
+                <span class="nav-badge b-${m.color}">${m.id}</span>
+                <div class="nav-text">
+                  <div class="nav-name">${m.title}</div>
+                  <div class="nav-sub">${m.note}</div>
+                </div>
+              </div>
+            `;
+          });
+        });
+        sidebarList.innerHTML = html;
+        sidebarList.querySelectorAll('[data-nav-id]').forEach(el => {
+          el.addEventListener('click', e => {
+            if (e.target.tagName === 'INPUT') return;
+            selectModule(region, el.dataset.navId);
+            if (isMobile()) setSidebarOpen(false);
+          });
+        });
+        sidebarList.querySelectorAll('input[data-check]').forEach(cb => {
+          cb.addEventListener('change', () => {
+            const set = getCompletedSet(region);
+            if (cb.checked) set.add(cb.dataset.check); else set.delete(cb.dataset.check);
+            saveCompletedSet(region, set);
+            renderRegionProgress(region);
+            renderTabs(region);
+          });
+        });
+      }
+
+      function selectModule(region, modId, updateHash = true) {
+        const mod = region.modules.find(m => m.id === modId) || region.modules[0];
+        currentRegionId = region.id; currentModuleId = mod.id;
+        curTitle.textContent = `${mod.id}｜${mod.title}`;
+        curPath.textContent = mod.path;
+        frame.src = mod.path;
+        btnOpenNew.href = mod.path;
+        renderRegionSwitcher(); renderRegionProgress(region); renderTabs(region); renderSidebar(region);
+        if (updateHash) history.replaceState(null, '', `#${region.id}/${mod.id}`);
+      }
+      function openRegion(regionId, modId = null, updateHash = true) {
+        const region = REG.regions.find(r => r.id === regionId) || REG.regions[0];
+        homeView.classList.add('hidden'); workspaceView.classList.remove('hidden');
+        setSidebarOpen(!isMobile());
+        selectModule(region, modId || region.modules[0].id, updateHash);
+      }
+      function stepModule(delta) {
+        const region = REG.regions.find(r => r.id === currentRegionId);
+        if (!region) return;
+        const idx = region.modules.findIndex(m => m.id === currentModuleId);
+        selectModule(region, region.modules[(idx + delta + region.modules.length) % region.modules.length].id);
+      }
+
+      document.getElementById('btn-go-home').addEventListener('click', () => showHome(true));
+      document.getElementById('btn-toggle-sidebar').addEventListener('click', () => setSidebarOpen(sidebar.classList.contains('collapsed')));
+      document.getElementById('btn-close-sidebar').addEventListener('click', () => setSidebarOpen(false));
+      sidebarBackdrop.addEventListener('click', () => setSidebarOpen(false));
+      document.getElementById('btn-prev').addEventListener('click', () => stepModule(-1));
+      document.getElementById('btn-next').addEventListener('click', () => stepModule(1));
+      document.getElementById('btn-reload').addEventListener('click', () => { if (frame.src && frame.src !== 'about:blank') frame.src = frame.src; });
+
+      let resizing = false;
+      sidebarResizer.addEventListener('mousedown', e => {
+        if (isMobile()) return;
+        resizing = true; sidebarResizer.classList.add('dragging'); frame.style.pointerEvents = 'none'; e.preventDefault();
+      });
+      sidebarResizer.addEventListener('dblclick', () => document.documentElement.style.setProperty('--sidebar-w', '292px'));
+      window.addEventListener('mousemove', e => { if (resizing) document.documentElement.style.setProperty('--sidebar-w', `${Math.max(200, Math.min(440, e.clientX))}px`); });
+      window.addEventListener('mouseup', () => { if (resizing) { resizing = false; sidebarResizer.classList.remove('dragging'); frame.style.pointerEvents = ''; } });
+
+      document.getElementById('btn-open-guide').addEventListener('click', () => guideModal.classList.add('open'));
+      document.getElementById('btn-close-guide').addEventListener('click', () => guideModal.classList.remove('open'));
+      guideModal.addEventListener('click', e => { if (e.target === guideModal) guideModal.classList.remove('open'); });
+
+      // Exam Hub Modal Data (76 Exam Questions Bilingual Digest)
+      const EXAM_HUB = [
+        { ch: '01｜皮膚系統（考題 B Q10–Q13）', reg: 'exam_focus', mod: '01',
+          desc: '<strong>Langerhans cells</strong> 在 Stratum spinosum（具 Birbeck granules）；<strong>Merkel cells</strong> 具 dense-cored neurosecretory granules；<strong>背部皮膚</strong>為「增厚真皮層（Thick dermis）」但屬薄皮；<strong>Melanocyte</strong> 佔 5%、1:36 角質細胞，膚色由黑色素產量決定非細胞數量。' },
+        { ch: '02｜男性生殖（考題 B Q26）', reg: 'exam_focus', mod: '02',
+          desc: '<strong>Sertoli cells</strong> 在精子變態（Spermiogenesis）中吞噬多餘細胞質（Residual bodies）並構成血睪屏障；辨認輸出小管（鋸齒纖毛）vs 副睪（平整靜纖毛 Stereocilia）、攝護腺（Corpora amylacea）vs 儲精囊（蜂巢褶皺）。' },
+        { ch: '03｜女性生殖（考題 B Q1–Q9）', reg: 'exam_focus', mod: '03',
+          desc: '皮質顆粒移向卵膜＝<strong>Cortical reaction</strong>；子宮頸化生好發＝<strong>Transformation zone</strong>；幼年停滯 <strong>Prophase I</strong>、<strong>Fertilization</strong> 完成第二次減數分裂；<strong>Estrogen</strong> 調控增生期；子宮腺＝<strong>Simple columnar</strong>；<strong>LH</strong> 排卵前 24h 急升；原始濾泡＝<strong>Balbiani body + Annulate lamellae</strong>；次級濾泡＝<strong>Antrum + Liquor folliculi</strong>。' },
+        { ch: '04｜泌尿系統（112-1 真題）', reg: 'exam_focus', mod: '04',
+          desc: '<strong>JGA 近腎絲球器</strong>＝Macula densa（DCT）＋JG cells（輸入小動脈<strong>平滑肌</strong>特化，非內皮！）＋Extraglomerular mesangial（Lacis）cells；輸尿管上 2/3 肌層<strong>內縱外環</strong>；PCT 紅毛糙 vs DCT 淡乾淨。' },
+        { ch: '05｜內分泌系統（考題 A Q9）', reg: 'exam_focus', mod: '05',
+          desc: '<strong>Islets of Langerhans</strong> 在 H&amp;E 淡染且無法區分各細胞；<strong>β cells 數量最多</strong>（電顯見結晶核心 crystalline core，非 α cell 最多）；腎上腺 G-F-R、甲狀腺膠體、腦垂體 Herring bodies 與松果體腦砂。' },
+        { ch: '06｜呼吸系統（考題 B Q14–Q17）', reg: 'exam3_extra', mod: '06',
+          desc: '<strong>Vocal folds（聲帶）</strong>＝Stratified squamous epithelium；<strong>Olfactory epithelium</strong> 不含 Goblet cell；<strong>Bronchiole</strong> 無軟骨無腺體但<strong>有發達平滑肌</strong>；<strong>Type II pneumocyte</strong> 佔 5% 表面積、分泌 Surfactant，並分化修復為 Type I（非反向！）。' },
+        { ch: '07｜眼與耳（考題 B Q18–Q25）', reg: 'exam3_extra', mod: '07',
+          desc: '角膜幹細胞在 <strong>Limbus</strong>；光接受體核在 <strong>Outer nuclear layer</strong>；睫狀體<strong>淺層（內層）上皮無色素</strong>；<strong>Rod cells</strong> 膜盤每天汰換（Cone 非每日固定汰換）；虹彩控瞳孔、睫狀肌控水晶體；<strong>Vestibular membrane</strong> 隔開 endolymph/perilymph；<strong>Scala vestibuli 連卵圓窗</strong>（圓窗是 Scala tympani）；毛細胞 Stereocilia 含 <strong>actin microfilaments</strong>。' },
+        { ch: '08｜消化道（考題 A Q21–Q30）', reg: 'midterm_organs', mod: '08',
+          desc: '<strong>Stomach</strong> 完全不含 adventitia 且無 Goblet cell；<strong>Brunner\'s gland</strong> 在十二指腸；<strong>Duodenum</strong> 杯狀細胞最少、<strong>Ileum</strong> 最多且含 Peyer\'s patches；胃賁門 pit:gland≈1:1；幽門括約肌為加厚<strong>環肌</strong>；<strong>Auerbach\'s plexus</strong> 在 muscularis externa。' },
+        { ch: '09｜肝膽胰（考題 A Q1–Q10）', reg: 'midterm_organs', mod: '09',
+          desc: 'Mallory bodies 非正常構造；<strong>Hepatic sinusoids</strong> 匯入 central vein（不連續型）；Classic lobule 強調血流、Portal lobule 強調膽汁、Acinus Zone 1 氧最高；<strong>Kupffer cells</strong> 來自 Monocytes；<strong>Canal of Hering</strong> 由肝細胞＋膽管細胞構成；<strong>Gallbladder 缺 submucosa</strong>；Phase I 在 <strong>sER＋粒線體</strong>；<strong>Ito cells</strong> 在 Space of Disse 儲維生素 A；<strong>Centroacinar cells 呈淡染</strong>。' },
+        { ch: '10｜循環與免疫（考題 A Q11–Q20, Q31–Q40）', reg: 'midterm_organs', mod: '10',
+          desc: '<strong>Lymph node</strong> 獨有輸入＋輸出淋巴管，<strong>HEV 在 paracortex</strong>；<strong>Tonsil</strong> 無被囊；<strong>Thymus</strong> CLP 由皮髓交界進入、Type I 形成血胸屏障、Single-positive 最後；<strong>FDC 非 APC</strong>；<strong>Spleen central artery 在 white pulp</strong>；<strong>Purkinje fiber</strong> 在 endocardium；<strong>NO</strong> 舒張血管；Atherosclerosis 在 <strong>tunica intima</strong>；<strong>Large vein</strong> 外膜有縱走平滑肌；Precapillary sphincter <strong>舒張</strong>才讓血進微血管床。' },
+        { ch: '11｜基本組織與神經（考題 A Q41–Q50）', reg: 'midterm_organs', mod: '11',
+          desc: '完整神經元非必需 myelin sheath；<strong>Schwann cells</strong> 包無髓鞘纖維但不一定成髓鞘；感覺神經元不一定為 pseudounipolar（嗅/視/聽為 bipolar）；突觸釋放靠 <strong>exocytosis</strong>；<strong>Substance P</strong> 非髓鞘蛋白（MBP/P0/PMP22 才是）；<strong>Auerbach\'s plexus</strong> 可不受中樞調控；小腦 <strong>Purkinje cell 屬 multipolar</strong>（灰質在外、Molecular 最外）。' }
+      ];
+      const examGrid = document.getElementById('exam-hub-grid');
+      examGrid.innerHTML = EXAM_HUB.map(x => `
+        <div class="exam-hub-item">
+          <div class="exam-hub-head"><span>${x.ch}</span></div>
+          <div class="exam-hub-desc">${x.desc}</div>
+          <button type="button" class="exam-hub-go" data-er="${x.reg}" data-em="${x.mod}">↗ 前往該章複習</button>
+        </div>
+      `).join('');
+      examGrid.addEventListener('click', e => {
+        const b = e.target.closest('.exam-hub-go');
+        if (!b) return;
+        examModal.classList.remove('open');
+        openRegion(b.dataset.er, b.dataset.em);
+      });
+      document.getElementById('btn-open-exam-home').addEventListener('click', () => examModal.classList.add('open'));
+      document.getElementById('btn-open-exam-ws').addEventListener('click', () => examModal.classList.add('open'));
+      document.getElementById('btn-close-exam').addEventListener('click', () => examModal.classList.remove('open'));
+      examModal.addEventListener('click', e => { if (e.target === examModal) examModal.classList.remove('open'); });
+
+      // Theme sync
+      const THEME_KEY = 'histo_atlas_theme_v1';
+      let currentTheme = 'dark';
+      try { if (localStorage.getItem(THEME_KEY) === 'light') currentTheme = 'light'; } catch (e) {}
+      function syncThemeToIframe() {
+        try { if (frame && frame.contentWindow) frame.contentWindow.postMessage({ type: 'HISTO_SET_THEME', theme: currentTheme }, '*'); } catch (e) {}
+      }
+      function applyGlobalTheme(theme, persist = true) {
+        currentTheme = theme === 'light' ? 'light' : 'dark';
+        document.documentElement.classList.toggle('atlas-light', currentTheme === 'light');
+        document.querySelectorAll('[data-set-theme]').forEach(btn => btn.classList.toggle('active', btn.dataset.setTheme === currentTheme));
+        if (persist) { try { localStorage.setItem(THEME_KEY, currentTheme); } catch (e) {} }
+        syncThemeToIframe();
+      }
+      document.querySelectorAll('[data-set-theme]').forEach(btn => btn.addEventListener('click', () => applyGlobalTheme(btn.dataset.setTheme, true)));
+      frame.addEventListener('load', () => { syncThemeToIframe(); setTimeout(syncThemeToIframe, 180); });
+      window.addEventListener('message', e => {
+        const d = e.data;
+        if (!d || typeof d !== 'object') return;
+        if (d.type === 'HISTO_THEME_CHANGED' && (d.theme === 'dark' || d.theme === 'light')) applyGlobalTheme(d.theme, true);
+        else if (d.type === 'HISTO_NAV' && d.region) openRegion(d.region, d.mod || null, true);
+      });
+
+      function handleHashRoute() {
+        const h = (location.hash || '').replace(/^#/, '');
+        if (!h || h === 'home') { showHome(false); return; }
+        const parts = h.split('/');
+        const reg = REG.regions.find(r => r.id === parts[0]);
+        if (reg) openRegion(reg.id, parts[1] || null, false);
+        else showHome(false);
+      }
+
+      applyGlobalTheme(currentTheme, false);
+      window.addEventListener('hashchange', handleHashRoute);
+      handleHashRoute();
+    })();
+  </script>
+</body>
+</html>

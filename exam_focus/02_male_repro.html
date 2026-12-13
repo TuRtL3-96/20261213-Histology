@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02｜MALE REPRO｜男性生殖系統（Male Reproductive System）</title>
+  <link rel="stylesheet" href="../assets/histo_core.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand-block">
+          <span class="chapter-tag" style="background:var(--violet-dim);border-color:var(--violet-bd);color:var(--violet);">02｜MALE REPRO</span>
+          <div>
+            <h1>男性生殖系統（Male Reproductive System）</h1>
+            <div class="sub">生精小管・Sertoli vs. Leydig 細胞・睪丸網→輸出小管→副睪→輸精管・攝護腺 vs. 儲精囊・考題 Q26 詳解</div>
+          </div>
+        </div>
+        <div class="tool-actions">
+          <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
+          <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+          <a class="btn btn-cyan" href="https://histologyguide.com/slidebox/18-male-reproductive-system.html" target="_blank" rel="noopener">🔬 Histology Guide 玻片箱 ↗</a>
+        </div>
+      </div>
+
+      <div class="nav-search-row">
+        <nav class="tab-nav">
+          <button type="button" class="tab-btn active" data-tab="svg">🧬 互動結構圖與判讀</button>
+          <button type="button" class="tab-btn" data-tab="slides">🖼️ 真實切片圖庫 (5 張)</button>
+          <button type="button" class="tab-btn" data-tab="pk">⚔️ 必考比較表與重點整理</button>
+          <button type="button" class="tab-btn" data-tab="drill">⌨️ 英文零容錯拼字測驗 (18 題)</button>
+        </nav>
+        <div class="page-search-wrap">
+          <input type="text" class="page-search-input" placeholder="🔍 搜尋男性生殖（如：Sertoli, Leydig, stereocilia, corpora amylacea...）" />
+          <span class="search-cnt"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- TAB 1: INTERACTIVE SVG -->
+    <section id="tab-svg" class="tab-panel active">
+      <div class="lead-banner">
+        <div class="mnemonic-line">⚡ 精子通道順序口訣：S-E-V-E-N UP（Seminiferous → Epididymis → Vas deferens → Ejaculatory duct → Urethra）；輸出小管「鋸齒纖毛」、副睪「平滑靜纖毛」！</div>
+        <p>對齊課堂實習清單（Testis, Rete testis, Efferent tubules, Epididymis, Spermatic cord, Prostate, Seminal vesicle, Sperm），點擊下方 SVG 任一節點查看判讀與考題陷阱。</p>
+      </div>
+
+      <div class="svg-split">
+        <div class="svg-stage">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+            <strong style="font-size:0.95rem;">男性生殖管道演變（1→5）與兩大附屬腺體 PK 互動圖</strong>
+            <span class="badge b-violet">點擊任一節點查看中英文考點</span>
+          </div>
+          
+          <svg id="ch-svg" class="histo-svg" viewBox="0 0 820 520" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="ma-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M 0 1 L 10 5 L 0 9 z" fill="#a855f7"/></marker>
+            </defs>
+            <!-- Flow arrows -->
+            <line x1="216" y1="95" x2="258" y2="95" stroke="#a855f7" stroke-width="2.2" marker-end="url(#ma-v)"/>
+            <line x1="436" y1="95" x2="478" y2="95" stroke="#a855f7" stroke-width="2.2" marker-end="url(#ma-v)"/>
+            <line x1="656" y1="95" x2="686" y2="95" stroke="#a855f7" stroke-width="2.2" marker-end="url(#ma-v)"/>
+            <path d="M 740 140 L 740 206 L 620 206" fill="none" stroke="#a855f7" stroke-width="2.2" marker-end="url(#ma-v)"/>
+            <line x1="430" y1="206" x2="386" y2="206" stroke="#a855f7" stroke-width="2.2" marker-end="url(#ma-v)"/>
+
+            <g class="svg-node selected" data-node="seminiferous">
+              <rect class="node-ring" x="20" y="42" width="198" height="106" rx="12" fill="none" stroke="#a855f7" stroke-width="3"/>
+              <rect class="node-bg" x="24" y="46" width="190" height="98" rx="10" fill="#1d112b" stroke="#a855f7" stroke-width="1.8"/>
+              <text x="119" y="72" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="800">1. 生精小管</text>
+              <text class="svg-title-txt" x="119" y="94" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">Seminiferous Tubule</text>
+              <text x="119" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10.5">Sertoli（吞殘體＋血睪屏障）</text>
+              <text x="119" y="130" text-anchor="middle" fill="#94a3b8" font-size="10">間質＝Leydig（分泌睪固酮）</text>
+            </g>
+
+            <g class="svg-node" data-node="rete">
+              <rect class="node-ring" x="256" y="42" width="182" height="106" rx="12" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="260" y="46" width="174" height="98" rx="10" fill="#0d1d30" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="347" y="72" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">2. 睪丸網</text>
+              <text class="svg-title-txt" x="347" y="94" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">Rete Testis</text>
+              <text x="347" y="114" text-anchor="middle" fill="#cbd5e1" font-size="10.5">迷宮狀吻合管道</text>
+              <text x="347" y="130" text-anchor="middle" fill="#94a3b8" font-size="10">單層立方上皮＋單一初級纖毛</text>
+            </g>
+
+            <g class="svg-node" data-node="efferent">
+              <rect class="node-ring" x="476" y="42" width="182" height="106" rx="12" fill="none" stroke="#f59e0b" stroke-width="3"/>
+              <rect class="node-bg" x="480" y="46" width="174" height="98" rx="10" fill="#21170a" stroke="#f59e0b" stroke-width="1.6"/>
+              <text x="567" y="72" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">3. 輸出小管</text>
+              <text class="svg-title-txt" x="567" y="94" text-anchor="middle" fill="#f8fafc" font-size="12.5" font-weight="700">Efferent Ductules</text>
+              <text x="567" y="114" text-anchor="middle" fill="#fde68a" font-size="10.5">★鋸齒波浪管腔 (Scalloped)</text>
+              <text x="567" y="130" text-anchor="middle" fill="#94a3b8" font-size="10">高柱纖毛細胞＋矮吸收細胞</text>
+            </g>
+
+            <g class="svg-node" data-node="epididymis">
+              <rect class="node-ring" x="684" y="42" width="118" height="106" rx="12" fill="none" stroke="#10b981" stroke-width="3"/>
+              <rect class="node-bg" x="688" y="46" width="110" height="98" rx="10" fill="#09211a" stroke="#10b981" stroke-width="1.8"/>
+              <text x="743" y="72" text-anchor="middle" fill="#10b981" font-size="12" font-weight="800">4. 副睪</text>
+              <text class="svg-title-txt" x="743" y="94" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Epididymis</text>
+              <text x="743" y="114" text-anchor="middle" fill="#a7f3d0" font-size="10">平整管腔＋</text>
+              <text x="743" y="130" text-anchor="middle" fill="#a7f3d0" font-size="10">長 Stereocilia</text>
+            </g>
+
+            <g class="svg-node" data-node="vas">
+              <rect class="node-ring" x="428" y="164" width="194" height="88" rx="12" fill="none" stroke="#f43f5e" stroke-width="3"/>
+              <rect class="node-bg" x="432" y="168" width="186" height="80" rx="10" fill="#291019" stroke="#f43f5e" stroke-width="1.8"/>
+              <text x="525" y="191" text-anchor="middle" fill="#fb7185" font-size="12" font-weight="800">5. 輸精管 Ductus Deferens</text>
+              <text class="svg-title-txt" x="525" y="212" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">極厚 3 層平滑肌（內縱/中環/外縱）</text>
+              <text x="525" y="232" text-anchor="middle" fill="#cbd5e1" font-size="10">偽複層柱狀＋靜纖毛・星狀窄腔</text>
+            </g>
+
+            <g class="svg-node" data-node="sertoli">
+              <rect class="node-ring" x="20" y="164" width="366" height="88" rx="12" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="24" y="168" width="358" height="80" rx="10" fill="#0d1b2c" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="203" y="191" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">★ 考題 Q26 核心：Sertoli Cell &amp; 血睪屏障 (BTB)</text>
+              <text class="svg-title-txt" x="203" y="212" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">於 Spermiogenesis 吞噬多餘細胞質 (Residual body)</text>
+              <text x="203" y="232" text-anchor="middle" fill="#cbd5e1" font-size="10">Tight junctions 分隔 Basal 與 Adluminal 腔室；分泌 ABP &amp; Inhibin</text>
+            </g>
+
+            <!-- ACCESSORY GLANDS -->
+            <text x="410" y="294" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="800">── 男性附屬腺體 Accessory Glands（切片 PK 超高頻！）──</text>
+
+            <g class="svg-node" data-node="prostate">
+              <rect class="node-ring" x="20" y="310" width="376" height="178" rx="12" fill="none" stroke="#f59e0b" stroke-width="3"/>
+              <rect class="node-bg" x="24" y="314" width="368" height="170" rx="10" fill="#21170a" stroke="#f59e0b" stroke-width="1.8"/>
+              <circle cx="96" cy="400" r="34" fill="rgba(245,158,11,0.16)" stroke="#f59e0b" stroke-width="1.8"/>
+              <circle cx="96" cy="400" r="22" fill="none" stroke="#fde047" stroke-width="1.4"/>
+              <circle cx="96" cy="400" r="11" fill="rgba(253,224,71,0.35)"/>
+              <text x="150" y="352" fill="#fbbf24" font-size="13" font-weight="800">攝護腺 Prostate Gland</text>
+              <text class="svg-title-txt" x="150" y="376" fill="#f8fafc" font-size="11.5" font-weight="700">★ 澱粉樣小體 Corpora amylacea</text>
+              <text x="150" y="398" fill="#cbd5e1" font-size="10.5">• 腺泡腔內同心圓粉紅鈣化小體</text>
+              <text x="150" y="418" fill="#cbd5e1" font-size="10.5">• 間質富含緻密纖維平滑肌 (Fibromuscular)</text>
+              <text x="150" y="438" fill="#cbd5e1" font-size="10.5">• 分 3 區：移行區(BPH)／周邊區(癌 70%)</text>
+              <text x="150" y="458" fill="#94a3b8" font-size="10">分泌 PSA、檸檬酸、酸性磷酸酶</text>
+            </g>
+
+            <g class="svg-node" data-node="seminal">
+              <rect class="node-ring" x="424" y="310" width="376" height="178" rx="12" fill="none" stroke="#10b981" stroke-width="3"/>
+              <rect class="node-bg" x="428" y="314" width="368" height="170" rx="10" fill="#09211a" stroke="#10b981" stroke-width="1.8"/>
+              <path d="M460 370 Q475 350 490 370 T520 370 T550 370 M460 400 Q475 380 490 400 T520 400 T550 400 M460 430 Q475 410 490 430 T520 430 T550 430" fill="none" stroke="#34d399" stroke-width="3"/>
+              <text x="572" y="352" fill="#34d399" font-size="13" font-weight="800">儲精囊 Seminal Vesicle</text>
+              <text class="svg-title-txt" x="572" y="376" fill="#f8fafc" font-size="11.5" font-weight="700">★ 蜂巢迷宮狀黏膜褶皺</text>
+              <text x="572" y="398" fill="#cbd5e1" font-size="10.5">• 一級/二級/三級複雜分枝吻合</text>
+              <text x="572" y="418" fill="#cbd5e1" font-size="10.5">• 偽複層柱狀上皮含黃棕脂褐素</text>
+              <text x="572" y="438" fill="#cbd5e1" font-size="10.5">• 外圍具內環外縱厚平滑肌</text>
+              <text x="572" y="458" fill="#94a3b8" font-size="10">分泌果糖（Fructose）供精子能量</text>
+            </g>
+          </svg>
+        </div>
+        <aside class="inspector-card" id="ch-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: REAL SLIDES -->
+    <section id="tab-slides" class="tab-panel">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🖼️ 男性生殖系統（Male Reproductive System）真實切片圖庫（Wikimedia 開放授權實拍＋40x 虛擬顯微鏡＋本機 Ctrl+V 貼圖槽）</div>
+        <p>點擊任一張切片開啟<strong>燈箱放大縮放</strong>；按「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可替換成你的個人複習截圖（僅存於本機 IndexedDB，絕不上傳 GitHub）。</p>
+      </div>
+      <div class="slides-grid">
+        
+        <article class="slide-card" data-slide-id="male_s1_testis" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seminiferous_tubules_of_the_testis.jpg?width=900" alt="Testis — Seminiferous Tubules & Leydig Cells" loading="lazy" />
+            <span class="slide-stain-pill">H&E｜對應實習玻片 Testis</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開切片（可檢查網路或點下方貼上本機截圖）</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">1. 睪丸：生精小管與 Leydig 細胞</div>
+                <div class="slide-en">Testis — Seminiferous Tubules & Leydig Cells</div>
+              </div>
+              <span class="badge b-violet">必考核心</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>管內分層生精：</strong>由基底往管腔見精原細胞、粗大初級精母細胞、精細胞與 <span class="recall">Spermatozoa</span>。</li>
+              <li><strong>支持與吞噬：</strong><span class="recall">Sertoli cells</span> 核大淡染具明顯核仁，吞噬精子變態產生的 <span class="recall">Residual bodies</span>（考題 Q26）。</li>
+              <li><strong>間質內分泌：</strong>管間結締組織見成團嗜酸性 <span class="recall">Leydig cells</span>，受 LH 刺激分泌睪固酮。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-159-testis/18-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (OpenStax / CC BY)</div>
+          </div>
+        </article>
+
+        <article class="slide-card" data-slide-id="male_s2_epi" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Epididymis_histology.jpg?width=900" alt="Epididymis — Pseudostratified with Stereocilia" loading="lazy" />
+            <span class="slide-stain-pill">H&E｜對應實習玻片 Epididymis</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開切片（可檢查網路或點下方貼上本機截圖）</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">2. 副睪（平滑管腔＋長靜纖毛）</div>
+                <div class="slide-en">Epididymis — Pseudostratified with Stereocilia</div>
+              </div>
+              <span class="badge b-emerald">上皮必考</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>經典上皮：</strong><span class="recall">Pseudostratified columnar epithelium with stereocilia</span>，管腔圓滑整齊。</li>
+              <li><strong>腔內內容物：</strong>常見密集深染的精子團，與鋸齒波浪狀的 <span class="recall">Efferent ductules</span> 明顯區隔。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-160-epididymis/18-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (CC BY-SA)</div>
+          </div>
+        </article>
+
+        <article class="slide-card" data-slide-id="male_s3_vas" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Vas_deferens_-_low_mag.jpg?width=900" alt="Ductus Deferens (Vas Deferens)" loading="lazy" />
+            <span class="slide-stain-pill">H&E｜對應實習玻片 Spermatic cord</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開切片（可檢查網路或點下方貼上本機截圖）</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">3. 輸精管（超厚三層平滑肌）</div>
+                <div class="slide-en">Ductus Deferens (Vas Deferens)</div>
+              </div>
+              <span class="badge b-rose">PK 輸尿管</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>誇張肌壁：</strong>三層平滑肌（<span class="recall">Inner longitudinal, middle circular, outer longitudinal</span>）佔據絕大部分管壁厚度。</li>
+              <li><strong>星狀窄腔：</strong>內襯偽複層柱狀上皮與靜纖毛，射精時強烈蠕動將精子推進射精管。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-161-spermatic-cord/18-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Nephron, CC BY-SA 3.0)</div>
+          </div>
+        </article>
+
+        <article class="slide-card" data-slide-id="male_s4_prostate" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Prostate_-_corpora_amylacea_-_high_mag.jpg?width=900" alt="Prostate Gland — Corpora Amylacea" loading="lazy" />
+            <span class="slide-stain-pill">H&E｜對應實習玻片 Prostate</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開切片（可檢查網路或點下方貼上本機截圖）</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">4. 攝護腺（澱粉樣小體＋肌間質）</div>
+                <div class="slide-en">Prostate Gland — Corpora Amylacea</div>
+              </div>
+              <span class="badge b-amber">秒殺地標</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>秒殺特徵：</strong>腺泡腔內見同心圓粉紅層狀的 <span class="recall">Corpora amylacea（Prostatic concretions）</span>，隨年齡增加更常見。</li>
+              <li><strong>間質特徵：</strong>腺體間充滿粗厚嗜酸性 <span class="recall">Fibromuscular stroma（纖維肌性間質）</span>。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-162-prostate/18-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Nephron, CC BY-SA 3.0)</div>
+          </div>
+        </article>
+
+        <article class="slide-card" data-slide-id="male_s5_sv" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Seminal_vesicle_-_low_mag.jpg?width=900" alt="Seminal Vesicle — Honeycombed Mucosa" loading="lazy" />
+            <span class="slide-stain-pill">H&E｜對應實習玻片 Seminal vesicle</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開切片（可檢查網路或點下方貼上本機截圖）</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">5. 儲精囊（蜂巢迷宮褶皺）</div>
+                <div class="slide-en">Seminal Vesicle — Honeycombed Mucosa</div>
+              </div>
+              <span class="badge b-cyan">PK 攝護腺</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>迷宮褶皺：</strong>黏膜高度分枝吻合成錯綜複雜的蜂巢狀皺褶，<strong>無</strong>澱粉樣小體。</li>
+              <li><strong>分泌功能：</strong>製造約 70% 精液，富含 <span class="recall">Fructose（果糖）</span>與前列腺素。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-163-seminal-vesicle/18-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Nephron, CC BY-SA 3.0)</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 3: PK TABLES -->
+    <section id="tab-pk" class="tab-panel">
+      
+      <div class="card" data-searchable>
+        <div class="card-title"><span>⚔️ 男性生殖管道由內到外演變 PK 表</span><span class="badge b-violet">開背誦遮罩刷題</span></div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead><tr><th>管道名稱</th><th>上皮類型</th><th>管腔輪廓</th><th>平滑肌＆核心功能</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Seminiferous tubule</strong></td><td><span class="recall">複層生精上皮＋Sertoli 細胞</span></td><td>圓形，內見各期生精細胞與精子尾</td><td>管周肌樣細胞（Myoid cells）收縮推送精子</td></tr>
+              <tr><td><strong>Rete testis</strong></td><td><span class="recall">單層扁平至立方（單一纖毛）</span></td><td>不規則迷宮網狀通道</td><td>位在緻密縱隔結締組織內</td></tr>
+              <tr><td><strong>Efferent ductules</strong></td><td><span class="recall">高柱纖毛＋矮立方吸收交替</span></td><td><span class="recall">鋸齒波浪狀（Scalloped）</span></td><td>薄環狀平滑肌；纖毛推精子＋吸收水分</td></tr>
+              <tr><td><strong>Epididymis</strong></td><td><span class="recall">偽複層柱狀＋長 Stereocilia</span></td><td>圓滑整齊、滿載精子團</td><td>平滑肌漸增；精子成熟與儲存、吸收 90% 液體</td></tr>
+              <tr><td><strong>Ductus deferens</strong></td><td><span class="recall">偽複層柱狀＋靜纖毛</span></td><td>星狀窄小管腔</td><td><span class="recall">超厚三層平滑肌（內縱、中環、外縱）</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card" data-searchable>
+        <div class="card-title"><span>⚔️ Sertoli Cell vs. Leydig Cell 雙強對照</span><span class="badge b-cyan">內分泌與支持分工</span></div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead><tr><th>項目</th><th>Sertoli cell（支持細胞）</th><th>Leydig cell（間質細胞）</th></tr></thead>
+            <tbody>
+              <tr><td><strong>位置</strong></td><td>生精小管<strong>內</strong>（基底膜一路伸至管腔）</td><td>生精小管<strong>外</strong>間質結締組織</td></tr>
+              <tr><td><strong>調控荷爾蒙</strong></td><td><span class="recall">FSH</span>（＆睪固酮）</td><td><span class="recall">LH</span></td></tr>
+              <tr><td><strong>主要分泌物</strong></td><td><span class="recall">ABP（雄激素結合蛋白）、Inhibin、AMH</span></td><td><span class="recall">Testosterone（睪固酮）</span></td></tr>
+              <tr><td><strong>經典顯微／功能考點</strong></td><td>構成血睪屏障；於 Spermiogenesis <span class="recall">吞噬 Residual body（考題 Q26）</span></td><td>嗜酸性多角形、豐富 sER 與脂滴、電顯見 <span class="recall">Reinke crystals</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: STRICT ENGLISH SPELLING DRILL -->
+    <section id="tab-drill" class="tab-panel">
+      <div class="card">
+        <div id="ch-spelling-drill"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM EXAM HINTS ACCORDION -->
+    <details class="exam-card" open>
+      <summary>
+        <span>📝 男性生殖系統｜考題 Q26 與高頻必殺陷阱</span>
+        <span class="badge b-amber">涵蓋新考題 B Q26＋實習全清單</span>
+      </summary>
+      <div class="exam-body">
+        <div class="exam-sec">
+          <h4>🎯 中英文核心考點精萃（High-Yield Bilingual Points）</h4>
+          <ul>
+            <li><strong>新考題 B Q26（原題必背）：</strong>在精子變態過程（<strong>Spermiogenesis</strong>）中，負責清除吞噬多餘精子細胞質（Residual body）的細胞為 <strong>Sertoli cells（支持細胞）</strong>！</li>
+            <li><strong>血睪屏障（Blood-testis barrier）：</strong>由相鄰 <strong>Sertoli cells</strong> 的緊密接合（Tight junctions）形成，將生精上皮分為 Basal compartment（含精原細胞）與 Adluminal compartment（含初級精母細胞以後，防止自體免疫攻擊）。</li>
+            <li><strong>精液成分分工：</strong>儲精囊佔 70%（果糖 Fructose）、攝護腺佔 20–30%（PSA、檸檬酸、液化精液）、尿道球腺 Cowper's gland 分泌潤滑黏液。</li>
+          </ul>
+        </div>
+        <div class="exam-sec trap">
+          <h4>⚠️ 歷屆考題必殺陷阱（Exam Trap-Busters）</h4>
+          <ul>
+            <li><strong>陷阱 1：</strong><strong>Myoid cells（肌樣細胞）</strong>是在生精小管基底膜外側收縮推送精子的扁平細胞，<strong>不會</strong>吞噬殘餘體（吞噬是 Sertoli cell！）。</li>
+            <li><strong>陷阱 2：</strong><strong>Stereocilia（副睪靜纖毛）</strong>本質上是超長微絨毛（含 Actin），不會自己擺動；真正會擺動推精子的是 <strong>Efferent ductules</strong> 的真纖毛（Cilia）！</li>
+            <li><strong>陷阱 3：</strong>別把 <strong>Prostate（Corpora amylacea＋厚肌間質）</strong>與 <strong>Seminal vesicle（蜂巢迷宮褶皺＋脂褐素）</strong>搞混。</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <script src="../assets/histo_core.js"></script>
+  <script>
+    const CH_SVG_DATA = {"seminiferous": {"tag": "TESTIS｜生精核心", "badgeClass": "b-violet", "title": "生精小管與間質萊氏細胞", "en": "Seminiferous Tubule & Leydig Cells", "clues": "小管壁為複層生精上皮：由基底膜往管腔依序為 Spermatogonia → 最大顆染色質絲狀的 Primary spermatocytes → Spermatids → 具長尾的 Spermatozoa。小管間隙見嗜酸性多角形 Leydig cells（電顯見 Reinke crystals）。", "trap": "Secondary spermatocytes 壽命極短（迅速進入第二次減數分裂），在一般切片幾乎看不到！"}, "sertoli": {"tag": "考題 B Q26｜必考細胞", "badgeClass": "b-cyan", "title": "支持細胞與血睪屏障", "en": "Sertoli Cell & Blood-Testis Barrier", "clues": "核呈淡染三角形／卵圓形並帶有一顆極明顯的核仁（Prominent nucleolus），位在基底膜附近。", "trap": "★ 新考題 Q26 正解：在精子變態過程（Spermiogenesis）中，負責清除吞噬多餘細胞質（Residual body）的就是 Sertoli cells！此外 Sertoli cells 透過緊密接合構成血睪屏障，並受 FSH 刺激分泌 ABP 與 Inhibin。"}, "rete": {"tag": "DUCT｜睪丸縱隔內", "badgeClass": "b-cyan", "title": "睪丸網", "en": "Rete Testis", "clues": "位於睪丸縱隔（Mediastinum testis）緻密結締組織內的網狀吻合不規則管道，內襯單層扁平至單層立方上皮，頂端具單一初級纖毛與短微絨毛。", "trap": "切勿把睪丸網誤認成血管或淋巴管：周圍是緻密縱隔結締組織且管腔內常見游離精子。"}, "efferent": {"tag": "DUCT｜鋸齒管腔", "badgeClass": "b-amber", "title": "輸出小管", "en": "Efferent Ductules (Ductuli Efferentes)", "clues": "高柱狀纖毛細胞（擺動推精子）與矮立方非纖毛吸收細胞交替排列，形成獨一無二的「波浪鋸齒狀（Scalloped / Saw-toothed）」管腔輪廓！", "trap": "與副睪同在副睪頭部附近出現：看到管腔波浪鋸齒狀＝輸出小管；看到管腔圓滑平整配超長靜纖毛＝副睪！"}, "epididymis": {"tag": "DUCT｜長靜纖毛地標", "badgeClass": "b-emerald", "title": "副睪", "en": "Epididymis", "clues": "單一高度盤曲管道，橫切面呈現多個圓整光滑的管腔（內滿團狀精子），上皮為偽複層柱狀配超長靜纖毛（Pseudostratified columnar with stereocilia），基底具基底細胞。", "trap": "Stereocilia 是長微絨毛（核心為肌動蛋白微絲，吸收 90% 睪丸液），不是真纖毛（不含微管）！"}, "vas": {"tag": "SPERMATIC CORD｜超厚三層肌", "badgeClass": "b-rose", "title": "輸精管（精索內）", "en": "Ductus Deferens (Vas Deferens)", "clues": "管腔極小呈星狀摺疊，偽複層柱狀＋靜纖毛，外包誇張厚實的三層平滑肌（Inner longitudinal, middle circular, outer longitudinal），周圍伴行蔓狀靜脈叢（Pampiniform plexus）。", "trap": "與輸尿管 PK：輸精管平滑肌厚到幾乎佔滿整個管壁，且上皮具靜纖毛（非移形上皮）！"}, "prostate": {"tag": "GLAND｜澱粉樣小體", "badgeClass": "b-amber", "title": "攝護腺", "en": "Prostate Gland", "clues": "30–50 個管泡狀腺體埋在極豐富的纖維平滑肌間質（Fibromuscular stroma）中，腺泡內常見粉紅色同心圓層狀的澱粉樣小體（Prostatic concretions / Corpora amylacea）。", "trap": "臨床必背：良性攝護腺肥大（BPH）好發於移行區（Transition zone）；攝護腺癌約 70% 好發於周邊區（Peripheral zone）。"}, "seminal": {"tag": "GLAND｜蜂巢迷宮褶皺", "badgeClass": "b-emerald", "title": "儲精囊", "en": "Seminal Vesicle", "clues": "黏膜高度摺疊並互相吻合成蜂巢迷宮狀的假腔室，偽複層柱狀上皮細胞含黃棕色脂褐素（Lipofuscin），分泌富含果糖（Fructose）的鹼性精液（佔精液約 70%）。", "trap": "儲精囊「不儲存精子」（儲存在副睪尾與輸精管壺腹），且絕無 Corpora amylacea！"}};
+    const CH_TERMS = [{"en": "Seminiferous tubule", "zh": "生精小管", "cat": "睪丸", "clue": "睪丸內製造精子的盤曲小管，具複層生精上皮"}, {"en": "Sertoli cell", "alt": ["Sertoli cells"], "zh": "支持細胞", "cat": "考題 Q26", "clue": "核淡染具明顯核仁，構成血睪屏障並在精子變態時吞噬殘餘體"}, {"en": "Leydig cell", "alt": ["Leydig cells", "Interstitial cell"], "zh": "萊氏細胞（間質細胞）", "cat": "睪丸間質", "clue": "位於生精小管間隙，受 LH 刺激分泌睪固酮，電顯見 Reinke crystals"}, {"en": "Spermiogenesis", "zh": "精子變態（精子形成）", "cat": "考題 Q26", "clue": "圓形精細胞（Spermatid）變形為有頂體與長尾精子的成熟過程"}, {"en": "Blood-testis barrier", "zh": "血睪屏障", "cat": "生精保護", "clue": "由相鄰 Sertoli 細胞緊密接合構成，分隔基底與近腔室"}, {"en": "Tunica albuginea", "zh": "白膜", "cat": "睪丸被膜", "clue": "包覆睪丸的緻密纖維結締組織被囊"}, {"en": "Rete testis", "zh": "睪丸網", "cat": "生殖管道", "clue": "位於睪丸縱隔的網狀吻合管道，單層立方上皮"}, {"en": "Efferent ductules", "alt": ["Efferent tubules", "Ductuli efferentes"], "zh": "輸出小管", "cat": "生殖管道", "clue": "高柱纖毛與矮吸收細胞交替排列，管腔呈波浪鋸齒狀"}, {"en": "Epididymis", "zh": "副睪", "cat": "生殖管道", "clue": "管腔圓滑平整、內襯偽複層柱狀上皮配長靜纖毛，內見精子團"}, {"en": "Stereocilia", "zh": "靜纖毛", "cat": "副睪地標", "clue": "副睪上皮頂端的超長微絨毛（含肌動蛋白），負責吸收液體"}, {"en": "Ductus deferens", "alt": ["Vas deferens"], "zh": "輸精管", "cat": "精索管道", "clue": "星狀窄管腔配極厚三層平滑肌（內縱、中環、外縱）"}, {"en": "Spermatic cord", "zh": "精索", "cat": "生殖管道", "clue": "包覆輸精管、睪丸動脈與蔓狀靜脈叢的索狀構造"}, {"en": "Prostate gland", "alt": ["Prostate"], "zh": "攝護腺（前列腺）", "cat": "附屬腺體", "clue": "纖維肌性間質豐富，腺泡腔內見粉紅同心圓澱粉樣小體"}, {"en": "Corpora amylacea", "alt": ["Prostatic concretions"], "zh": "澱粉樣小體（前列腺結石）", "cat": "攝護腺地標", "clue": "攝護腺腺泡內的同心圓嗜酸性糖蛋白鈣化小體"}, {"en": "Seminal vesicle", "zh": "儲精囊", "cat": "附屬腺體", "clue": "黏膜高度分枝吻合成蜂巢迷宮狀，分泌含果糖的精液"}, {"en": "Spermatogonium", "alt": ["Spermatogonia"], "zh": "精原細胞", "cat": "生精細胞", "clue": "緊貼生精小管基底膜的有絲分裂幹細胞"}, {"en": "Primary spermatocyte", "zh": "初級精母細胞", "cat": "生精細胞", "clue": "生精上皮中體積最大、核染色質呈粗絲狀的減數分裂細胞"}, {"en": "Acrosome", "zh": "頂體", "cat": "精子構造", "clue": "覆蓋精子頭部前方、源自高基氏體的酵素帽"}];
+    window.addEventListener('DOMContentLoaded', () => {
+      window.HistoCore.initSvgInspector('#ch-svg', 'ch-inspector', CH_SVG_DATA, "seminiferous");
+      window.HistoCore.initSpellingDrill('ch-spelling-drill', CH_TERMS);
+    });
+  </script>
+</body>
+</html>

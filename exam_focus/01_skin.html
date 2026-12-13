@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01｜皮膚系統 Skin (Integumentary System)</title>
+  <link rel="stylesheet" href="../assets/histo_core.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand-block">
+          <span class="chapter-tag" style="background:var(--amber-dim);border-color:var(--amber-bd);color:var(--amber);">01｜SKIN</span>
+          <div>
+            <h1>皮膚系統（Integumentary System / Skin）</h1>
+            <div class="sub">表皮 5 層（Basale → Corneum）・4 種表皮細胞・厚皮 vs. 薄皮・汗腺與皮脂腺・Meissner &amp; Pacinian 小體</div>
+          </div>
+        </div>
+        <div class="tool-actions">
+          <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
+          <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+          <a class="btn btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 Histology Guide 皮膚玻片箱 ↗</a>
+        </div>
+      </div>
+
+      <div class="nav-search-row">
+        <nav class="tab-nav">
+          <button type="button" class="tab-btn active" data-tab="svg">🧬 互動結構圖與判讀</button>
+          <button type="button" class="tab-btn" data-tab="slides">🖼️ 真實切片圖庫 (7 張)</button>
+          <button type="button" class="tab-btn" data-tab="pk">⚔️ 必考比較表與細胞總覽</button>
+          <button type="button" class="tab-btn" data-tab="drill">⌨️ 英文零容錯拼字測驗 (20 題)</button>
+        </nav>
+        <div class="page-search-wrap">
+          <input type="text" class="page-search-input" placeholder="🔍 搜尋皮膚構造（如：lucidum, Langerhans, apocrine, Meissner...）" />
+          <span class="search-cnt"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- TAB 1: INTERACTIVE SVG SKIN DIAGRAM -->
+    <section id="tab-svg" class="tab-panel active">
+      <div class="lead-banner">
+        <div class="mnemonic-line">⚡ 表皮由淺到深 5 層口訣：<strong>C</strong>ome, <strong>L</strong>et's <strong>G</strong>et <strong>S</strong>un <strong>B</strong>urned（Corneum → Lucidum → Granulosum → Spinosum → Basale）</div>
+        <p>皮膚佔全身體重 <strong>15–20%</strong>，為人體最大器官。<strong>表皮（Epidermis）源自外胚層（Ectoderm）</strong>，<strong>真皮（Dermis）源自中胚層（Mesoderm）</strong>；點選下方 SVG 任一構造查看顯微鏡辨認關鍵。</p>
+      </div>
+
+      <div class="svg-split">
+        <div class="svg-stage">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+            <strong style="font-size:0.95rem;">皮膚分層與附屬構造互動切面圖（左：厚皮 5 層特徵｜右：薄皮毛囊腺體特徵）</strong>
+            <span class="badge b-amber">點擊任一區域高亮檢視</span>
+          </div>
+
+          <svg id="skin-svg" class="histo-svg" viewBox="0 0 820 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="皮膚分層與附屬構造互動示意圖">
+            <!-- Background Zone Dividers -->
+            <line x1="365" y1="16" x2="365" y2="542" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 5"/>
+            <text x="182" y="30" text-anchor="middle" fill="#f59e0b" font-size="12" font-weight="800">厚皮 THICK SKIN（手掌／腳底：5 層齊全）</text>
+            <text x="595" y="30" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">薄皮 THIN SKIN（體表／頭皮／腋窩：含附屬構造）</text>
+
+            <!-- LEFT: EPIDERMIS 5 LAYERS -->
+            <g class="svg-node selected" data-node="corneum">
+              <rect class="node-ring" x="24" y="42" width="320" height="58" rx="9" fill="none" stroke="#fde047" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="46" width="312" height="50" rx="7" fill="#3b2618" stroke="#f59e0b" stroke-width="1.6"/>
+              <text x="184" y="68" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="800">1. 角質層 Stratum corneum</text>
+              <text x="184" y="86" text-anchor="middle" fill="#cbd5e1" font-size="10.5">無核扁平死角質細胞・厚皮最厚的一層</text>
+            </g>
+
+            <g class="svg-node" data-node="lucidum">
+              <rect class="node-ring" x="24" y="104" width="320" height="40" rx="9" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="108" width="312" height="32" rx="7" fill="#172f47" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="184" y="128" text-anchor="middle" fill="#bae6fd" font-size="12" font-weight="800">2. 透明層 Stratum lucidum（★僅厚皮可見！）</text>
+            </g>
+
+            <g class="svg-node" data-node="granulosum">
+              <rect class="node-ring" x="24" y="148" width="320" height="44" rx="9" fill="none" stroke="#a855f7" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="152" width="312" height="36" rx="7" fill="#2b1742" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="184" y="174" text-anchor="middle" fill="#e9d5ff" font-size="12" font-weight="800">3. 顆粒層 Stratum granulosum（深紫嗜鹼顆粒）</text>
+            </g>
+
+            <g class="svg-node" data-node="spinosum">
+              <rect class="node-ring" x="24" y="196" width="320" height="58" rx="9" fill="none" stroke="#fb7185" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="200" width="312" height="50" rx="7" fill="#3b1626" stroke="#fb7185" stroke-width="1.6"/>
+              <text x="184" y="221" text-anchor="middle" fill="#fecdd3" font-size="12.5" font-weight="800">4. 棘狀層 Stratum spinosum</text>
+              <text x="184" y="239" text-anchor="middle" fill="#cbd5e1" font-size="10.5">多角形棘細胞（橋粒棘突）＋ Langerhans 細胞</text>
+            </g>
+
+            <g class="svg-node" data-node="basale">
+              <rect class="node-ring" x="24" y="258" width="320" height="50" rx="9" fill="none" stroke="#10b981" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="262" width="312" height="42" rx="7" fill="#0d2e24" stroke="#10b981" stroke-width="1.6"/>
+              <text x="184" y="281" text-anchor="middle" fill="#a7f3d0" font-size="12" font-weight="800">5. 基底層 Stratum basale（單層立方/柱狀幹細胞）</text>
+              <text x="184" y="297" text-anchor="middle" fill="#cbd5e1" font-size="10">含 Melanocyte（黑色素細胞）與 Merkel cell（觸覺）</text>
+            </g>
+
+            <!-- LEFT DERMIS: PAPILLARY + MEISSNER + RETICULAR + PACINIAN -->
+            <g class="svg-node" data-node="meissner">
+              <rect class="node-ring" x="24" y="316" width="320" height="68" rx="10" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="320" width="312" height="60" rx="8" fill="#111f33" stroke="#38bdf8" stroke-width="1.5"/>
+              <ellipse cx="72" cy="350" rx="22" ry="15" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="1.6"/>
+              <path d="M58 345 Q72 341 86 345 M56 351 Q72 347 88 351 M59 357 Q72 353 85 357" stroke="#bae6fd" stroke-width="1.4" fill="none"/>
+              <text x="108" y="344" fill="#7dd3fc" font-size="12" font-weight="800">乳頭層真皮 &amp; Meissner's corpuscle</text>
+              <text x="108" y="363" fill="#94a3b8" font-size="10.5">疏鬆結締組織・真皮乳頭頂端（輕觸覺）</text>
+            </g>
+
+            <g class="svg-node" data-node="pacinian">
+              <rect class="node-ring" x="24" y="394" width="320" height="134" rx="10" fill="none" stroke="#f43f5e" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="398" width="312" height="126" rx="8" fill="#23121c" stroke="#f43f5e" stroke-width="1.5"/>
+              <!-- Onion Pacinian icon -->
+              <circle cx="88" cy="462" r="38" fill="rgba(244,63,94,0.12)" stroke="#fb7185" stroke-width="1.4"/>
+              <circle cx="88" cy="462" r="28" fill="none" stroke="#fb7185" stroke-width="1.2"/>
+              <circle cx="88" cy="462" r="18" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+              <circle cx="88" cy="462" r="9" fill="none" stroke="#fecdd3" stroke-width="1.2"/>
+              <circle cx="88" cy="462" r="3" fill="#fde047"/>
+              <text x="142" y="440" fill="#fda4af" font-size="12.5" font-weight="800">網狀層真皮／皮下層</text>
+              <text x="142" y="460" fill="#f8fafc" font-size="12" font-weight="700">Pacinian corpuscle</text>
+              <text x="142" y="479" fill="#94a3b8" font-size="10.5">同心圓洋蔥切面・深壓與震動覺</text>
+              <text x="142" y="498" fill="#94a3b8" font-size="10.5">網狀層＝緻密不規則 CT (Type I)</text>
+            </g>
+
+            <!-- RIGHT: THIN SKIN + APPENDAGES -->
+            <g class="svg-node" data-node="hair_seba">
+              <rect class="node-ring" x="386" y="46" width="408" height="196" rx="12" fill="none" stroke="#f59e0b" stroke-width="3"/>
+              <rect class="node-bg" x="390" y="50" width="400" height="188" rx="10" fill="#18150e" stroke="#f59e0b" stroke-width="1.5"/>
+              <!-- Hair shaft schematic -->
+              <path d="M460 54 L496 226" stroke="#fde68a" stroke-width="14" stroke-linecap="round"/>
+              <path d="M460 54 L496 226" stroke="#78350f" stroke-width="6" stroke-linecap="round"/>
+              <!-- Sebaceous gland lobules -->
+              <circle cx="520" cy="128" r="24" fill="rgba(253,224,71,0.18)" stroke="#facc15" stroke-width="1.5"/>
+              <circle cx="542" cy="148" r="20" fill="rgba(253,224,71,0.18)" stroke="#facc15" stroke-width="1.5"/>
+              <!-- Arrector pili -->
+              <line x1="510" y1="186" x2="590" y2="86" stroke="#fb7185" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+              <text x="605" y="102" fill="#fde68a" font-size="12.5" font-weight="800">毛囊單位 Pilosebaceous Unit</text>
+              <text x="605" y="125" fill="#f8fafc" font-size="11.5">• 毛囊 Hair follicle（角質化毛幹）</text>
+              <text x="605" y="147" fill="#f8fafc" font-size="11.5">• 皮脂腺 Sebaceous gland</text>
+              <text x="615" y="164" fill="#94a3b8" font-size="10.5">泡沫脂滴細胞・全漿分泌 Holocrine</text>
+              <text x="605" y="186" fill="#fda4af" font-size="11.5">• 豎毛肌 Arrector pili muscle</text>
+              <text x="615" y="203" fill="#94a3b8" font-size="10.5">平滑肌束・連接毛囊與真皮乳頭</text>
+            </g>
+
+            <g class="svg-node" data-node="eccrine">
+              <rect class="node-ring" x="386" y="256" width="196" height="130" rx="12" fill="none" stroke="#10b981" stroke-width="3"/>
+              <rect class="node-bg" x="390" y="260" width="188" height="122" rx="10" fill="#091f1a" stroke="#10b981" stroke-width="1.5"/>
+              <circle cx="430" cy="322" r="14" fill="rgba(16,185,129,0.22)" stroke="#34d399" stroke-width="2"/>
+              <circle cx="458" cy="340" r="10" fill="rgba(56,189,248,0.25)" stroke="#38bdf8" stroke-width="2.5"/>
+              <text x="484" y="286" text-anchor="middle" fill="#34d399" font-size="12" font-weight="800">外泌小汗腺 Eccrine</text>
+              <text x="484" y="305" text-anchor="middle" fill="#cbd5e1" font-size="10.5">遍布全身・直接開口表皮</text>
+              <text x="484" y="366" text-anchor="middle" fill="#94a3b8" font-size="10">分泌部(淺大) vs 導管(深窄兩層)</text>
+            </g>
+
+            <g class="svg-node" data-node="apocrine">
+              <rect class="node-ring" x="598" y="256" width="196" height="130" rx="12" fill="none" stroke="#a855f7" stroke-width="3"/>
+              <rect class="node-bg" x="602" y="260" width="188" height="122" rx="10" fill="#1b1029" stroke="#a855f7" stroke-width="1.5"/>
+              <ellipse cx="696" cy="328" rx="34" ry="20" fill="rgba(168,85,247,0.18)" stroke="#c084fc" stroke-width="2.2"/>
+              <text x="696" y="286" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="800">頂漿大汗腺 Apocrine</text>
+              <text x="696" y="303" text-anchor="middle" fill="#cbd5e1" font-size="10.5">腋窩／乳暈・開口於毛囊</text>
+              <text x="696" y="366" text-anchor="middle" fill="#94a3b8" font-size="10">極寬大管腔＋嗜酸出芽</text>
+            </g>
+
+            <g class="svg-node" data-node="hypodermis">
+              <rect class="node-ring" x="386" y="400" width="408" height="128" rx="12" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="390" y="404" width="400" height="120" rx="10" fill="#0d1828" stroke="#38bdf8" stroke-width="1.5"/>
+              <circle cx="435" cy="466" r="20" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="1.4"/>
+              <circle cx="472" cy="474" r="18" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="1.4"/>
+              <circle cx="456" cy="442" r="16" fill="rgba(253,224,71,0.12)" stroke="#fde047" stroke-width="1.4"/>
+              <text x="515" y="446" fill="#7dd3fc" font-size="12.5" font-weight="800">皮下組織 Hypodermis (Subcutaneous fascia)</text>
+              <text x="515" y="468" fill="#f8fafc" font-size="11">由結締組織中隔分隔的白色脂肪小葉（Adipose lobules）</text>
+              <text x="515" y="489" fill="#94a3b8" font-size="10.5">提供保溫、緩衝與能量儲存；不屬於真皮，常包埋大汗腺底部與 Pacinian 小體</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside class="inspector-card" id="skin-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: REAL HISTOLOGY SLIDE GALLERY -->
+    <section id="tab-slides" class="tab-panel">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🖼️ 皮膚真實切片圖庫（Wikimedia Commons 開放授權 H&amp;E 實拍＋虛擬顯微鏡直達＋本機 Ctrl+V 私有貼圖槽）</div>
+        <p>點擊任一張切片圖片可開啟<strong>高解析度燈箱縮放檢視</strong>；若想把你自己在校內看玻片截的圖放進來練習，點卡片下方「📋 貼上本機圖」再按 <code>Ctrl+V</code>，圖只存於你的本機瀏覽器，絕不上傳 GitHub。</p>
+      </div>
+
+      <div class="slides-grid">
+        <!-- Slide 1: Thick skin -->
+        <article class="slide-card" data-slide-id="skin_s1_thick" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_thick_skin.jpg?width=900" alt="Thick skin H&E" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜對應課堂玻片 H7495 Palm</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback">
+              <span>⚠️ 無法連線載入公開圖片（可能處於離線狀態）</span>
+              <span>可點下方「🔬 虛擬顯微鏡」或貼上本機截圖</span>
+            </div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">1. 厚皮（手掌／腳底）</div>
+                <div class="slide-en">Thick Skin (Epidermis 5 Layers)</div>
+              </div>
+              <span class="badge b-amber">必考切片</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>極厚角質層：</strong>最上方大片嗜酸性無核層（<span class="recall">Stratum corneum</span>），常可見螺旋狀穿出的汗腺導管。</li>
+              <li><strong>透明層地標：</strong>角質層正下方一條均質亮粉／透白帶（<span class="recall">Stratum lucidum</span>），只有厚皮有！</li>
+              <li><strong>無毛無皮脂：</strong>真皮乳頭深且規則，絕無毛囊與皮脂腺。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Bhavya akula, CC BY-SA 4.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 2: Thin skin -->
+        <article class="slide-card" data-slide-id="skin_s2_thin" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_thin_skin.jpg?width=900" alt="Thin skin H&E" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜對應課堂玻片 Ho6336f / NF-1-c</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">2. 薄皮（體表皮膚）</div>
+                <div class="slide-en">Thin Skin (Epidermis &amp; Dermis)</div>
+              </div>
+              <span class="badge b-amber">必考切片</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>僅 4 層表皮：</strong>缺少 <span class="recall">Stratum lucidum</span>，且角質層與顆粒層皆明顯較薄。</li>
+              <li><strong>真皮兩分層：</strong>上方疏鬆的 <span class="recall">Papillary dermis</span> vs. 下方粗大膠原纖維束的 <span class="recall">Reticular dermis</span>。</li>
+              <li><strong>膚色差異：</strong>白種人與黑種人切片（Ho6336f vs Ho6336f_2）的黑色素細胞數量相近，差異在 <span class="recall">Melanin（黑色素顆粒）</span>產量與分布。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-090-thin-skin/11-slide-1.html" target="_blank" rel="noopener">🔬 40x 薄皮虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img title="恢復預設公開切片">↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Category:Skin, CC License)</div>
+          </div>
+        </article>
+
+        <!-- Slide 3: Hair follicle & Sebaceous gland -->
+        <article class="slide-card" data-slide-id="skin_s3_piloseb" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Insertion_of_sebaceous_glands_into_hair_shaft_x10.jpg?width=900" alt="Hair follicle and sebaceous gland" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E 10x｜對應課堂玻片 93W7019 / Ho635d Scalp</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">3. 毛囊、皮脂腺與豎毛肌</div>
+                <div class="slide-en">Hair Follicle, Sebaceous Gland &amp; Arrector Pili</div>
+              </div>
+              <span class="badge b-cyan">頭皮高頻題</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>皮脂腺特徵：</strong>淡白泡沫狀多角細胞（脂滴被溶掉），直接開口入毛囊漏斗部，採 <span class="recall">Holocrine secretion（全漿分泌）</span>。</li>
+              <li><strong>毛囊內外鞘：</strong>可見粉紅毛幹（Hair shaft）、內根鞘（IRS）與外根鞘（ORS）。</li>
+              <li><strong>豎毛肌：</strong>一條斜走平滑肌束（<span class="recall">Arrector pili muscle</span>）緊貼皮脂腺下方，收縮可擠壓皮脂排出並起雞皮疙瘩。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Kilbad, Public Domain)</div>
+          </div>
+        </article>
+
+        <!-- Slide 4: Eccrine vs Apocrine side by side -->
+        <article class="slide-card" data-slide-id="skin_s4_axilla" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apocrine_et_eccrine.jpg?width=900" alt="Eccrine and Apocrine sweat glands" loading="lazy" />
+            <span class="slide-stain-pill">HPS｜對應課堂玻片 93W7034 Axillary Skin</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">4. 腋窩皮膚：小汗腺（左）vs. 大汗腺（右）</div>
+                <div class="slide-en">Eccrine vs. Apocrine Sweat Glands</div>
+              </div>
+              <span class="badge b-rose">必考雙胞胎</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>左側（小汗腺）：</strong><span class="recall">Eccrine sweat gland</span> 管腔細小，分泌部淡染、導管深染，遍布全身調溫。</li>
+              <li><strong>右側（大汗腺）：</strong><span class="recall">Apocrine sweat gland</span> 管腔極度寬大，單層立方／柱狀上皮伴頂端嗜酸突起（blebs），外圍具肌上皮細胞。</li>
+              <li><strong>開口位置不同：</strong>Eccrine 直接開到表皮；Apocrine 開口於 <span class="recall">Hair follicle</span>。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Le-prof-histo, CC BY-SA 4.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 5: Sweat gland duct -->
+        <article class="slide-card" data-slide-id="skin_s5_duct" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sweat_gland_histology_2014.jpg?width=900" alt="Sweat gland stratified cuboidal duct" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜對應課堂玻片 H7478 Sweat Gland</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">5. 汗腺導管（複層立方上皮經典考題）</div>
+                <div class="slide-en">Sweat Gland Duct (Stratified Cuboidal)</div>
+              </div>
+              <span class="badge b-emerald">上皮雙考點</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>導管特徵：</strong>雙層深染立方形細胞（<span class="recall">Stratified cuboidal epithelium</span>），管腔面常有一圈嗜酸性亮邊（富含微絲）。</li>
+              <li><strong>分泌部對照：</strong>分泌部直徑較大、染色較淺（由 Dark cells、Clear cells 與最外層 <span class="recall">Myoepithelial cells</span> 構成）。</li>
+            </ul>
+            <div class="slide-actions">
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Athikhun.suw, CC BY-SA 4.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 6: Meissner corpuscle -->
+        <article class="slide-card" data-slide-id="skin_s6_meissner" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/WVSOM_Meissner%27s_corpuslce.JPG?width=900" alt="Meissner corpuscle" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E 100x｜真皮乳頭頂端</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">6. 梅斯納氏小體（輕觸覺受器）</div>
+                <div class="slide-en">Meissner's Corpuscle (Tactile Corpuscle)</div>
+              </div>
+              <span class="badge b-violet">受器必考</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>精確位置：</strong>緊貼表皮下方，塞在 <span class="recall">Dermal papilla（真皮乳頭）</span>頂端，特別多見於指尖、手掌厚皮。</li>
+              <li><strong>內部構造：</strong>橢圓形被囊，內部扁平 Schwann cells 呈<strong>水平堆疊狀（如一疊硬幣）</strong>，感受低頻振動與輕觸覺。</li>
+            </ul>
+            <div class="slide-actions">
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Wbensmith, CC BY 3.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 7: Pacinian corpuscle -->
+        <article class="slide-card" data-slide-id="skin_s7_pacinian" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Histology_of_a_Pacinian_corpuscle.jpg?width=900" alt="Pacinian corpuscle" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜深層真皮／皮下層</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">7. 巴氏小體（深壓與高頻震動受器）</div>
+                <div class="slide-en">Pacinian Corpuscle (Lamellar Corpuscle)</div>
+              </div>
+              <span class="badge b-violet">秒殺送分題</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>秒殺外觀：</strong>橫切面如巨大<strong>洋蔥切面（Onion-like concentric lamellae）</strong>，中央為一條無髓鞘神經軸突，外包多層同心扁平 Schwann 細胞與結締組織板層。</li>
+              <li><strong>精確位置：</strong>深部網狀層真皮（Deep reticular dermis）與 <span class="recall">Hypodermis（皮下組織）</span>。</li>
+            </ul>
+            <div class="slide-actions">
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Mikael Häggström, CC0 Public Domain)</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 3: PK TABLES -->
+    <section id="tab-pk" class="tab-panel">
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>⚔️ 表皮 4 大細胞類型比較表</span>
+          <span class="badge b-amber">開背誦遮罩複習</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>細胞名稱</th>
+                <th>所在層別</th>
+                <th>胚胎來源</th>
+                <th>顯微鏡與核心特徵</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Keratinocyte</strong><br/>角質形成細胞（~85%）</td>
+                <td><span class="recall">表皮全部 5 層</span></td>
+                <td>Ectoderm</td>
+                <td>合成角蛋白（Keratin）與板層小體（Lamellar bodies，提供防水屏障）；棘狀層見橋粒。</td>
+              </tr>
+              <tr>
+                <td><strong>Melanocyte</strong><br/>黑色素細胞</td>
+                <td><span class="recall">Stratum basale</span></td>
+                <td><span class="recall">Neural crest</span></td>
+                <td>H&amp;E 呈淡染透明環圍繞深核，樹突將 Melanosome 經 Cytocrine secretion 傳給鄰近角質細胞。</td>
+              </tr>
+              <tr>
+                <td><strong>Langerhans cell</strong><br/>蘭格漢氏細胞</td>
+                <td><span class="recall">Stratum spinosum</span></td>
+                <td><span class="recall">Bone marrow (Monocyte)</span></td>
+                <td>表皮抗原呈現細胞（APC）；電顯經典考點：網球拍狀 <span class="recall">Birbeck granules</span>。</td>
+              </tr>
+              <tr>
+                <td><strong>Merkel cell</strong><br/>默克爾細胞</td>
+                <td><span class="recall">Stratum basale</span></td>
+                <td>Ectoderm</td>
+                <td>與感覺神經末梢結合形成觸覺盤（Merkel disc），負責持續輕觸覺，厚皮指尖最多。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>⚔️ 皮膚三大腺體終極 PK 表</span>
+          <span class="badge b-cyan">分泌方式 × 開口 × 管腔</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>小汗腺 Eccrine (Merocrine)</th>
+                <th>大汗腺 Apocrine</th>
+                <th>皮脂腺 Sebaceous gland</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>腺體型態</strong></td>
+                <td>簡單盤曲管狀（Simple coiled tubular）</td>
+                <td>簡單盤曲管狀（但管腔超大）</td>
+                <td>簡單分枝腺泡狀（Simple branched acinar）</td>
+              </tr>
+              <tr>
+                <td><strong>分泌機制</strong></td>
+                <td><span class="recall">Merocrine（局漿分泌）</span></td>
+                <td><span class="recall">Merocrine（雖然名字叫 Apocrine，電顯實為 Merocrine！）</span></td>
+                <td><span class="recall">Holocrine（全漿分泌，細胞破裂釋出）</span></td>
+              </tr>
+              <tr>
+                <td><strong>導管開口處</strong></td>
+                <td><span class="recall">直接開口於表皮表面</span></td>
+                <td><span class="recall">開口於毛囊漏斗部（Hair follicle）</span></td>
+                <td><span class="recall">開口於毛囊上部（Hair follicle）</span></td>
+              </tr>
+              <tr>
+                <td><strong>主要分布</strong></td>
+                <td>全身（手掌、腳底最密；唇紅緣無）</td>
+                <td>腋窩（Axilla）、乳暈、肛周、會陰</td>
+                <td>全身薄皮處（<strong>手掌腳底厚皮絕無！</strong>）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: STRICT ENGLISH SPELLING DRILL -->
+    <section id="tab-drill" class="tab-panel">
+      <div class="card">
+        <div id="skin-spelling-drill"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM EXAM HINTS ACCORDION -->
+    <details class="exam-card" open>
+      <summary>
+        <span>📝 皮膚系統｜高頻考點與必殺陷阱提示卡</span>
+        <span class="badge b-amber">對應講義：張昭元老師 Skin 正課＋實習玻片</span>
+      </summary>
+      <div class="exam-body">
+        <div class="exam-sec">
+          <h4>🎯 講義核心必背重點</h4>
+          <ul>
+            <li><strong>皮膚佔體重 15–20%</strong>，兩大主層為 Epidermis（Ectoderm）與 Dermis（Mesoderm）；下方是 Hypodermis（含脂肪小葉與結締組織中隔）。</li>
+            <li><strong>顆粒層兩大功能分子：</strong>① 深紫色的 <strong>Keratohyalin granules</strong>（含 Filaggrin 聚合角蛋白絲）；② <strong>Lamellar bodies</strong> 釋出脂質形成防水滲透屏障（Water permeability barrier）。</li>
+            
+            <li><strong>新考題 Q10–Q13 精選中英文考點：</strong>① <strong>Langerhans' cells</strong> 主要分布於 <strong>Stratum spinosum</strong>（非 basale），具 <strong>Birbeck granules</strong>；② <strong>Merkel's cells</strong> 位於表皮基底層、為感覺受器，具 <strong>dense-cored neurosecretory granules</strong>（非 Birbeck granules！）；③ <strong>背部皮膚（Back skin）</strong>特徵為<strong>增厚的真皮層（thickened dermis）</strong>，但仍屬薄皮；④ <strong>Melanocyte</strong> 約佔表皮 <strong>5%</strong>，1 顆連結周圍 <strong>36 顆 keratinocytes</strong>，膚色深淺取決於黑色素產量而非細胞多寡！</li>
+            <li><strong>實習玻片重點清單：</strong>Palm（H7495 厚皮）、Scalp（93W7019/Ho635d 毛囊＋皮脂腺）、Axillary Skin（93W7034 大汗腺＋小汗腺同框）、Sweat gland（H7478 導管雙層立方上皮）。</li>
+          </ul>
+        </div>
+        <div class="exam-sec trap">
+          <h4>⚠️ 考試必殺陷阱</h4>
+          <ul>
+            <li><strong>陷阱 1：</strong>「厚皮」是指<strong>表皮角質層厚</strong>，不是真皮厚；且厚皮<strong>一定沒有</strong>毛囊、皮脂腺與豎毛肌！</li>
+            <li><strong>陷阱 2：</strong><strong>Apocrine sweat gland</strong> 雖然名字叫頂漿汗腺，但現代超微結構證實其分泌方式實際上是 <strong>Merocrine</strong>（胞吐）！</li>
+            <li><strong>陷阱 3：</strong>小汗腺切面中，<strong>染色較深、管徑較小、雙層立方上皮</strong>的是<strong>導管（Duct）</strong>；染色較淺、管徑較大、外圍有肌上皮細胞的才是分泌部（Secretory portion）。</li>
+            <li><strong>陷阱 4：</strong>拼字常錯字：<code>Stratum granulosum</code>（別漏 u）、<code>Stratum spinosum</code>、<code>Meissner's corpuscle</code>、<code>Sebaceous gland</code>、<code>Arrector pili muscle</code>。</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <script src="../assets/histo_core.js"></script>
+  <script>
+    const SKIN_SVG_DATA = {
+      corneum: {
+        tag: 'EPIDERMIS｜最表層',
+        badgeClass: 'b-amber',
+        title: '角質層',
+        en: 'Stratum corneum',
+        clues: '由多層完全角質化、扁平、無細胞核且無胞器的死細胞（Squames）組成，在 H&E 染成均勻或層狀粉紅色。厚皮此層極厚，薄皮則較薄。',
+        trap: '若表層扁平細胞「保留細胞核」，則為非角質化複層扁平上皮（食道／陰道）或病理性的角化不全（Parakeratosis）。'
+      },
+      lucidum: {
+        tag: 'EPIDERMIS｜厚皮專屬',
+        badgeClass: 'b-cyan',
+        title: '透明層',
+        en: 'Stratum lucidum',
+        clues: '夾在角質層與顆粒層之間的一條薄而均質、折光性強的亮粉／透白帶，細胞核與胞器已消失，內含 Eleidin。',
+        trap: '★ 區分厚皮 vs. 薄皮的最直接指標！薄皮沒有 Stratum lucidum。'
+      },
+      granulosum: {
+        tag: 'EPIDERMIS｜防水關鍵層',
+        badgeClass: 'b-violet',
+        title: '顆粒層',
+        en: 'Stratum granulosum',
+        clues: '1–5 層扁平菱形細胞，細胞質內塞滿深藍紫色的嗜鹼性角質透明顆粒（Keratohyalin granules），在 H&E 下像一條深紫色斑點帶。',
+        trap: '此層細胞同時分泌 Lamellar bodies（板層小體）到細胞外間隙，是皮膚「防水滲透屏障」的真正關鍵！'
+      },
+      spinosum: {
+        tag: 'EPIDERMIS｜棘狀層',
+        badgeClass: 'b-rose',
+        title: '棘狀層',
+        en: 'Stratum spinosum',
+        clues: '多層多角形角質形成細胞，固定脫水時細胞收縮但在橋粒（Desmosomes）處仍相連，形成像刺一樣的細胞間橋（Intercellular bridges / Spines）。',
+        trap: '表皮免疫守門員 Langerhans cells（含 Birbeck granules）主要棲息於棘狀層！'
+      },
+      basale: {
+        tag: 'EPIDERMIS｜生發基底層',
+        badgeClass: 'b-emerald',
+        title: '基底層',
+        en: 'Stratum basale (Stratum germinativum)',
+        clues: '緊貼基底膜的單層立方至低柱狀細胞，細胞質偏嗜鹼性，常見有絲分裂相，透過半橋粒（Hemidesmosomes）錨定於基底膜。',
+        trap: 'Melanocytes（神經嵴來源，黑色素細胞）與 Merkel cells（輕觸覺）皆位於基底層！'
+      },
+      meissner: {
+        tag: 'DERMIS｜乳頭層與輕觸覺',
+        badgeClass: 'b-cyan',
+        title: '真皮乳頭層 & 梅斯納氏小體',
+        en: 'Papillary Dermis & Meissner\'s Corpuscle',
+        clues: '乳頭層為疏鬆結締組織（含 Type I & III 膠原與豐富微血管袢）；Meissner 小體呈橢圓形被囊塞在真皮乳頭頂端，內有橫向堆疊的扁平 Schwann cells。',
+        trap: 'Meissner（淺層真皮乳頭、輕觸覺）vs. Pacinian（深層真皮／皮下、深壓震動覺），兩者位置一淺一深絕別搞反！'
+      },
+      pacinian: {
+        tag: 'DEEP DERMIS｜網狀層與深壓覺',
+        badgeClass: 'b-rose',
+        title: '網狀層真皮 & 巴氏小體',
+        en: 'Reticular Dermis & Pacinian Corpuscle',
+        clues: '網狀層為緻密不規則結締組織（粗大 Type I 膠原束＋彈性纖維）；Pacinian 小體切面如大洋蔥般由數十層同心扁平膜層包圍中央一條神經纖維。',
+        trap: '除了深層皮膚外，Pacinian 小體偶爾也會在胰臟或腸繫膜切片中出現，一樣以同心圓洋蔥外觀辨認！'
+      },
+      hair_seba: {
+        tag: 'APPENDAGES｜毛囊皮脂單位',
+        badgeClass: 'b-amber',
+        title: '毛囊、皮脂腺與豎毛肌',
+        en: 'Hair Follicle, Sebaceous Gland & Arrector Pili',
+        clues: '皮脂腺呈淡白泡沫狀腺泡團塊（充滿脂滴），採全漿分泌（Holocrine）開口入毛囊；一旁常見斜行平滑肌束即豎毛肌（Arrector pili muscle）。',
+        trap: '只要在切片看到毛囊、皮脂腺或豎毛肌，這張皮膚 100% 是「薄皮 Thin skin」！'
+      },
+      eccrine: {
+        tag: 'GLAND｜外泌小汗腺',
+        badgeClass: 'b-emerald',
+        title: '外泌小汗腺',
+        en: 'Eccrine (Merocrine) Sweat Gland',
+        clues: '簡單盤曲管狀腺：分泌部管徑較大、染色較淺（明細胞＋暗細胞＋外圍肌上皮細胞）；導管管徑較窄、染色較深、由雙層立方上皮構成（Stratified cuboidal）。',
+        trap: '導管沒有肌上皮細胞！且 Eccrine 直接開口在皮膚表面，不經過毛囊。'
+      },
+      apocrine: {
+        tag: 'GLAND｜頂漿大汗腺',
+        badgeClass: 'b-violet',
+        title: '頂漿大汗腺（腋窩經典）',
+        en: 'Apocrine Sweat Gland',
+        clues: '位於腋窩、乳暈、會陰深真皮或皮下層，管腔比小汗腺大上數倍！由單層立方至柱狀嗜酸性上皮襯裡，管腔面可見頂端突起，外圍具顯著肌上皮細胞。',
+        trap: '開口於毛囊上部（與皮脂腺相同），青春期受性荷爾蒙調控才開始活躍分泌。'
+      },
+      hypodermis: {
+        tag: 'SUBCUTIS｜皮下層',
+        badgeClass: 'b-cyan',
+        title: '皮下組織',
+        en: 'Hypodermis (Subcutaneous Fascia)',
+        clues: '位於真皮下方，由結締組織中隔分隔的大量單房白色脂肪細胞小葉（Adipose lobules）構成，切片上呈大片蜂窩狀透明圓球。',
+        trap: '嚴格來說 Hypodermis 不屬於皮膚兩大主層（Epidermis + Dermis），但常包埋毛球底部、大汗腺與 Pacinian 小體。'
+      }
+    };
+
+    const SKIN_TERMS = [
+      { en: 'Epidermis', zh: '表皮（源自外胚層 Ectoderm）', cat: '皮膚分層', clue: '皮膚最外層，為角質化複層扁平上皮' },
+      { en: 'Dermis', zh: '真皮（源自中胚層 Mesoderm）', cat: '皮膚分層', clue: '位於表皮下方，分乳頭層與網狀層' },
+      { en: 'Hypodermis', alt: ['Subcutaneous tissue'], zh: '皮下組織', cat: '皮膚分層', clue: '位於真皮下方，富含脂肪小葉與結締組織中隔' },
+      { en: 'Stratum corneum', zh: '角質層', cat: '表皮 5 層', clue: '表皮最外層，由扁平無核死角質細胞構成，厚皮中極厚' },
+      { en: 'Stratum lucidum', zh: '透明層', cat: '表皮 5 層', clue: '僅見於厚皮（手掌、腳底），夾在角質層與顆粒層之間的均質亮帶' },
+      { en: 'Stratum granulosum', zh: '顆粒層', cat: '表皮 5 層', clue: '含深藍紫色嗜鹼性角質透明顆粒與板層小體（防水屏障）' },
+      { en: 'Stratum spinosum', zh: '棘狀層', cat: '表皮 5 層', clue: '多角形細胞以橋粒相連呈棘刺狀，為 Langerhans 細胞主要所在層' },
+      { en: 'Stratum basale', alt: ['Stratum germinativum'], zh: '基底層', cat: '表皮 5 層', clue: '緊貼基底膜的單層立方／柱狀幹細胞，含黑色素細胞與 Merkel 細胞' },
+      { en: 'Keratinocyte', zh: '角質形成細胞', cat: '表皮細胞', clue: '佔表皮細胞約 85%，負責合成角蛋白' },
+      { en: 'Melanocyte', zh: '黑色素細胞', cat: '表皮細胞', clue: '位於基底層、源自神經嵴，合成黑色素顆粒保護 DNA 免受紫外線傷害' },
+      { en: 'Langerhans cell', zh: '蘭格漢氏細胞', cat: '表皮細胞', clue: '位於棘狀層的表皮抗原呈現細胞（APC），電顯見 Birbeck granules' },
+      { en: 'Merkel cell', zh: '默克爾細胞', cat: '表皮細胞', clue: '位於基底層，與神經末梢形成輕觸覺受器' },
+      { en: 'Dermal papilla', alt: ['Dermal papillae'], zh: '真皮乳頭', cat: '真皮構造', clue: '真皮向上凸入表皮的指狀突起，頂端常藏有 Meissner 小體' },
+      { en: 'Eccrine sweat gland', alt: ['Merocrine sweat gland'], zh: '外泌小汗腺', cat: '皮膚腺體', clue: '管腔小、遍布全身、直接開口於表皮，導管為雙層立方上皮' },
+      { en: 'Apocrine sweat gland', zh: '頂漿大汗腺', cat: '皮膚腺體', clue: '見於腋窩與乳暈，管腔極寬大、上皮具嗜酸突起，開口於毛囊' },
+      { en: 'Sebaceous gland', zh: '皮脂腺', cat: '皮膚腺體', clue: '淡白泡沫狀脂滴細胞，採全漿分泌（Holocrine）開口於毛囊，厚皮無此構造' },
+      { en: 'Arrector pili muscle', zh: '豎毛肌', cat: '附屬構造', clue: '連接毛囊與真皮乳頭的斜行平滑肌束' },
+      { en: 'Hair follicle', zh: '毛囊', cat: '附屬構造', clue: '表皮向下凹陷包繞毛幹的管狀構造，僅見於薄皮' },
+      { en: "Meissner's corpuscle", alt: ['Meissner corpuscle', 'Tactile corpuscle'], zh: '梅斯納氏小體', cat: '感覺受器', clue: '位於真皮乳頭頂端，扁平細胞橫向堆疊，感受輕觸覺' },
+      { en: 'Pacinian corpuscle', alt: ['Lamellar corpuscle'], zh: '巴氏小體', cat: '感覺受器', clue: '位於深部真皮或皮下層，切面如洋蔥同心圓，感受深壓與高頻震動' }
+    ];
+
+    window.addEventListener('DOMContentLoaded', () => {
+      window.HistoCore.initSvgInspector('#skin-svg', 'skin-inspector', SKIN_SVG_DATA, 'corneum');
+      window.HistoCore.initSpellingDrill('skin-spelling-drill', SKIN_TERMS);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04｜泌尿系統 Urinary System</title>
+  <link rel="stylesheet" href="../assets/histo_core.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand-block">
+          <span class="chapter-tag" style="background:var(--emerald-dim);border-color:var(--emerald-bd);color:var(--emerald);">04｜URINARY</span>
+          <div>
+            <h1>泌尿系統（Urinary System）</h1>
+            <div class="sub">腎臟皮髓質架構・腎小體與過濾屏障・JGA 近腎絲球器與 RAAS・PCT vs. DCT vs. 集尿管・輸尿管／膀胱／尿道移形上皮</div>
+          </div>
+        </div>
+        <div class="tool-actions">
+          <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
+          <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+          <a class="btn btn-cyan" href="https://histologyguide.com/slidebox/16-urinary-system.html" target="_blank" rel="noopener">🔬 Histology Guide 泌尿玻片箱 ↗</a>
+        </div>
+      </div>
+
+      <div class="nav-search-row">
+        <nav class="tab-nav">
+          <button type="button" class="tab-btn active" data-tab="svg">🧬 腎小體＆JGA 互動圖</button>
+          <button type="button" class="tab-btn" data-tab="slides">🖼️ 真實切片圖庫 (6 張)</button>
+          <button type="button" class="tab-btn" data-tab="pk">⚔️ 小管＆尿路 PK 表與 RAAS</button>
+          <button type="button" class="tab-btn" data-tab="drill">⌨️ 英文零容錯拼字測驗 (22 題)</button>
+        </nav>
+        <div class="page-search-wrap">
+          <input type="text" class="page-search-input" placeholder="🔍 搜尋泌尿構造（如：podocyte, macula densa, PCT, urothelium...）" />
+          <span class="search-cnt"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- TAB 1: INTERACTIVE SVG RENAL CORPUSCLE & JGA DIAGRAM -->
+    <section id="tab-svg" class="tab-panel active">
+      <div class="lead-banner">
+        <div class="mnemonic-line">⚡ 腎臟微觀判讀口訣：「皮質找白環包紅球（腎小體）＋紅毛糙 PCT vs 淡乾淨 DCT；髓質看平行集尿管（界線超清）；尿路認圓頂傘狀細胞」</div>
+        <p>泌尿系統包含 <strong>2 顆腎臟（Kidneys）、2 條輸尿管（Ureters）、1 個膀胱（Urinary bladder）與 1 條尿道（Urethra）</strong>。點選下方腎小體與 JGA 互動圖任一結構查看詳細考點。</p>
+      </div>
+
+      <div class="svg-split">
+        <div class="svg-stage">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+            <strong style="font-size:0.95rem;">腎小體（血管極 ← → 尿極）與近腎絲球器 JGA 互動結構圖</strong>
+            <span class="badge b-emerald">點擊任一構造查看判讀與陷阱</span>
+          </div>
+
+          <svg id="urinary-svg" class="histo-svg" viewBox="0 0 820 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="腎小體與近腎絲球器互動示意圖">
+            <!-- Polarity labels -->
+            <text x="155" y="34" text-anchor="middle" fill="#f43f5e" font-size="12" font-weight="800">← 血管極 Vascular Pole（入出小動脈＋JGA）</text>
+            <text x="645" y="34" text-anchor="middle" fill="#38bdf8" font-size="12" font-weight="800">尿極 Urinary Pole（續接 PCT）→</text>
+
+            <!-- Bowman's Capsule Outer (Parietal layer) -->
+            <g class="svg-node" data-node="parietal">
+              <circle class="node-ring" cx="420" cy="260" r="158" fill="none" stroke="#38bdf8" stroke-width="4"/>
+              <path class="node-bg" d="M 305 170 A 150 150 0 1 1 305 350" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+              <text x="420" y="96" text-anchor="middle" fill="#7dd3fc" font-size="12" font-weight="800">鮑氏囊壁層 Parietal layer（單層扁平上皮）</text>
+            </g>
+
+            <!-- Urinary Space (Bowman's Space) -->
+            <g class="svg-node" data-node="urinary_space">
+              <circle class="node-ring" cx="420" cy="260" r="134" fill="none" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/>
+              <circle cx="420" cy="260" r="130" fill="rgba(253,224,71,0.05)" stroke="rgba(253,224,71,0.3)" stroke-width="1.5" stroke-dasharray="4 4"/>
+              <text x="492" y="156" fill="#fde68a" font-size="11.5" font-weight="800">鮑氏囊腔</text>
+              <text x="492" y="172" fill="#cbd5e1" font-size="10">Bowman's space</text>
+            </g>
+
+            <!-- Glomerular Capillary Tuft + Podocytes -->
+            <g class="svg-node selected" data-node="glomerulus">
+              <circle class="node-ring" cx="412" cy="260" r="102" fill="none" stroke="#f43f5e" stroke-width="3.5"/>
+              <circle class="node-bg" cx="412" cy="260" r="96" fill="#2c121d" stroke="#f43f5e" stroke-width="2.2"/>
+              <!-- Capillary loops inside -->
+              <path d="M342 246 C365 186, 445 186, 466 232 C486 276, 445 335, 396 322 C356 312, 345 275, 385 262 C425 248, 460 285, 422 298" fill="none" stroke="#fb7185" stroke-width="12" stroke-linecap="round" opacity="0.72"/>
+              <circle cx="388" cy="222" r="9" fill="#a855f7" stroke="#f3e8ff" stroke-width="1.5"/>
+              <circle cx="445" cy="252" r="9" fill="#a855f7" stroke="#f3e8ff" stroke-width="1.5"/>
+              <circle cx="408" cy="306" r="9" fill="#a855f7" stroke="#f3e8ff" stroke-width="1.5"/>
+              <text x="412" y="255" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">腎絲球＆足細胞</text>
+              <text x="412" y="274" text-anchor="middle" fill="#fecdd3" font-size="10.5">Glomerulus &amp; Podocytes</text>
+              <text x="412" y="290" text-anchor="middle" fill="#e9d5ff" font-size="10">（紫色＝臟層足細胞＋過濾屏障）</text>
+            </g>
+
+            <!-- Afferent Arteriole + JG Cells -->
+            <g class="svg-node" data-node="jg_cells">
+              <rect class="node-ring" x="28" y="138" width="276" height="72" rx="12" fill="none" stroke="#f43f5e" stroke-width="3"/>
+              <path class="node-bg" d="M 36 168 L 298 202 L 298 232 L 36 200 Z" fill="#3a121e" stroke="#f43f5e" stroke-width="2"/>
+              <!-- Granular JG cells -->
+              <circle cx="242" cy="197" r="7" fill="#fde047"/>
+              <circle cx="260" cy="200" r="7" fill="#fde047"/>
+              <circle cx="278" cy="203" r="7" fill="#fde047"/>
+              <text x="150" y="158" text-anchor="middle" fill="#fda4af" font-size="12" font-weight="800">輸入小動脈 &amp; JG cells（★分泌 Renin）</text>
+              <text x="148" y="186" text-anchor="middle" fill="#fde68a" font-size="10.5" font-weight="700">黃點＝管壁平滑肌特化的近腎絲球細胞</text>
+            </g>
+
+            <!-- Efferent Arteriole -->
+            <g class="svg-node" data-node="efferent">
+              <rect class="node-ring" x="28" y="304" width="276" height="62" rx="12" fill="none" stroke="#fb923c" stroke-width="3"/>
+              <path class="node-bg" d="M 36 332 L 298 308 L 298 328 L 36 354 Z" fill="#2b190d" stroke="#fb923c" stroke-width="1.8"/>
+              <text x="160" y="324" text-anchor="middle" fill="#fdba74" font-size="11.5" font-weight="800">輸出小動脈 Efferent arteriole（管徑較細）</text>
+              <text x="160" y="346" text-anchor="middle" fill="#cbd5e1" font-size="10">往下續接管周微血管網／直血管 Vasa recta</text>
+            </g>
+
+            <!-- Macula Densa (DCT wall) -->
+            <g class="svg-node" data-node="macula_densa">
+              <rect class="node-ring" x="34" y="218" width="176" height="80" rx="12" fill="none" stroke="#10b981" stroke-width="3"/>
+              <rect class="node-bg" x="38" y="222" width="168" height="72" rx="10" fill="#09241d" stroke="#10b981" stroke-width="2"/>
+              <!-- Tall packed cells -->
+              <rect x="174" y="232" width="24" height="52" rx="4" fill="rgba(16,185,129,0.35)" stroke="#34d399" stroke-width="1.5"/>
+              <circle cx="186" cy="242" r="3.5" fill="#fde047"/>
+              <circle cx="186" cy="252" r="3.5" fill="#fde047"/>
+              <circle cx="186" cy="262" r="3.5" fill="#fde047"/>
+              <circle cx="186" cy="272" r="3.5" fill="#fde047"/>
+              <text x="106" y="248" text-anchor="middle" fill="#34d399" font-size="12" font-weight="800">緻密斑</text>
+              <text x="106" y="266" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="700">Macula densa</text>
+              <text x="106" y="283" text-anchor="middle" fill="#94a3b8" font-size="9.5">DCT 核密高柱感測 NaCl</text>
+            </g>
+
+            <!-- Extraglomerular Mesangial (Lacis) Cells -->
+            <g class="svg-node" data-node="lacis">
+              <rect class="node-ring" x="218" y="232" width="84" height="58" rx="10" fill="none" stroke="#a855f7" stroke-width="3"/>
+              <rect class="node-bg" x="222" y="236" width="76" height="50" rx="8" fill="#1e1230" stroke="#a855f7" stroke-width="1.6"/>
+              <text x="260" y="257" text-anchor="middle" fill="#d8b4fe" font-size="10.5" font-weight="800">Lacis cells</text>
+              <text x="260" y="274" text-anchor="middle" fill="#cbd5e1" font-size="9.5">絲球體外系膜</text>
+            </g>
+
+            <!-- Proximal Convoluted Tubule (PCT) exiting Urinary Pole -->
+            <g class="svg-node" data-node="pct">
+              <rect class="node-ring" x="568" y="206" width="228" height="108" rx="12" fill="none" stroke="#f59e0b" stroke-width="3"/>
+              <rect class="node-bg" x="572" y="210" width="220" height="100" rx="10" fill="#26170b" stroke="#f59e0b" stroke-width="2"/>
+              <text x="682" y="236" text-anchor="middle" fill="#fbbf24" font-size="12.5" font-weight="800">近曲小管 PCT（紅＋毛糙刷狀緣）</text>
+              <text x="682" y="257" text-anchor="middle" fill="#f8fafc" font-size="11">單層立方強嗜酸性・微絨毛豐富</text>
+              <text x="682" y="276" text-anchor="middle" fill="#cbd5e1" font-size="10.5">細胞界線模糊・再吸收最多（水/糖/胺基酸）</text>
+              <text x="682" y="295" text-anchor="middle" fill="#94a3b8" font-size="10">尿極處從扁平上皮瞬間變高成 PCT！</text>
+            </g>
+
+            <!-- Bottom Summary Strip: Filtration Barrier -->
+            <g class="svg-node" data-node="barrier">
+              <rect class="node-ring" x="24" y="446" width="772" height="92" rx="12" fill="none" stroke="#38bdf8" stroke-width="3"/>
+              <rect class="node-bg" x="28" y="450" width="764" height="84" rx="10" fill="#0d1b2c" stroke="#38bdf8" stroke-width="1.6"/>
+              <text x="410" y="476" text-anchor="middle" fill="#38bdf8" font-size="13" font-weight="800">★ 腎絲球過濾屏障（Glomerular Filtration Barrier）三層必考結構（點此看詳情）</text>
+              <text x="410" y="500" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">① 有孔微血管內皮（無隔膜 Fenestrated endothelium） → ② 融合基底膜（GBM, Type IV collagen＋負電防蛋白漏出） → ③ 足細胞裂孔隔膜（Filtration slit diaphragm）</text>
+              <text x="410" y="520" text-anchor="middle" fill="#94a3b8" font-size="10.5">過濾屏障異常（如負電荷喪失或足突融合）→ 蛋白尿（Proteinuria）！</text>
+            </g>
+          </svg>
+        </div>
+
+        <aside class="inspector-card" id="urinary-inspector" aria-live="polite"></aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: REAL HISTOLOGY SLIDES -->
+    <section id="tab-slides" class="tab-panel">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🖼️ 泌尿系統真實切片圖庫（Wikimedia Commons 開放授權 H&amp;E / PAS 實拍＋Histology Guide 虛擬顯微鏡直達）</div>
+        <p>點擊任一張圖片即可放大檢視細節；點「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可將個人複習截圖存於本機瀏覽器（絕不上傳 GitHub）。</p>
+      </div>
+
+      <div class="slides-grid">
+        <!-- Slide 1: Renal Cortex -->
+        <article class="slide-card" data-slide-id="uri_s1_cortex" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kidney-Cortex.JPG?width=900" alt="Renal cortex H&E" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜腎皮質 Renal Cortex</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">1. 腎皮質全景（腎小體＋PCT＋DCT）</div>
+                <div class="slide-en">Renal Cortex (Glomeruli, PCT &amp; DCT)</div>
+              </div>
+              <span class="badge b-emerald">必考切片</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>一眼定皮質：</strong>散在多個圓球狀 <span class="recall">Renal corpuscle</span>（微血管團外圍有一圈明亮的 Bowman's space）。</li>
+              <li><strong>周圍滿滿小管：</strong>顏色深粉紅、管腔毛糙者為 <span class="recall">PCT</span>；顏色較淺、管腔寬敞俐落者為 <span class="recall">DCT</span>。</li>
+              <li><strong>皮髓交界血管：</strong>弓狀動脈與靜脈（<span class="recall">Arcuate artery and vein</span>）正好走在皮質與髓質交界處。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-143-kidney/16-slide-1.html" target="_blank" rel="noopener">🔬 40x 腎臟虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Category:Histology of kidney)</div>
+          </div>
+        </article>
+
+        <!-- Slide 2: Renal Corpuscle PAS -->
+        <article class="slide-card" data-slide-id="uri_s2_pas" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Renal_corpuscle.jpg?width=900" alt="Renal corpuscle PAS stain" loading="lazy" />
+            <span class="slide-stain-pill">PAS 染色｜基底膜＆刷狀緣超清晰</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">2. 腎小體高倍特寫（PAS 染色）</div>
+                <div class="slide-en">Renal Corpuscle &amp; Basement Membrane (PAS)</div>
+              </div>
+              <span class="badge b-amber">特殊染色考點</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>為什麼考 PAS：</strong>PAS 染劑把糖蛋白染成鮮明洋紅色，能清楚勾勒 <span class="recall">Glomerular basement membrane (GBM)</span>、鮑氏囊基底膜與 PCT 的 <span class="recall">Brush border</span>！</li>
+              <li><strong>兩極辨認：</strong>單層扁平的鮑氏囊壁層（Parietal layer）在尿極直接轉變為高大的 PCT 上皮。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-141b-kidney/16-slide-1.html" target="_blank" rel="noopener">🔬 40x 腎元虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Ed Uthman, CC BY-SA 2.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 3: JGA -->
+        <article class="slide-card" data-slide-id="uri_s3_jga" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Juxtaglomerular_cells.JPG?width=900" alt="Juxtaglomerular apparatus" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E 高倍｜近腎絲球器 JGA</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">3. 近腎絲球器（JGA 血管極特寫）</div>
+                <div class="slide-en">Juxtaglomerular Apparatus (Macula Densa &amp; JG Cells)</div>
+              </div>
+              <span class="badge b-rose">國考＆校考鐵票</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>緻密斑地標：</strong>在腎小體血管極旁，找一條 DCT 的單側管壁細胞核緊緊擠成一排深紫色柵欄，即 <span class="recall">Macula densa</span>。</li>
+              <li><strong>JG 細胞：</strong>位於緊鄰的輸入小動脈管壁中層（特化平滑肌），負責分泌 <span class="recall">Renin（腎素）</span>啟動 RAAS 升壓。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-141b-kidney/16-slide-1.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Category:Histology of kidney)</div>
+          </div>
+        </article>
+
+        <!-- Slide 4: Renal Medulla -->
+        <article class="slide-card" data-slide-id="uri_s4_medulla" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kidney-medulla.JPG?width=900" alt="Renal medulla" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜腎髓質 Renal Medulla</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">4. 腎髓質（集尿管、亨利氏環、直血管）</div>
+                <div class="slide-en">Renal Medulla (Collecting Ducts &amp; Loops of Henle)</div>
+              </div>
+              <span class="badge b-emerald">髓質必考</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>完全沒有腎小體：</strong>取而代之的是平行排列的直管與小管截面。</li>
+              <li><strong>集尿管超好認：</strong><span class="recall">Collecting duct</span> 細胞質淡白、相鄰細胞膜界線（Lateral borders）極為清晰，往腎乳頭匯集成 <span class="recall">Papillary duct (Duct of Bellini)</span>。</li>
+              <li><strong>細段 vs. 直血管：</strong>細段（Thin limb）無紅血球；直血管（<span class="recall">Vasa recta</span>）管壁更薄且腔內常見紅血球。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-143-kidney/16-slide-1.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Category:Histology of kidney)</div>
+          </div>
+        </article>
+
+        <!-- Slide 5: Ureter -->
+        <article class="slide-card" data-slide-id="uri_s5_ureter" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ureter-Histology.jpg?width=900" alt="Ureter cross section" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜輸尿管橫切面 Ureter</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">5. 輸尿管（星狀摺疊管腔）</div>
+                <div class="slide-en">Ureter (Cross-Section)</div>
+              </div>
+              <span class="badge b-cyan">肌層相反陷阱</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>星狀管腔：</strong>黏膜形成深縱向摺皺使管腔呈星形，內襯 <span class="recall">Transitional epithelium (Urothelium)</span>。</li>
+              <li><strong>平滑肌層方向：</strong>上 2/3 為 <strong><span class="recall">內縱、外環（Inner longitudinal, outer circular）</span></strong>（與消化道相反！）；下 1/3 近膀胱再加一層外縱肌。</li>
+              <li><strong>最外層：</strong>疏鬆結締組織＋脂肪＋血管構成的 <span class="recall">Adventitia（外膜）</span>。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-146-ureter/16-slide-1.html" target="_blank" rel="noopener">🔬 40x 輸尿管虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Netha Hussain, CC BY-SA 3.0)</div>
+          </div>
+        </article>
+
+        <!-- Slide 6: Bladder Urothelium -->
+        <article class="slide-card" data-slide-id="uri_s6_bladder" data-searchable>
+          <div class="slide-img-box">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Harnblase_Urothel.png?width=900" alt="Urinary bladder urothelium" loading="lazy" />
+            <span class="slide-stain-pill">H&amp;E｜膀胱移形上皮 Urothelium</span>
+            <span class="slide-custom-pill">本機自訂圖</span>
+            <div class="slide-fallback"><span>⚠️ 無法連線載入公開圖片</span></div>
+          </div>
+          <div class="slide-body">
+            <div class="slide-head">
+              <div>
+                <div class="slide-name">6. 膀胱與移形上皮（傘狀細胞）</div>
+                <div class="slide-en">Urinary Bladder &amp; Transitional Epithelium</div>
+              </div>
+              <span class="badge b-violet">必考上皮</span>
+            </div>
+            <ul class="slide-clues">
+              <li><strong>傘狀表層細胞：</strong>最表層為大型圓頂狀（Dome-shaped）、常具雙核的 <span class="recall">Umbrella cells（Superficial dome cells）</span>，頂膜含 Uroplakin 斑塊防止尿液滲透。</li>
+              <li><strong>膀胱厚肌層：</strong>三層交錯不易區分界線的厚平滑肌（<span class="recall">Detrusor muscle</span>）；頂面覆蓋 Serosa，其餘為 Adventitia。</li>
+            </ul>
+            <div class="slide-actions">
+              <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-147-bladder/16-slide-1.html" target="_blank" rel="noopener">🔬 40x 膀胱虛擬顯微鏡</a>
+              <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
+              <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
+              <button type="button" class="btn btn-sm" data-reset-img>↺</button>
+            </div>
+            <div class="slide-credit">影像來源：Wikimedia Commons (Polarlys, CC BY-SA 3.0)</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 3: PK TABLES & RAAS -->
+    <section id="tab-pk" class="tab-panel">
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>⚔️ 腎小管四大截段一秒鑑別 PK 表</span>
+          <span class="badge b-emerald">實驗考高倍鏡必考</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>近曲小管 PCT</th>
+                <th>遠曲小管 DCT</th>
+                <th>亨利氏環細段 Thin Limb</th>
+                <th>集尿管 Collecting Duct</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>出現區域</strong></td>
+                <td>皮質迷路（最多，佔皮質多數）</td>
+                <td>皮質迷路（數量遠少於 PCT）</td>
+                <td>髓質（及髓質射線）</td>
+                <td>髓質射線、髓質、腎乳頭</td>
+              </tr>
+              <tr>
+                <td><strong>上皮形態</strong></td>
+                <td>單層高立方（較大）</td>
+                <td>單層矮立方（較小）</td>
+                <td><span class="recall">單層扁平上皮（Simple squamous）</span></td>
+                <td>單層立方 → 腎乳頭變<span class="recall">單層柱狀</span></td>
+              </tr>
+              <tr>
+                <td><strong>細胞質染色</strong></td>
+                <td><span class="recall">強嗜酸性（深粉紅，粒線體多）</span></td>
+                <td><span class="recall">較淺淡粉紅</span></td>
+                <td>極薄淡染</td>
+                <td><span class="recall">非常淡白清亮</span></td>
+              </tr>
+              <tr>
+                <td><strong>管腔與刷狀緣</strong></td>
+                <td><span class="recall">有厚刷狀緣（Microvilli），管腔小且毛糙</span></td>
+                <td><span class="recall">無刷狀緣，管腔寬敞乾淨</span></td>
+                <td>管腔乾淨，不含紅血球</td>
+                <td>管腔大而光滑圓整</td>
+              </tr>
+              <tr>
+                <td><strong>細胞間界線＆核數</strong></td>
+                <td>界線模糊（高度交錯）；單切面核較少（3–5 顆）</td>
+                <td>界線稍清；單切面核較多（5–8 顆）</td>
+                <td>扁核略凸向管腔</td>
+                <td><span class="recall">細胞間界線極清晰（像磚牆）！</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>⚔️ 排尿管道（輸尿管・膀胱・男女尿道）上皮與肌層總表</span>
+          <span class="badge b-cyan">對應講義後半重點</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>器官／區段</th>
+                <th>內襯上皮（Epithelium）</th>
+                <th>平滑肌層（Muscularis）</th>
+                <th>必考重點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Minor / Major Calyx &amp; Pelvis</strong></td>
+                <td><span class="recall">Transitional epithelium</span></td>
+                <td>薄平滑肌層</td>
+                <td>小腎盞緊貼腎乳頭（Area cribrosa）承接尿液</td>
+              </tr>
+              <tr>
+                <td><strong>Ureter 輸尿管</strong></td>
+                <td><span class="recall">Transitional epithelium</span>（2–10 層）</td>
+                <td>上 2/3：<span class="recall">內縱外環</span>；下 1/3：內縱、中環、外縱</td>
+                <td>橫切面星狀管腔，蠕動送尿</td>
+              </tr>
+              <tr>
+                <td><strong>Urinary Bladder 膀胱</strong></td>
+                <td><span class="recall">Transitional epithelium</span>（傘狀細胞）</td>
+                <td>極厚三層交錯平滑肌（難以分層）</td>
+                <td>三角區（Trigone）光滑無皺褶，感染好發處</td>
+              </tr>
+              <tr>
+                <td><strong>Male Urethra 男性尿道</strong></td>
+                <td>前列腺部：<span class="recall">Transitional</span><br/>膜部／海綿體部：<span class="recall">Stratified / Pseudostratified columnar</span><br/>遠端開口：<span class="recall">Stratified squamous</span></td>
+                <td>內縱外環（外圍具尿道外括約肌為骨骼肌）</td>
+                <td>三段上皮依序轉變是選擇題常客！</td>
+              </tr>
+              <tr>
+                <td><strong>Female Urethra 女性尿道</strong></td>
+                <td>近端：<span class="recall">Transitional</span> → 遠端大部分：<span class="recall">Stratified squamous</span></td>
+                <td>長僅 3–4 cm，具平滑肌與外括約肌</td>
+                <td>較短易發生上行性泌尿道感染</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-box" data-searchable>
+          <h4>🩸 腎臟血流路徑速背（由大到小）</h4>
+          <p><strong>Renal a.</strong> → Segmental a. → <strong>Interlobar a.</strong>（葉間，走腎柱）→ <strong>Arcuate a.</strong>（弓狀，皮髓交界！）→ <strong>Interlobular a.</strong>（小葉間，放射入皮質）→ <strong>Afferent arteriole</strong> → <strong>Glomerulus</strong> → <strong>Efferent arteriole</strong> → Peritubular capillaries / <strong>Vasa recta</strong>（髓質逆流交換）。</p>
+        </div>
+        <div class="info-box" data-searchable>
+          <h4>⚙️ RAAS 血壓調控連動（講義必考圖）</h4>
+          <ul>
+            <li>血壓下降 → 腎臟 <strong>JG cells</strong> 分泌 <span class="recall">Renin（腎素）</span></li>
+            <li>肝臟製造的 Angiotensinogen → 轉為 Angiotensin I</li>
+            <li>肺臟微血管內皮的 <span class="recall">ACE</span> → 轉為 <strong>Angiotensin II</strong></li>
+            <li>三大升壓效應：① 全身血管收縮（Vasoconstriction）② 刺激腎上腺皮質分泌 <span class="recall">Aldosterone</span>（留鈉留水）③ 下視丘產生口渴（Thirst）</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: STRICT ENGLISH SPELLING DRILL -->
+    <section id="tab-drill" class="tab-panel">
+      <div class="card">
+        <div id="urinary-spelling-drill"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM EXAM HINTS ACCORDION -->
+    <details class="exam-card" open>
+      <summary>
+        <span>📝 泌尿系統｜歷屆國考／校考高頻考點與必殺陷阱</span>
+        <span class="badge b-amber">對應講義：李怡琛老師 Urinary System（含 112-1 真題）</span>
+      </summary>
+      <div class="exam-body">
+        <div class="exam-sec">
+          <h4>🎯 講義真題解析（112-1 第 44 題）</h4>
+          <ul>
+            <li><strong>題目：</strong>下列何者參與形成近腎絲球器（Juxtaglomerular apparatus）的構造？</li>
+            <li><strong>正解 (B) 緻密斑（Macula densa）！</strong></li>
+            <li><strong>其他錯誤選項排雷：</strong>(A) 錯！JG cells 是輸入小動脈的<strong>平滑肌細胞</strong>特化，不是內皮細胞；(C) 錯！緻密斑位於<strong>遠曲小管（DCT）／粗上升支</strong>，不是近曲小管；(D) 錯！參與 JGA 的是<strong>絲球體外系膜細胞（Extraglomerular mesangial / Lacis cells）</strong>，不是絲球體內的！</li>
+          </ul>
+        </div>
+        <div class="exam-sec trap">
+          <h4>⚠️ 實驗考＆筆試必殺陷阱</h4>
+          <ul>
+            <li><strong>輸尿管肌層相反陷阱：</strong>消化道多為「內環外縱」，但輸尿管上 2/3 是<strong>內縱外環（Inner longitudinal, outer circular）</strong>！</li>
+            <li><strong>髓質射線（Medullary ray）位置陷阱：</strong>雖然名字叫「髓質」射線，但它其實是伸入<strong>腎皮質（Cortex）</strong>內的直行小管束！</li>
+            <li><strong>尿道上皮演變：</strong>男性中段（海綿體部）尿道是 <strong>Stratified / Pseudostratified columnar</strong>，不是移形上皮；只有近膀胱端（前列腺部）是移形上皮。</li>
+            <li><strong>拼字高危詞：</strong><code>Juxtaglomerular apparatus</code>、<code>Macula densa</code>、<code>Glomerulus</code>、<code>Transitional epithelium</code>、<code>Urothelium</code>、<code>Proximal convoluted tubule</code>。</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <script src="../assets/histo_core.js"></script>
+  <script>
+    const URINARY_SVG_DATA = {
+      glomerulus: {
+        tag: 'RENAL CORPUSCLE｜核心',
+        badgeClass: 'b-rose',
+        title: '腎絲球與臟層足細胞',
+        en: 'Glomerulus & Visceral Layer (Podocytes)',
+        clues: '由有孔微血管袢（Fenestrated capillaries）構成的紅色血管球，表面包覆鮑氏囊臟層的特化上皮細胞——足細胞（Podocytes），伸出初級與次級足突（Pedicels）互相嵌合形成過濾裂孔。',
+        trap: '腎絲球微血管為「有孔但無隔膜（No diaphragm）」；血管袢之間的支撐與吞噬清理細胞為「絲球體內系膜細胞（Intraglomerular mesangial cells）」。'
+      },
+      parietal: {
+        tag: 'BOWMAN CAPSULE｜壁層',
+        badgeClass: 'b-cyan',
+        title: '鮑氏囊壁層',
+        en: 'Parietal Layer of Bowman\'s Capsule',
+        clues: '圍繞腎小體最外圈的單層扁平上皮（Simple squamous epithelium），下方托著一條 PAS 染成洋紅色的清晰基底膜。',
+        trap: '在尿極（Urinary pole）處，扁平的壁層上皮會突然轉變成高大嗜酸的近曲小管（PCT）上皮。'
+      },
+      urinary_space: {
+        tag: 'BOWMAN SPACE｜濾液腔',
+        badgeClass: 'b-amber',
+        title: '鮑氏囊腔（尿腔）',
+        en: 'Bowman\'s Space (Urinary Space)',
+        clues: '夾在臟層足細胞與壁層扁平上皮之間的白色空環，接收穿過過濾屏障的原尿（Ultrafiltrate），於尿極直接流入近曲小管。',
+        trap: '這圈白色環隙是 4x 低倍鏡下辨認「腎臟皮質」最快、最不會看錯的視覺地標！'
+      },
+      jg_cells: {
+        tag: 'JGA 成員 1｜分泌腎素',
+        badgeClass: 'b-rose',
+        title: '輸入小動脈與近腎絲球細胞',
+        en: 'Afferent Arteriole & Juxtaglomerular (JG) Cells',
+        clues: '位於輸入小動脈（Afferent arteriole）進入腎小體前的管壁中層（Tunica media），由特化平滑肌細胞轉變而來，胞質含腎素分泌顆粒。',
+        trap: '★ 112-1 國考陷阱：JG cells 源自「平滑肌細胞」，絕對不是內皮細胞（Endothelial cell）！'
+      },
+      macula_densa: {
+        tag: 'JGA 成員 2｜鈉離子感測器',
+        badgeClass: 'b-emerald',
+        title: '緻密斑',
+        en: 'Macula densa',
+        clues: '遠曲小管（DCT）起始段／亨利氏環粗上升支緊靠血管極的那一側管壁，上皮變得較高柱狀且細胞核極度密集靠攏，在 H&E 下像一小排深紫柵欄。',
+        trap: '功能是偵測遠曲小管濾液中的 NaCl 濃度與流速，通知 JG 細胞調控 Renin 分泌與入球小動脈阻力。'
+      },
+      lacis: {
+        tag: 'JGA 成員 3｜傳訊橋樑',
+        badgeClass: 'b-violet',
+        title: '絲球體外系膜細胞',
+        en: 'Extraglomerular Mesangial Cells (Lacis Cells)',
+        clues: '填塞在輸入小動脈、輸出小動脈與緻密斑三者夾角之間的扁平細胞群，具有間隙連接（Gap junctions）。',
+        trap: '參與 JGA 的是「絲球體外（Extraglomerular）」系膜細胞，不是絲球體內的！'
+      },
+      efferent: {
+        tag: 'VASCULAR POLE｜出球端',
+        badgeClass: 'b-amber',
+        title: '輸出小動脈',
+        en: 'Efferent Arteriole',
+        clues: '離開腎絲球微血管團的小動脈，管徑通常比輸入小動脈略細，藉此維持腎絲球內較高的過濾靜水壓。',
+        trap: '皮質腎元的輸出小動脈形成管周微血管網；近髓質腎元（Juxtamedullary nephrons）的輸出小動脈則向下形成 Vasa recta（直血管）。'
+      },
+      pct: {
+        tag: 'NEPHRON｜尿極起點',
+        badgeClass: 'b-amber',
+        title: '近曲小管',
+        en: 'Proximal Convoluted Tubule (PCT)',
+        clues: '腎皮質中數量最多的小管！單層立方強嗜酸性上皮，管腔面有茂密刷狀緣（Microvilli）使管腔看似毛糙狹窄，橫切面細胞核數量比 DCT 少。',
+        trap: '負責再吸收約 65% 水分與電解質，以及幾乎 100% 的葡萄糖與胺基酸。'
+      },
+      barrier: {
+        tag: 'HIGH-YIELD｜三層過濾屏障',
+        badgeClass: 'b-cyan',
+        title: '腎絲球過濾屏障',
+        en: 'Glomerular Filtration Barrier',
+        clues: '血液濾液由內到外依序穿過：① 有孔內皮細胞（Fenestrated endothelium，無隔膜）→ ② 融合腎絲球基底膜（GBM，含第四型膠原與帶負電硫酸乙醯肝素）→ ③ 足細胞足突間的裂孔隔膜（Filtration slit diaphragm，含 Nephrin）。',
+        trap: '基底膜（GBM）同時扮演「分子大小屏障（Type IV collagen）」與「電荷屏障（負電排斥帶負電的白蛋白）」。'
+      }
+    };
+
+    const URINARY_TERMS = [
+      { en: 'Renal corpuscle', zh: '腎小體（腎絲球＋鮑氏囊）', cat: '腎皮質', clue: '位於腎皮質，由腎絲球與雙層鮑氏囊構成的球狀構造' },
+      { en: 'Glomerulus', zh: '腎絲球', cat: '腎皮質', clue: '位於鮑氏囊內的有孔微血管團' },
+      { en: 'Podocyte', zh: '足細胞', cat: '過濾屏障', clue: '構成鮑氏囊臟層的特化上皮細胞，具足突與過濾裂孔' },
+      { en: "Bowman's capsule", alt: ['Bowman capsule', 'Glomerular capsule'], zh: '鮑氏囊', cat: '腎小體', clue: '包圍腎絲球的雙層杯狀構造，分壁層與臟層' },
+      { en: 'Urinary space', alt: ["Bowman's space", 'Bowman space'], zh: '鮑氏囊腔（尿腔）', cat: '腎小體', clue: '壁層與臟層之間承接原尿的白色環狀空隙' },
+      { en: 'Proximal convoluted tubule', alt: ['PCT'], zh: '近曲小管', cat: '腎小管', clue: '皮質中最常見，強嗜酸性、有刷狀緣、管腔毛糙狹小' },
+      { en: 'Distal convoluted tubule', alt: ['DCT'], zh: '遠曲小管', cat: '腎小管', clue: '染色較淡、無刷狀緣、管腔乾淨寬敞、單切面核數較多' },
+      { en: 'Brush border', zh: '刷狀緣', cat: '近曲小管', clue: 'PCT 頂端大量微絨毛在光鏡下呈現的毛糙邊緣，PAS 染色呈洋紅' },
+      { en: 'Macula densa', zh: '緻密斑', cat: 'JGA 核心', clue: '緊鄰血管極的 DCT 特化高柱細胞群，核密集排列，感測 NaCl' },
+      { en: 'Juxtaglomerular apparatus', alt: ['JGA'], zh: '近腎絲球器', cat: 'JGA 核心', clue: '由緻密斑、JG 細胞與絲球體外系膜細胞組成的血壓調控構造' },
+      { en: 'Juxtaglomerular cell', alt: ['Juxtaglomerular cells', 'JG cell'], zh: '近腎絲球細胞', cat: 'JGA 核心', clue: '輸入小動脈管壁特化平滑肌細胞，分泌腎素（Renin）' },
+      { en: 'Extraglomerular mesangial cell', alt: ['Lacis cell', 'Extraglomerular mesangial cells'], zh: '絲球體外系膜細胞', cat: 'JGA 核心', clue: '位於血管極入出小動脈與緻密斑之間的 JGA 組成細胞' },
+      { en: 'Loop of Henle', alt: ['Nephron loop'], zh: '亨利氏環', cat: '腎髓質', clue: '深入腎髓質的 U 形腎小管，細段為單層扁平上皮' },
+      { en: 'Collecting duct', zh: '集尿管', cat: '腎髓質', clue: '細胞質淡白且細胞間界線極清晰，由單層立方漸變為柱狀' },
+      { en: 'Vasa recta', zh: '直血管', cat: '腎髓質', clue: '髓質內與亨利氏環平行的直行微血管，管腔常含紅血球' },
+      { en: 'Medullary ray', alt: ['Medullary rays'], zh: '髓質射線', cat: '腎臟架構', clue: '由腎髓質向上放射伸入腎皮質內的直行小管束' },
+      { en: 'Renal papilla', zh: '腎乳頭', cat: '腎髓質', clue: '腎錐體頂端，經篩區（Area cribrosa）將尿液排入小腎盞' },
+      { en: 'Minor calyx', zh: '小腎盞', cat: '排尿管道', clue: '承接腎乳頭尿液的漏斗狀構造，內襯移形上皮' },
+      { en: 'Transitional epithelium', alt: ['Urothelium'], zh: '移形上皮（尿路上皮）', cat: '排尿管道', clue: '覆蓋腎盞、腎盂、輸尿管與膀胱的伸縮性特化上皮' },
+      { en: 'Umbrella cell', alt: ['Umbrella cells', 'Dome cell'], zh: '傘狀細胞', cat: '移形上皮', clue: '移形上皮最表層的大型圓頂狀、常雙核保護細胞' },
+      { en: 'Ureter', zh: '輸尿管', cat: '排尿管道', clue: '星狀摺疊管腔、移形上皮，上 2/3 肌層為「內縱外環」' },
+      { en: 'Urinary bladder', zh: '膀胱', cat: '排尿管道', clue: '移形上皮配極厚三層交錯平滑肌（逼尿肌），基部有光滑三角區' }
+    ];
+
+    window.addEventListener('DOMContentLoaded', () => {
+      window.HistoCore.initSvgInspector('#urinary-svg', 'urinary-inspector', URINARY_SVG_DATA, 'glomerulus');
+      window.HistoCore.initSpellingDrill('urinary-spelling-drill', URINARY_TERMS);
+    });
+  </script>
+</body>
+</html>
