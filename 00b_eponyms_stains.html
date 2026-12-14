@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>00B｜全學期人名結構・特殊染色法・同名雙胞胎總整理</title>
+  <link rel="stylesheet" href="assets/histo_core.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <div class="header-row">
+        <div class="brand-block">
+          <span class="chapter-tag" style="background:var(--amber-dim);border-color:var(--amber-bd);color:var(--amber);">00B｜EPONYMS &amp; STAINS</span>
+          <div>
+            <h1>全學期人名結構・特殊染色法・同名雙胞胎總整理</h1>
+            <div class="sub">完整整合 6 大階段 50+ 人名構造・10 大特殊染色法・6 組同名近音必殺對照・40 題零容錯英文拼字測驗</div>
+          </div>
+        </div>
+        <div class="tool-actions">
+          <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
+          <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+        </div>
+      </div>
+
+      <div class="nav-search-row">
+        <nav class="tab-nav">
+          <button type="button" class="tab-btn active" data-tab="eponyms">🏷️ 六大階段人名結構 (54 項)</button>
+          <button type="button" class="tab-btn" data-tab="stains">🎨 特殊組織染色法 (10 種)</button>
+          <button type="button" class="tab-btn" data-tab="twins">👯 同名／近音雙胞胎 PK (6 組)</button>
+          <button type="button" class="tab-btn" data-tab="drill">⌨️ 人名＆染色英文拼字測驗 (40 題)</button>
+        </nav>
+        <div class="page-search-wrap">
+          <input type="text" class="page-search-input" placeholder="🔍 搜尋人名或染色（如：Bowman, Hering, Hassall, Ruffini, Verhoeff, PAS...）" />
+          <span class="search-cnt"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- TAB 1: ALL EPONYMS -->
+    <section id="tab-eponyms" class="tab-panel active">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🏷️ 跑台／電腦實驗考最常扣分的就是「人名專有名詞拼錯一個字母」！建議先開右上角「👁️ 背誦遮罩」遮住英文欄自測，再進第 4 分頁手打零容錯拼字！</div>
+        <p>完整對照全學期講義與考古詳解（含 <code>Brunner's glands</code> 十二指腸黏膜下層勘誤、<code>Hassall's</code> 雙 l、<code>Hering</code> 單 r vs <code>Herring</code> 雙 r 提醒）。點每列右側「↗ 前往」可直達該器官切片章節。</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title">
+          <span>📋 六大階段人名與特殊命名結構總表</span>
+          <span class="badge b-cyan">可按考區階段一鍵篩選</span>
+        </div>
+        <div class="filter-strip" id="stage-filters">
+          <button type="button" class="filter-pill active" data-filter="all">全部 (54)</button>
+          <button type="button" class="filter-pill" data-filter="stage1">第一階段：基礎組織</button>
+          <button type="button" class="filter-pill" data-filter="stage2">第二階段：消化＆肝膽胰</button>
+          <button type="button" class="filter-pill" data-filter="stage3">第三階段：循環＆免疫</button>
+          <button type="button" class="filter-pill" data-filter="stage4">第四階段：皮膚＆呼吸</button>
+          <button type="button" class="filter-pill" data-filter="stage5">第五階段：泌尿＆內分泌</button>
+          <button type="button" class="filter-pill" data-filter="stage6">第六階段：眼耳＆生殖</button>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table" id="eponyms-table">
+            <thead>
+              <tr>
+                <th>階段／部位</th>
+                <th>中文名稱</th>
+                <th>英文標準拼法（開遮罩盲測）</th>
+                <th>核心特徵與考點</th>
+                <th>對應章節</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">胚胎結締組織</small></td>
+                <td><strong>華頓氏膠凍（華通氏膠）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Wharton's jelly</code></td>
+                <td>位於臍帶中的黏液結締組織（mucous connective tissue），屬於胚胎期結締組織。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">血液（白血球）</small></td>
+                <td><strong>巴氏小體（巴爾氏體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Barr body</code></td>
+                <td>出現於女性嗜中性球（neutrophil）細胞核上的鼓槌狀構造，本質為不活化的 X 染色體（inactive X chromosome）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">硬骨（緻密骨）</small></td>
+                <td><strong>哈氏系統（骨元）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Haversian system (Osteon)</code></td>
+                <td>緻密骨的基本結構單位，由中央的哈氏管及環繞在外的同心圓骨板（concentric lamellae）構成。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">硬骨（緻密骨）</small></td>
+                <td><strong>哈氏管（哈弗斯管）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Haversian canal</code></td>
+                <td>位於哈氏系統中央、沿長骨縱軸延伸的管道，內含血管與神經。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">硬骨（緻密骨）</small></td>
+                <td><strong>佛氏管（穿通管）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Volkmann's canal</code></td>
+                <td>橫向或斜向穿過骨板的管道，用來連通相鄰的哈氏管與骨內／外表面。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">硬骨（骨重塑）</small></td>
+                <td><strong>豪希普氏陷窩（何氏陷窩）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Howship's lacuna</code></td>
+                <td>蝕骨細胞（osteoclast）進行骨質吸收時，在骨表面蝕刻形成的淺凹陷構造。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">肌肉（心肌）</small></td>
+                <td><strong>浦金氏纖維（柏金氏纖維）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Purkinje fibers</code></td>
+                <td>心臟內高度特化的傳導心肌細胞（cardiac conducting cells），快速傳遞電位引發心肌全有全無收縮（富含肝糖 PAS+）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/10">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">神經組織</small></td>
+                <td><strong>尼氏小體（尼斯小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Nissl bodies</code></td>
+                <td>位於神經元細胞體中的嗜鹼性顆粒構造，本質為聚集的核糖體（ribosome）與粗糙內質網（rER）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage1" data-searchable>
+                <td><span class="badge b-slate">基礎組織</span><br/><small style="color:var(--text-muted);">神經組織（玻片補充）</small></td>
+                <td><strong>許旺細胞／蘭氏結／小腦浦金氏細胞</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Schwann cell / Node of Ranvier / Purkinje cell</code></td>
+                <td>周圍神經包繞軸突與髓鞘節間構造，以及小腦皮質中層大型多極（Multipolar）神經元。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/11">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">舌頭（輪廓乳頭）</small></td>
+                <td><strong>馮·艾布納氏腺（舌漿液腺）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">von Ebner's glands</code></td>
+                <td>位於輪廓乳頭（circumvallate papillae）下方，分泌漿液至周圍溝槽底部，沖洗味蕾以感受新味覺刺激。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">消化道（黏膜下層）</small></td>
+                <td><strong>梅斯納氏神經叢（黏膜下神經叢）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Meissner's plexus (Submucosal plexus)</code></td>
+                <td>位於黏膜下層的腸神經系統，含副交感神經節與內臟感覺纖維，調控黏膜分泌與局部活動。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">消化道（肌外層）</small></td>
+                <td><strong>奧氏神經叢（肌間神經叢）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Auerbach's plexus (Myenteric plexus)</code></td>
+                <td>位於肌外層內環與外縱平滑肌之間，支配腸道蠕動與分節運動（可不受中樞調控）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">小腸</small></td>
+                <td><strong>克氏瓣（環狀皺襞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Valves of Kerckring (Plicae circulares)</code></td>
+                <td>由黏膜層與黏膜下層共同突向管腔形成的環狀皺襞（不含肌外層），十二指腸遠端與空腸近端最多。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">十二指腸</small></td>
+                <td><strong>布魯納腺（十二指腸腺）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Brunner's glands</code></td>
+                <td>位於十二指腸黏膜下層（消化道唯二黏膜下腺體之一），分泌鹼性黏液中和胃酸。※註：M110考古詳解誤植為食道，以正課為準。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">小腸／大腸</small></td>
+                <td><strong>利貝昆隱窩（腸腺）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Crypts of Lieberkühn (Intestinal glands)</code></td>
+                <td>位於腸道黏膜層的直管狀、不分枝腺體，向下延伸至黏膜肌層（muscularis mucosae）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">小腸（腸腺底部）</small></td>
+                <td><strong>潘氏細胞</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Paneth cells</code></td>
+                <td>位於小腸腸腺底部，基部嗜鹼、頂端具強嗜酸性折光顆粒（含 lysozyme、α-defensins 與鋅），調節小腸菌叢。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">迴腸</small></td>
+                <td><strong>培氏斑（集結淋巴小結）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Peyer's patches</code></td>
+                <td>位於迴腸固有層至黏膜下層的大型聚集淋巴小結（GALT/MALT），具 HEVs 與 M cells，為鑑別迴腸關鍵。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/08">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟</small></td>
+                <td><strong>格利森氏囊（肝被膜）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Glisson's capsule</code></td>
+                <td>包覆整個肝臟表面的緻密纖維結締組織被膜。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟</small></td>
+                <td><strong>庫弗氏細胞（庫氏細胞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Kupffer cells</code></td>
+                <td>位於肝血竇管壁內的巨噬細胞（來自 Monocytes），吞噬老化紅血球與異物（非肝細胞特化）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟</small></td>
+                <td><strong>狄氏腔（血竇周間隙）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Space of Disse (Perisinusoidal space)</code></td>
+                <td>位於肝血竇內皮細胞與肝細胞板之間的微小間隙，為物質交換場所與肝臟淋巴液來源之一。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟</small></td>
+                <td><strong>伊東細胞（肝星狀細胞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Ito cell</code></td>
+                <td>位於狄氏腔（Space of Disse）內，儲存脂質與維生素 A（受損時參與肝纖維化，勿與吞噬的庫弗氏細胞搞混）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟</small></td>
+                <td><strong>莫爾氏空間（門管周間隙）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Space of Mall (Periportal space)</code></td>
+                <td>位於門管區結締組織與最外層肝細胞之間，屬狄氏腔延伸，將淋巴液導入門管區淋巴微血管。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">肝臟（膽道）</small></td>
+                <td><strong>赫林氏管</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Canal of Hering</code></td>
+                <td>連接膽小管與肝內小膽管的過渡管道，由肝細胞與膽管上皮細胞（cholangiocytes）共同圍成（單 r！）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">膽囊</small></td>
+                <td><strong>羅基坦斯基-阿朔夫竇</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Rokitansky-Aschoff sinuses</code></td>
+                <td>膽囊黏膜上皮向深層固有層（甚至肌層）凹陷形成的憩室樣構造，易聚積細菌引發慢性發炎。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/09">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage2" data-searchable>
+                <td><span class="badge b-slate">消化＆肝膽胰</span><br/><small style="color:var(--text-muted);">胰臟</small></td>
+                <td><strong>蘭氏小島（胰島）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Islets of Langerhans</code></td>
+                <td>胰臟內分泌細胞團（H&E 淺染），含 α、β（最多、結晶核心）、δ 細胞；無此構造且無泡心細胞者為腮腺。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/05">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage3" data-searchable>
+                <td><span class="badge b-slate">循環＆免疫</span><br/><small style="color:var(--text-muted);">血管（內皮細胞）</small></td>
+                <td><strong>威貝爾-帕拉德小體</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Weibel-Palade bodies</code></td>
+                <td>血管內皮細胞特有胞器，儲存馮·威勒布蘭德因子（von Willebrand factor, vWF 促凝血）與 P-selectin。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/10">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage3" data-searchable>
+                <td><span class="badge b-slate">循環＆免疫</span><br/><small style="color:var(--text-muted);">心臟（傳導系統）</small></td>
+                <td><strong>希氏束（房室束）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Bundle of His (AV bundle)</code></td>
+                <td>源自房室結（AV node），穿過心臟纖維骨架後分為左右束支，將電位傳導至心室。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/10">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage3" data-searchable>
+                <td><span class="badge b-slate">循環＆免疫</span><br/><small style="color:var(--text-muted);">胸腺（髓質）</small></td>
+                <td><strong>賀氏小體（胸腺小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Hassall's corpuscles (Thymic corpuscles)</code></td>
+                <td>僅出現於胸腺髓質的同心圓構造，由 Type VI epithelioreticular cells 組成，分泌 IL-4/IL-7。※跑台標準雙 l：Hassall's。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/10">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage3" data-searchable>
+                <td><span class="badge b-slate">循環＆免疫</span><br/><small style="color:var(--text-muted);">脾臟（紅髓）</small></td>
+                <td><strong>比爾羅特索（脾索）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Cords of Billroth (Splenic cords)</code></td>
+                <td>位於脾臟紅髓、分隔脾竇的網狀組織索，為開放循環血流流經之處，負責過濾血液與清除老化紅血球。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="midterm_organs/10">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">表皮（棘狀層）</small></td>
+                <td><strong>蘭格漢斯細胞</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Langerhans cells</code></td>
+                <td>源自骨髓 CLP，主要位於棘狀層（stratum spinosum），為 APC（表現 CD1a、MHC I/II），參與接觸性過敏皮膚炎。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">表皮（蘭格漢斯細胞內）</small></td>
+                <td><strong>伯貝克顆粒</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Birbeck granules</code></td>
+                <td>蘭格漢斯細胞獨有胞器，電顯下呈網球拍狀（tennis racquet-shaped），為辨識關鍵特徵。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">表皮（基底層）</small></td>
+                <td><strong>梅克爾細胞／梅克爾小體</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Merkel's cells / Merkel corpuscle</code></td>
+                <td>位於表皮基底層，含 80 nm 緻密核心神經分泌顆粒，與感覺軸突圓盤共構梅克爾小體，感持續性輕觸覺。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">真皮（乳突層）</small></td>
+                <td><strong>邁斯納小體（梅斯納氏小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Meissner's corpuscles</code></td>
+                <td>有被膜感覺受體，位於無毛皮膚真皮乳突（dermal papillae），感受低頻／輕觸刺激。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">真皮深層／皮下組織</small></td>
+                <td><strong>帕奇尼小體（巴氏小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Pacinian corpuscles</code></td>
+                <td>有被膜感覺受體，切面呈洋蔥狀同心層（concentric lamellae），感受深壓力與高頻振動。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">真皮深層</small></td>
+                <td><strong>盧菲尼小體（魯菲尼氏小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Ruffini's corpuscles</code></td>
+                <td>有被膜感覺受體，感受皮膚伸張（stretch）與扭轉（torque）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">真皮（網狀層）</small></td>
+                <td><strong>蘭格線</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Langer lines</code></td>
+                <td>真皮網狀層中粗大第一型膠原與彈性纖維走向；外科切口平行蘭格線較不易留疤。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">毛囊（內根鞘）</small></td>
+                <td><strong>亨利氏層 & 赫胥黎氏層</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Henle's layer & Huxley's layer</code></td>
+                <td>毛囊內根鞘（internal root sheath）由外而內：Henle's layer → Huxley's layer → 內根鞘表皮 cuticle。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/01">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">鼻腔（嗅區）</small></td>
+                <td><strong>鮑氏腺（嗅腺）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Bowman's glands (Olfactory glands)</code></td>
+                <td>位於嗅黏膜固有層的分枝管泡狀漿液腺，分泌漿液溶解氣味分子並沖洗嗅上皮。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/06">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">喉部（聲帶）</small></td>
+                <td><strong>萊因克氏空間</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Reinke's space</code></td>
+                <td>位於真聲帶複層鱗狀上皮正下方的結締組織間隙，血管稀少且缺乏淋巴管。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/06">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">氣管／呼吸道上皮</small></td>
+                <td><strong>庫爾奇茨基細胞（小顆粒細胞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Kulchitsky cells (Small granule cells)</code></td>
+                <td>呼吸道上皮神經內分泌細胞，與神經纖維聚集形成神經上皮小體（NEBs），調節氣道／血管管徑。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/06">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">細支氣管</small></td>
+                <td><strong>克拉拉細胞（棍棒細胞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Clara cells (Club cells)</code></td>
+                <td>終末／呼吸性細支氣管無纖毛圓頂突起細胞；分泌表面活性脂蛋白與 CC16/CC10，為細支氣管前驅細胞。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/06">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage4" data-searchable>
+                <td><span class="badge b-slate">皮膚＆呼吸</span><br/><small style="color:var(--text-muted);">肺泡（肺泡間隔）</small></td>
+                <td><strong>科恩孔（肺泡孔）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Alveolar pores of Kohn</code></td>
+                <td>位於相鄰肺泡間隔的小孔，提供側支氣流通道（collateral air circulation）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/06">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腎臟（腎元）</small></td>
+                <td><strong>馬爾皮基氏小體（腎小體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Malpighian body (Renal corpuscle)</code></td>
+                <td>腎元起始過濾構造，由腎絲球微血管叢與外圍鮑氏囊共同組成。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/04">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腎臟（腎小體）</small></td>
+                <td><strong>鮑氏囊（腎絲球囊）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Bowman's capsule</code></td>
+                <td>包覆腎絲球的雙層杯狀構造，內層臟層為足細胞（podocytes），參與形成過濾屏障。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/04">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腎臟（腎元）</small></td>
+                <td><strong>亨利氏環（腎元環）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Loop of Henle</code></td>
+                <td>連接近曲與遠曲小管的 U 形管道，分細降支、細升支（切片無法區分）與粗升支。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/04">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腎臟（近腎絲球器）</small></td>
+                <td><strong>古馬提細胞（網狀／外系膜細胞）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Cells of Goormaghtigh (Lacis cells)</code></td>
+                <td>位於近腎絲球器（JGA）的腎絲球外系膜細胞，與緻密斑、JG cells 共調腎絲球血流。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/04">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腦下垂體（前葉胚胎）</small></td>
+                <td><strong>拉特克氏囊</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Rathke's pouch</code></td>
+                <td>胚胎期口腔外胚層（oral ectoderm）向上發育之囊狀構造，為腦下垂體前葉（adenohypophysis）起源。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/05">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">腦下垂體（後葉）</small></td>
+                <td><strong>赫氏小體（赫林氏體）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Herring bodies</code></td>
+                <td>神經垂體無髓鞘軸突膨大處，儲存下視丘送來之 ADH 與催產素（oxytocin），光鏡可見（雙 r！）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/05">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage5" data-searchable>
+                <td><span class="badge b-slate">泌尿＆內分泌</span><br/><small style="color:var(--text-muted);">松果體 & 內分泌人名病</small></td>
+                <td><strong>腦砂 / 四大人名疾病</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Corpora arenacea / Graves', Hashimoto's, Cushing's, Addison's</code></td>
+                <td>松果體鈣化中線標記（Brain sand）；甲狀腺亢進/低下（Graves'/Hashimoto's）與腎上腺皮質亢進/低下（Cushing's/Addison's）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/05">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage6" data-searchable>
+                <td><span class="badge b-slate">眼耳＆生殖</span><br/><small style="color:var(--text-muted);">眼睛（角膜）</small></td>
+                <td><strong>鮑曼氏膜（鮑氏膜）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Bowman's membrane</code></td>
+                <td>位於角膜上皮下方的無細胞膠原層狀構造，呈 PAS 陽性反應，受損無法再生。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/07">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage6" data-searchable>
+                <td><span class="badge b-slate">眼耳＆生殖</span><br/><small style="color:var(--text-muted);">眼睛（角膜）</small></td>
+                <td><strong>德斯梅氏膜（德氏膜）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Descemet's membrane</code></td>
+                <td>角膜內層（內皮細胞基底膜）的均質微纖維板層結構。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/07">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage6" data-searchable>
+                <td><span class="badge b-slate">眼耳＆生殖</span><br/><small style="color:var(--text-muted);">內耳（耳蝸）</small></td>
+                <td><strong>柯蒂氏器（螺旋器）</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Organ of Corti (Spiral organ)</code></td>
+                <td>位於耳蝸蝸管（scala media）的聽覺感受器，內含聽覺毛細胞，上方覆蓋蓋膜（tectorial membrane）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/07">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage6" data-searchable>
+                <td><span class="badge b-slate">眼耳＆生殖</span><br/><small style="color:var(--text-muted);">內耳（耳蝸）</small></td>
+                <td><strong>柯蒂氏螺旋神經節</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Spiral ganglion of Corti</code></td>
+                <td>耳蝸軸內負責聽覺傳導的神經節，內含雙極感覺神經元（bipolar neurons）。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam3_extra/07">↗ 前往</button></td>
+              </tr>
+              <tr data-stage="stage6" data-searchable>
+                <td><span class="badge b-slate">眼耳＆生殖</span><br/><small style="color:var(--text-muted);">生殖系統（常見人名）</small></td>
+                <td><strong>支持細胞 / 萊氏細胞 / 成熟濾泡</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Sertoli cells / Leydig cells / Graafian follicle</code></td>
+                <td>男性生精小管內吞噬殘體之 Sertoli cells、間質分泌睪固酮之 Leydig cells；女性排卵前成熟 Graafian follicle。</td>
+                <td><button type="button" class="btn btn-sm btn-cyan" data-histo-nav="exam_focus/02">↗ 前往</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SPECIAL STAINS -->
+    <section id="tab-stains" class="tab-panel">
+      <div class="lead-banner">
+        <div class="mnemonic-line">🎨 特殊染色顏色速背：彈性黑＝Verhoeff｜膠原紅＝Van Gieson｜膠原藍＝Masson / Mallory｜多醣肝糖洋紅＝PAS｜網狀銀染＝Cajal！</div>
+        <p>考切片題時遇到「非 H&amp;E 染色」別慌張：先看顏色鎖定染劑，再由染劑反推目標組織（例如看到黑色波浪彈性纖維＝Verhoeff；胰島紅橘藍三色＝Mallory-Azan）。</p>
+      </div>
+      <div class="card">
+        <div class="card-title"><span>🎨 附錄一：人名與特殊組織染色法總表（10 大必考染劑）</span><span class="badge b-violet">開背誦遮罩盲測呈色</span></div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th>中文名稱</th>
+                <th>英文名稱</th>
+                <th>呈色指標</th>
+                <th>用途與考試重點</th>
+                <th>出現章節</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-searchable>
+                <td><strong>萊特氏染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Wright's stain</code></td>
+                <td><span class="stain-swatch" style="background:#a855f7;"></span><strong class="recall">血液抹片（羅曼諾夫斯基型）</strong></td>
+                <td>由亞甲藍、天青染料與伊紅組成，常用於血液抹片，嗜苯胺藍顆粒呈淡藍／紫色。</td>
+                <td><span class="badge b-slate">結締組織與血液</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>維爾霍夫氏染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Verhoeff's stain</code></td>
+                <td><span class="stain-swatch" style="background:#1e293b;"></span><strong class="recall">彈性纖維＝黑色；膠原＝輕紅</strong></td>
+                <td>強烈將彈性纖維（elastic fibers）染成黑色，並將膠原纖維輕染成紅色。</td>
+                <td><span class="badge b-slate">結締組織與血液</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>范吉森染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Van Gieson stain</code></td>
+                <td><span class="stain-swatch" style="background:#f43f5e;"></span><strong class="recall">膠原纖維＝鮮紅色</strong></td>
+                <td>用於結締組織與大動脈切片（NG-2-a），將膠原纖維染成紅色。</td>
+                <td><span class="badge b-slate">結締組織、循環系統</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>馬森三色染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Masson's trichrome stain</code></td>
+                <td><span class="stain-swatch" style="background:#0284c7;"></span><strong class="recall">膠原＝藍（或綠）；肌肉＝紅</strong></td>
+                <td>結締組織特殊染色，將膠原纖維染成藍色（或綠色），清晰區分膠原與肌肉組織。</td>
+                <td><span class="badge b-slate">結締組織與血液</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>馬洛里／阿贊染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Mallory stain / Mallory-Azan / Azan stain</code></td>
+                <td><span class="stain-swatch" style="background:#2563eb;"></span><strong class="recall">膠原＝藍；胰島 α紅 / β橘棕 / δ藍</strong></td>
+                <td>將膠原纖維染藍、肌肉或彈性纖維染紅；用於胰島（α 紅、β 橘棕、δ 藍）、脾、心、胎兒長骨及肺臟。</td>
+                <td><span class="badge b-slate">骨、肝胰、循環免疫、呼吸</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>過碘酸-希夫染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Periodic acid-Schiff (PAS) stain</code></td>
+                <td><span class="stain-swatch" style="background:#db2777;"></span><strong class="recall">多醣／糖基＝洋紅色 (PAS+)</strong></td>
+                <td>標記網狀纖維（Type III 膠原）、富含肝糖的 Purkinje fibers、腦垂體前葉嗜鹼性細胞、腎絲球基底膜 GBM 與角膜 Bowman's membrane。</td>
+                <td><span class="badge b-slate">結締、循環、泌尿、內分泌、眼</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>黏液洋紅／洋紅染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Mucicarmine stain / Carmine stain</code></td>
+                <td><span class="stain-swatch" style="background:#e11d48;"></span><strong class="recall">黏液腺與肝臟實習切片</strong></td>
+                <td>用於染食道黏液腺（Mucicarmine），以及肝臟實驗切片（N-20-b）。</td>
+                <td><span class="badge b-slate">消化道、肝膽胰</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>卡哈爾銀染</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Cajal's silver stain</code></td>
+                <td><span class="stain-swatch" style="background:#94a3b8;"></span><strong class="recall">網狀纖維支架＝黑棕色</strong></td>
+                <td>用於脾臟網狀組織實驗切片（H6252），凸顯網狀纖維支架。</td>
+                <td><span class="badge b-slate">免疫／淋巴系統</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>橘黃 G 染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Orange G</code></td>
+                <td><span class="stain-swatch" style="background:#f59e0b;"></span><strong class="recall">腦垂體前葉嗜酸性細胞＝橘黃</strong></td>
+                <td>用於腦下垂體前葉，可將嗜酸性細胞（acidophils：somatotropes、lactotropes）染色區分。</td>
+                <td><span class="badge b-slate">內分泌系統</span></td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>甲苯胺藍染色</strong></td>
+                <td><code style="color:var(--cyan);font-weight:800;" class="recall">Toluidine blue stain</code></td>
+                <td><span class="stain-swatch" style="background:#38bdf8;"></span><strong class="recall">嗜鹼／異染示範</strong></td>
+                <td>用於腦下垂體前葉切片染色示範（亦常染肥大細胞顆粒呈紫紅異染）。</td>
+                <td><span class="badge b-slate">內分泌系統</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: LOOK-ALIKE TWINS -->
+    <section id="tab-twins" class="tab-panel">
+      <div class="lead-banner">
+        <div class="mnemonic-line">👯 附錄二：考前必背 6 組「同名／近音」超致命雙胞胎＆三兄弟對照！</div>
+        <p>筆試與跑台最常把同姓氏的不同器官拿來當干擾選項，考前 5 分鐘把這 6 張卡片掃完一次絕不掉坑。</p>
+      </div>
+      <div class="twins-grid">
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Bowman 三兄弟（最愛考！）</span><span class="badge b-amber">3 個完全不同器官</span></div>
+          <ul class="twin-list"><li><code>Bowman's capsule</code>（<strong>鮑氏囊</strong>）<br/><span class="recall" style="color:var(--text-sub);">腎臟：包覆腎絲球的雙層杯狀構造。</span></li><li><code>Bowman's glands</code>（<strong>鮑氏腺（嗅腺）</strong>）<br/><span class="recall" style="color:var(--text-sub);">鼻腔嗅區：嗅黏膜固有層的漿液腺，溶解氣味分子。</span></li><li><code>Bowman's membrane</code>（<strong>鮑氏膜</strong>）<br/><span class="recall" style="color:var(--text-sub);">眼睛角膜：角膜上皮下方的 PAS+ 無細胞層狀構造。</span></li></ul>
+        </article>
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Langerhans 雙胞胎</span><span class="badge b-amber">皮膚免疫 vs. 胰臟內分泌</span></div>
+          <ul class="twin-list"><li><code>Langerhans cells</code>（<strong>蘭格漢斯細胞</strong>）<br/><span class="recall" style="color:var(--text-sub);">皮膚表皮棘狀層：免疫抗原呈現細胞（含網球拍狀 Birbeck granules）。</span></li><li><code>Islets of Langerhans</code>（<strong>蘭氏小島（胰島）</strong>）<br/><span class="recall" style="color:var(--text-sub);">胰臟：淡染內分泌細胞團（β 細胞最多分泌胰島素）。</span></li></ul>
+        </article>
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Hering (單 r) vs. Herring (雙 r)</span><span class="badge b-amber">拼字差一個 r 就錯！</span></div>
+          <ul class="twin-list"><li><code>Canal of Hering</code>（<strong>赫林氏管（單 r）</strong>）<br/><span class="recall" style="color:var(--text-sub);">肝臟：連接膽小管與肝內小膽管的過渡管道（肝細胞＋膽管細胞）。</span></li><li><code>Herring bodies</code>（<strong>赫氏小體（雙 r）</strong>）<br/><span class="recall" style="color:var(--text-sub);">腦下垂體後葉：儲存 ADH／催產素的無髓鞘軸突膨大處。</span></li></ul>
+        </article>
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Henle 二兄弟</span><span class="badge b-amber">腎臟 U 管 vs. 毛囊鞘層</span></div>
+          <ul class="twin-list"><li><code>Loop of Henle</code>（<strong>亨利氏環</strong>）<br/><span class="recall" style="color:var(--text-sub);">腎臟：連接近曲與遠曲小管的 U 形腎元管道。</span></li><li><code>Henle's layer</code>（<strong>亨利氏層</strong>）<br/><span class="recall" style="color:var(--text-sub);">皮膚毛囊：內根鞘（internal root sheath）最外層（在 Huxley's layer 外側）。</span></li></ul>
+        </article>
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Meissner 二兄弟</span><span class="badge b-amber">腸道神經叢 vs. 皮膚觸覺小體</span></div>
+          <ul class="twin-list"><li><code>Meissner's plexus</code>（<strong>梅斯納氏神經叢</strong>）<br/><span class="recall" style="color:var(--text-sub);">消化道黏膜下層：調控黏膜分泌的腸神經叢（Submucosal plexus）。</span></li><li><code>Meissner's corpuscles</code>（<strong>邁斯納小體</strong>）<br/><span class="recall" style="color:var(--text-sub);">皮膚真皮乳突頂端：感受低頻／輕觸覺的有被膜感覺受體。</span></li></ul>
+        </article>
+        <article class="twin-card" data-searchable>
+          <div class="twin-title"><span>Purkinje 二兄弟</span><span class="badge b-amber">心臟傳導 vs. 小腦皮質</span></div>
+          <ul class="twin-list"><li><code>Purkinje fibers</code>（<strong>浦金氏纖維</strong>）<br/><span class="recall" style="color:var(--text-sub);">心臟心內膜下層：特化傳導心肌纖維（大淡染、富含肝糖 PAS+）。</span></li><li><code>Purkinje cells</code>（<strong>浦金氏細胞</strong>）<br/><span class="recall" style="color:var(--text-sub);">小腦灰質中層：單排大型燒瓶狀多極（Multipolar）神經元。</span></li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- TAB 4: EPONYMS SPELLING DRILL -->
+    <section id="tab-drill" class="tab-panel">
+      <div class="card">
+        <div id="eponym-spelling-drill"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/histo_core.js"></script>
+  <script>
+    const EPONYM_TERMS = [{"en": "Wharton's jelly", "zh": "華頓氏膠凍（臍帶黏液結締組織）", "cat": "基礎組織", "clue": "臍帶中的胚胎期黏液結締組織"}, {"en": "Barr body", "zh": "巴氏小體", "cat": "血液白血球", "clue": "女性嗜中性球核上的鼓槌狀不活化 X 染色體"}, {"en": "Haversian system", "alt": ["Osteon"], "zh": "哈氏系統（骨元）", "cat": "緻密硬骨", "clue": "緻密骨同心圓骨板與中央管組成的基本單位"}, {"en": "Volkmann's canal", "zh": "佛氏管（穿通管）", "cat": "緻密硬骨", "clue": "橫向或斜向連通相鄰哈氏管的管道"}, {"en": "Howship's lacuna", "zh": "豪希普氏陷窩", "cat": "硬骨重塑", "clue": "蝕骨細胞吸收骨質時在骨表面形成的淺凹陷"}, {"en": "Nissl bodies", "alt": ["Nissl body"], "zh": "尼氏小體", "cat": "神經組織", "clue": "神經元胞體內嗜鹼性顆粒（聚集 rER 與核糖體）"}, {"en": "Node of Ranvier", "zh": "蘭氏結", "cat": "神經組織", "clue": "相鄰髓鞘節段之間的無髓鞘軸突裸露處"}, {"en": "von Ebner's glands", "alt": ["von Ebner's gland"], "zh": "馮·艾布納氏腺", "cat": "口腔舌頭", "clue": "輪廓乳頭下方沖洗味蕾的漿液腺"}, {"en": "Valves of Kerckring", "alt": ["Plicae circulares"], "zh": "克氏瓣（環狀皺襞）", "cat": "小腸", "clue": "小腸黏膜與黏膜下層共構之環狀皺襞，空腸最發達"}, {"en": "Brunner's glands", "alt": ["Brunner's gland"], "zh": "布魯納腺（十二指腸腺）", "cat": "十二指腸", "clue": "十二指腸黏膜下層分泌鹼性黏液的腺體"}, {"en": "Crypts of Lieberkuhn", "alt": ["Crypts of Lieberkühn"], "zh": "利貝昆隱窩（腸腺）", "cat": "小腸／大腸", "clue": "腸道黏膜層直管不分枝的腸腺"}, {"en": "Paneth cells", "alt": ["Paneth cell"], "zh": "潘氏細胞", "cat": "小腸隱窩底", "clue": "小腸腸腺底部具強嗜酸抗菌顆粒（lysozyme）的細胞"}, {"en": "Peyer's patches", "alt": ["Peyer's patch"], "zh": "培氏斑（集結淋巴小結）", "cat": "迴腸／免疫", "clue": "迴腸固有層至黏膜下層的聚集淋巴小結"}, {"en": "Glisson's capsule", "zh": "格利森氏囊（肝被膜）", "cat": "肝臟", "clue": "包覆整個肝臟表面的緻密纖維被膜"}, {"en": "Kupffer cells", "alt": ["Kupffer cell"], "zh": "庫弗氏細胞", "cat": "肝血竇", "clue": "肝血竇管壁吞噬老化紅血球的巨噬細胞"}, {"en": "Space of Disse", "zh": "狄氏腔（血竇周間隙）", "cat": "肝臟", "clue": "肝血竇內皮與肝細胞板間的物質交換空間"}, {"en": "Ito cell", "alt": ["Ito cells", "Hepatic stellate cell"], "zh": "伊東細胞（肝星狀細胞）", "cat": "肝臟狄氏腔", "clue": "位於 Space of Disse 儲存脂質與維生素 A 的細胞"}, {"en": "Space of Mall", "zh": "莫爾氏空間（門管周間隙）", "cat": "肝臟門管區", "clue": "將狄氏腔淋巴液導入門管區淋巴微血管的間隙"}, {"en": "Canal of Hering", "zh": "赫林氏管（單 r！）", "cat": "肝臟膽道", "clue": "肝細胞與膽管上皮細胞共圍成的過渡膽管"}, {"en": "Rokitansky-Aschoff sinuses", "zh": "羅基坦斯基-阿朔夫竇", "cat": "膽囊", "clue": "膽囊黏膜上皮向深層凹陷的憩室樣構造"}, {"en": "Weibel-Palade bodies", "zh": "威貝爾-帕拉德小體", "cat": "血管內皮", "clue": "血管內皮細胞內儲存 vWF 與 P-selectin 的特有胞器"}, {"en": "Bundle of His", "zh": "希氏束（房室束）", "cat": "心臟傳導", "clue": "穿過心臟纖維骨架分為左右束支的傳導束"}, {"en": "Hassall's corpuscles", "alt": ["Hassall's corpuscle", "Thymic corpuscles"], "zh": "賀氏小體（胸腺小體，雙 l！）", "cat": "胸腺髓質", "clue": "僅見於胸腺髓質，由 Type VI 上皮網狀細胞構成的同心圓構造"}, {"en": "Cords of Billroth", "alt": ["Splenic cords"], "zh": "比爾羅特索（脾索）", "cat": "脾臟紅髓", "clue": "脾臟紅髓中分隔脾竇、過濾老化紅血球的網狀組織索"}, {"en": "Birbeck granules", "zh": "伯貝克顆粒", "cat": "皮膚表皮", "clue": "蘭格漢斯細胞內呈網球拍狀的特有胞器"}, {"en": "Ruffini's corpuscles", "alt": ["Ruffini's corpuscle"], "zh": "盧菲尼小體", "cat": "真皮深層", "clue": "真皮深層感受皮膚伸張（stretch）與扭轉的受體"}, {"en": "Langer lines", "zh": "蘭格線", "cat": "真皮網狀層", "clue": "真皮網狀層膠原與彈性纖維走向，外科切口平行此線較不留疤"}, {"en": "Henle's layer", "zh": "亨利氏層（毛囊內根鞘外層）", "cat": "皮膚毛囊", "clue": "毛囊內根鞘最外層（在 Huxley's layer 外側）"}, {"en": "Huxley's layer", "zh": "赫胥黎氏層（毛囊內根鞘中層）", "cat": "皮膚毛囊", "clue": "毛囊內根鞘中間層，夾在 Henle's layer 與 cuticle 之間"}, {"en": "Bowman's glands", "alt": ["Bowman's gland"], "zh": "鮑氏腺（嗅腺）", "cat": "鼻腔嗅區", "clue": "嗅黏膜固有層分泌漿液溶解氣味分子的腺體"}, {"en": "Reinke's space", "zh": "萊因克氏空間", "cat": "喉部聲帶", "clue": "真聲帶複層鱗狀上皮下方血管稀少且無淋巴管的間隙"}, {"en": "Kulchitsky cells", "alt": ["Kulchitsky cell"], "zh": "庫爾奇茨基細胞（小顆粒細胞）", "cat": "呼吸道上皮", "clue": "呼吸道上皮的神經內分泌細胞"}, {"en": "Alveolar pores of Kohn", "alt": ["Pores of Kohn"], "zh": "科恩孔（肺泡孔）", "cat": "肺泡間隔", "clue": "相鄰肺泡間提供側支氣流通道的小孔"}, {"en": "Malpighian body", "alt": ["Renal corpuscle"], "zh": "馬爾皮基氏小體（腎小體）", "cat": "腎臟", "clue": "由腎絲球與鮑氏囊共同組成的腎元過濾構造"}, {"en": "Cells of Goormaghtigh", "alt": ["Lacis cells"], "zh": "古馬提細胞（腎絲球外系膜細胞）", "cat": "腎臟 JGA", "clue": "參與近腎絲球器的絲球體外系膜細胞"}, {"en": "Rathke's pouch", "zh": "拉特克氏囊", "cat": "腦垂體胚胎", "clue": "胚胎口腔外胚層向上發育形成腦下垂體前葉的來源"}, {"en": "Herring bodies", "alt": ["Herring body"], "zh": "赫氏小體（雙 r！）", "cat": "腦垂體後葉", "clue": "神經垂體無髓鞘軸突儲存 ADH 與催產素的膨大處"}, {"en": "Descemet's membrane", "zh": "德斯梅氏膜（角膜內層）", "cat": "眼球角膜", "clue": "角膜內皮層基底膜構成的均質微纖維板層"}, {"en": "Verhoeff's stain", "zh": "維爾霍夫氏染色（染彈性纖維黑）", "cat": "特殊染色法", "clue": "將彈性纖維強烈染成黑色、膠原纖維輕染紅色的染色法"}, {"en": "Masson's trichrome stain", "zh": "馬森三色染色（染膠原藍/綠）", "cat": "特殊染色法", "clue": "將膠原纖維染成藍色或綠色以區分肌肉組織的結締組織染色"}];
+    window.addEventListener('DOMContentLoaded', () => {
+      window.HistoCore.initSpellingDrill('eponym-spelling-drill', EPONYM_TERMS);
+
+      const pills = document.querySelectorAll('#stage-filters .filter-pill');
+      const rows = document.querySelectorAll('#eponyms-table tbody tr');
+      pills.forEach(p => {
+        p.addEventListener('click', () => {
+          pills.forEach(x => x.classList.toggle('active', x === p));
+          const f = p.dataset.filter;
+          rows.forEach(r => {
+            r.style.display = (f === 'all' || r.dataset.stage === f) ? '' : 'none';
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

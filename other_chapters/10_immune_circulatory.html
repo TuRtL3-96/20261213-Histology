@@ -126,12 +126,12 @@
     <section id="tab-slides" class="tab-panel">
       <div class="lead-banner">
         <div class="mnemonic-line">🖼️ 循環與淋巴免疫系統（Immune & Circulatory）真實切片圖庫（Wikimedia 開放授權實拍＋40x 虛擬顯微鏡＋本機 Ctrl+V 貼圖槽）</div>
-        <p>點擊任一張切片開啟<strong>燈箱放大縮放</strong>；按「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可替換成你的個人複習截圖（僅存於本機 IndexedDB，絕不上傳 GitHub）。</p>
+        <p>已升級 <strong>Wikimedia 高速 CDN 批次載入＋自動防破圖引擎</strong>！點圖片可放大縮放，按「🔄 換一張實拍」可即時切換其他真實切片練習；按「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可替換成你的個人複習截圖（僅存於本機 IndexedDB，絕不上傳 GitHub）。</p>
       </div>
       <div class="slides-grid">
-        <article class="slide-card" data-slide-id="ic_s1_ln" data-searchable>
+        <article class="slide-card" data-slide-id="ic_s1_ln" data-wiki-file="Lymph_node_histology.jpg" data-wiki-query="lymph node cortex paracortex histology" data-searchable>
           <div class="slide-img-box">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lymph_node_histology.jpg?width=900" alt="Lymph Node — Cortex, Paracortex & Medulla" loading="lazy" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3C/svg%3E" referrerpolicy="no-referrer" alt="Lymph Node — Cortex, Paracortex & Medulla" loading="lazy" />
             <span class="slide-stain-pill">H&E｜考題 Q11–Q12</span>
             <span class="slide-custom-pill">本機自訂圖</span>
             <div class="slide-fallback">
@@ -160,9 +160,9 @@
           </div>
         </article>
 
-        <article class="slide-card" data-slide-id="ic_s2_thymus" data-searchable>
+        <article class="slide-card" data-slide-id="ic_s2_thymus" data-wiki-file="Hassall's_corpuscle.jpg" data-wiki-query="thymus Hassall corpuscle medulla histology" data-searchable>
           <div class="slide-img-box">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Hassall%27s_corpuscle_-_high_mag.jpg?width=900" alt="Thymus — Cortex, Medulla & Hassall's Corpuscle" loading="lazy" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3C/svg%3E" referrerpolicy="no-referrer" alt="Thymus — Cortex, Medulla & Hassall's Corpuscle" loading="lazy" />
             <span class="slide-stain-pill">H&E｜考題 Q14–Q16</span>
             <span class="slide-custom-pill">本機自訂圖</span>
             <div class="slide-fallback">
@@ -191,9 +191,9 @@
           </div>
         </article>
 
-        <article class="slide-card" data-slide-id="ic_s3_spleen" data-searchable>
+        <article class="slide-card" data-slide-id="ic_s3_spleen" data-wiki-file="Histology_of_spleen.jpg" data-wiki-query="spleen white pulp red pulp histology" data-searchable>
           <div class="slide-img-box">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Spleen_histology.jpg?width=900" alt="Spleen — White Pulp (Central Artery) & Red Pulp" loading="lazy" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3C/svg%3E" referrerpolicy="no-referrer" alt="Spleen — White Pulp (Central Artery) & Red Pulp" loading="lazy" />
             <span class="slide-stain-pill">H&E｜考題 Q19</span>
             <span class="slide-custom-pill">本機自訂圖</span>
             <div class="slide-fallback">
@@ -222,9 +222,9 @@
           </div>
         </article>
 
-        <article class="slide-card" data-slide-id="ic_s4_vessels" data-searchable>
+        <article class="slide-card" data-slide-id="ic_s4_vessels" data-wiki-file="2102_Comparison_of_Artery_and_Vein.jpg" data-wiki-query="muscular artery vein elastic lamina histology" data-searchable>
           <div class="slide-img-box">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Artery_and_vein_histology.jpg?width=900" alt="Muscular Artery vs. Vein" loading="lazy" />
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3C/svg%3E" referrerpolicy="no-referrer" alt="Muscular Artery vs. Vein" loading="lazy" />
             <span class="slide-stain-pill">H&E｜考題 Q35–Q40</span>
             <span class="slide-custom-pill">本機自訂圖</span>
             <div class="slide-fallback">
@@ -283,7 +283,8 @@
       <div class="exam-body">
         <div class="exam-sec">
           <h4>🎯 中英文核心考點精萃（High-Yield Bilingual Points）</h4>
-          <ul><li><strong>免疫 Q11–Q20：</strong>同時具輸入＋輸出淋巴管＝<strong>Lymph nodes</strong>；<strong>HEV 在 Paracortex</strong>；無被囊＝<strong>Tonsils</strong>；T 細胞成熟最後＝<strong>Single-positive</strong>；CLP 由胸腺<strong>皮髓交界</strong>進入；<strong>Type I ERC</strong> 形成血胸屏障（Type VI 形成 Hassall's）；<strong>FDC 非 APC</strong>；大淋巴管具 <strong>Valves</strong>；脾 <strong>Central artery 在 White pulp</strong>；<strong>Bone marrow</strong> 為初級淋巴器官。</li>
+          <ul>
+            <li><strong>🏷️ 本章新增人名與染色（詳見 00B 總表）：</strong>血管內皮特有胞器 <strong>Weibel-Palade bodies</strong>（存 vWF 與 P-selectin）；心臟傳導 <strong>Bundle of His</strong> 與富含肝糖 <strong>Purkinje fibers（PAS+！）</strong>；胸腺 <strong>Hassall's corpuscles（雙 l！）</strong>；脾紅髓過濾網索 <strong>Cords of Billroth</strong>；染色：<strong>Van Gieson</strong>（大動脈膠原紅）、<strong>Cajal's silver stain</strong>（脾臟網狀纖維）。</li><li><strong>免疫 Q11–Q20：</strong>同時具輸入＋輸出淋巴管＝<strong>Lymph nodes</strong>；<strong>HEV 在 Paracortex</strong>；無被囊＝<strong>Tonsils</strong>；T 細胞成熟最後＝<strong>Single-positive</strong>；CLP 由胸腺<strong>皮髓交界</strong>進入；<strong>Type I ERC</strong> 形成血胸屏障（Type VI 形成 Hassall's）；<strong>FDC 非 APC</strong>；大淋巴管具 <strong>Valves</strong>；脾 <strong>Central artery 在 White pulp</strong>；<strong>Bone marrow</strong> 為初級淋巴器官。</li>
             <li><strong>循環 Q31–Q40：</strong><strong>Purkinje fiber</strong> 在心內膜；動脈瓣 Fibrosa 富膠原（非彈性）；動脈硬化增厚在 <strong>Tunica intima</strong>；<strong>Nitric oxide (NO)</strong> 舒張血管；平滑肌三層皆可見；<strong>Large arteriole</strong> 具波浪狀 IEL；Arteriole 與 Muscular venule 中膜皆 1–2 層平滑肌；<strong>Large vein</strong> 外膜有縱走平滑肌。</li></ul>
         </div>
         <div class="exam-sec trap">

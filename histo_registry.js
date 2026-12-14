@@ -2,11 +2,11 @@
  * ============================================================================
  * 全學期組織學互動判讀與刷題總控台 — 章節清冊設定檔 (histo_registry.js · v2)
  * ============================================================================
- * 完整收錄全學期 12 份互動網頁（3 大考區），並完整整合 4 份考題中英文考點與必殺陷阱！
+ * 完整收錄全學期 13 份互動網頁（3 大考區），並完整整合 4 份考題中英文考點與必殺陷阱！
  */
 window.HISTO_REGISTRY = {
-  siteTitle: '組織學互動判讀與刷題總控台 v2',
-  siteSubtitle: '全學期完整版（12 份互動網頁）｜整體判讀流程圖・五大考試核心・呼吸眼耳・消化肝膽胰・循環免疫神經・4 份考題中英文考點＆零容錯拼字測驗',
+  siteTitle: '組織學互動判讀與刷題總控台 v3',
+  siteSubtitle: '全學期完整版（13 份互動網頁）｜整體判讀流程圖・五大考試核心・呼吸眼耳・消化肝膽胰・循環免疫神經・4 份考題中英文考點＆零容錯拼字測驗',
   regions: [
     {
       id: 'exam_focus',
@@ -19,7 +19,7 @@ window.HISTO_REGISTRY = {
       mnemonic: '表皮 5 層＋生精 4 管＋濾泡 4 期＋腎 JGA＋內分泌 G-F-R',
       description: '本次考試最優先衝刺區！包含整體判讀流程圖，以及皮膚、男性生殖、女性生殖、泌尿、內分泌五大系統完整互動頁、實拍切片、PK 表、最新考題中英文考點與英文拼字盲測。',
       storageKey: 'histo_v2_exam_focus_done',
-      featuredIds: ['00', '01', '02', '03', '04', '05'],
+      featuredIds: ['00', '00B', '01', '02', '03', '04', '05'],
       modules: [
         {
           id: '00', stage: '全局破題總覽', color: 'cyan', hex: '#38bdf8', countable: false,
@@ -27,6 +27,13 @@ window.HISTO_REGISTRY = {
           path: '00_master_flowchart.html',
           note: '4 步低倍→高倍 SVG 判讀樹、跨章易混淆雙胞胎 PK 總表、一鍵直達全部 11 章',
           keywords: '流程圖 判讀 flowchart 低倍 高倍 易混淆 PK 總表'
+        },
+        {
+          id: '00B', stage: '全局破題總覽', color: 'amber', hex: '#f59e0b', countable: false,
+          title: '人名結構・特殊染色・雙胞胎總表',
+          path: '00b_eponyms_stains.html',
+          note: '6 大階段 50+ 人名結構、10 種人名染色法、6 組同名近音雙胞胎 PK 與 40 題人名零容錯拼字測驗',
+          keywords: 'eponyms stains 人名 染色 雙胞胎 Wharton Barr Haversian Volkmann Howship Nissl Ranvier von Ebner Kerckring Brunner Lieberkuhn Paneth Peyer Glisson Kupffer Disse Ito Mall Hering Rokitansky Aschoff Langerhans Weibel Palade Bundle His Purkinje Hassall Billroth Birbeck Merkel Meissner Pacinian Ruffini Langer lines Henle Huxley Bowman Reinke Kulchitsky Clara Club Kohn Malpighian Goormaghtigh Rathke Herring Descemet Corti Wright Verhoeff Van Gieson Masson Mallory Azan PAS Mucicarmine Cajal Orange G Toluidine'
         },
         {
           id: '01', stage: '五大核心｜皮膚系統', color: 'amber', hex: '#f59e0b', countable: true,

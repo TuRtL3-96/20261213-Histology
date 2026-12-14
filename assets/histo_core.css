@@ -666,3 +666,81 @@ body.recall-mode .recall.revealed {
   .inspector-card { position: static; }
   .slides-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------------- v3 Smart Wikimedia Image Loader & Filter Pills ---------------- */
+.slide-img-box.img-loading::after {
+  content: "🔄 正在從 Wikimedia CDN 載入實拍切片...";
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(110deg, #0b1220 25%, #162238 50%, #0b1220 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite linear;
+  color: #94a3b8;
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 3;
+}
+html.atlas-light .slide-img-box.img-loading::after {
+  background: linear-gradient(110deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  color: #475569;
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.slide-img-box.img-loading img { opacity: 0; }
+.slide-img-box img { opacity: 1; transition: opacity 0.25s ease, transform 0.25s ease; }
+
+.filter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 12px;
+}
+.filter-pill {
+  appearance: none;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-sub);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.filter-pill:hover { border-color: var(--cyan); color: var(--text-main); }
+.filter-pill.active { background: var(--cyan-dim); border-color: var(--cyan); color: var(--cyan); }
+
+.twins-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+}
+.twin-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--amber);
+  border-radius: var(--radius-md);
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.twin-title { font-size: 0.98rem; font-weight: 800; color: var(--amber); display: flex; justify-content: space-between; align-items: center; gap: 6px; }
+.twin-list { list-style: none; display: flex; flex-direction: column; gap: 7px; font-size: 0.85rem; }
+.twin-list li { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; line-height: 1.5; }
+.twin-list code { font-family: var(--font-mono); color: var(--cyan); font-weight: 800; font-size: 0.84rem; }
+
+.stain-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 5px;
+  vertical-align: middle;
+}

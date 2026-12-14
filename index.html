@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>組織學全學期互動判讀與刷題總控台 v2｜Histology Atlas</title>
+  <title>組織學全學期互動判讀與刷題總控台 v3｜Histology Atlas</title>
   <style>
     :root {
       --bg-app: #05070b;
@@ -285,11 +285,11 @@
       <div class="hero-card">
         <div>
           <div class="hero-title-row">
-            <h1 id="site-title">組織學全學期互動判讀與刷題總控台 v2</h1>
-            <span class="hero-tag" id="total-models-tag">12 個互動模組</span>
+            <h1 id="site-title">組織學全學期互動判讀與刷題總控台 v3</h1>
+            <span class="hero-tag" id="total-models-tag">13 個互動網頁</span>
           </div>
           <p class="hero-sub" id="site-subtitle">
-            全學期 11 大系統＋整體判讀流程圖一次整合！所有章節皆含互動 SVG 圖、Wikimedia 開放授權真實切片、虛擬顯微鏡直達、本機 Ctrl+V 私有貼圖槽、英文零容錯拼字測驗，以及 4 份考題完整中英文考點整理。
+            全學期 11 大系統＋整體判讀流程圖＋「00B 人名結構＆特殊染色＆雙胞胎總表」一次整合！已全面升級 Wikimedia 高速 CDN 批次載圖與防破圖自動搜圖引擎！所有章節皆含互動 SVG 圖、Wikimedia 開放授權真實切片、虛擬顯微鏡直達、本機 Ctrl+V 私有貼圖槽、英文零容錯拼字測驗，以及 4 份考題完整中英文考點整理。
           </p>
         </div>
         <div class="hero-stats">
@@ -302,6 +302,7 @@
             <button class="theme-opt active" data-set-theme="dark" type="button">🌙 黑底</button>
             <button class="theme-opt" data-set-theme="light" type="button">☀️ 白底</button>
           </div>
+          <button class="btn exam-btn" id="btn-open-eponyms-home" type="button">🏷️ 人名與染色總表</button>
           <button class="btn exam-btn" id="btn-open-exam-home" type="button">📝 4 份考題中英文速查</button>
           <button class="btn primary" id="btn-open-guide" type="button">🚀 GitHub 部署教學</button>
         </div>
@@ -332,6 +333,7 @@
         <div class="region-switcher" id="region-switcher"></div>
       </div>
       <div class="topbar-right">
+        <button class="btn exam-btn btn-sm" id="btn-open-eponyms-ws" type="button">🏷️ 人名＆染色</button>
         <button class="btn exam-btn btn-sm" id="btn-open-exam-ws" type="button">📝 考題速查</button>
         <div class="theme-seg" role="group" aria-label="背景底色切換">
           <button class="theme-opt active" data-set-theme="dark" type="button">🌙 黑底</button>
@@ -699,6 +701,8 @@
         examModal.classList.remove('open');
         openRegion(b.dataset.er, b.dataset.em);
       });
+      document.getElementById('btn-open-eponyms-home').addEventListener('click', () => openRegion('exam_focus', '00B'));
+      document.getElementById('btn-open-eponyms-ws').addEventListener('click', () => openRegion('exam_focus', '00B'));
       document.getElementById('btn-open-exam-home').addEventListener('click', () => examModal.classList.add('open'));
       document.getElementById('btn-open-exam-ws').addEventListener('click', () => examModal.classList.add('open'));
       document.getElementById('btn-close-exam').addEventListener('click', () => examModal.classList.remove('open'));
