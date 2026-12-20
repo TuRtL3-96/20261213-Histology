@@ -2,11 +2,11 @@
  * ============================================================================
  * 全學期組織學互動判讀與刷題總控台 — 章節清冊設定檔 (histo_registry.js · v2)
  * ============================================================================
- * 完整收錄全學期 13 份互動網頁（3 大考區），並完整整合 4 份考題中英文考點與必殺陷阱！
+ * 完整收錄全學期 15 份互動網頁（3 大考區），並完整整合 4 份考題中英文考點與必殺陷阱！
  */
 window.HISTO_REGISTRY = {
-  siteTitle: '組織學互動判讀與刷題總控台 v3',
-  siteSubtitle: '全學期完整版（13 份互動網頁）｜整體判讀流程圖・五大考試核心・呼吸眼耳・消化肝膽胰・循環免疫神經・4 份考題中英文考點＆零容錯拼字測驗',
+  siteTitle: '組織學互動判讀與刷題總控台 v6',
+  siteSubtitle: '全學期完整版（15 份互動網頁）｜整體判讀流程圖・五大考試核心・呼吸眼耳・消化肝膽胰・循環免疫神經・4 份考題中英文考點＆零容錯拼字測驗',
   regions: [
     {
       id: 'exam_focus',
@@ -19,8 +19,22 @@ window.HISTO_REGISTRY = {
       mnemonic: '表皮 5 層＋生精 4 管＋濾泡 4 期＋腎 JGA＋內分泌 G-F-R',
       description: '本次考試最優先衝刺區！包含整體判讀流程圖，以及皮膚、男性生殖、女性生殖、泌尿、內分泌五大系統完整互動頁、實拍切片、PK 表、最新考題中英文考點與英文拼字盲測。',
       storageKey: 'histo_v2_exam_focus_done',
-      featuredIds: ['00', '00B', '01', '02', '03', '04', '05'],
+      featuredIds: ['00D', '00C', '00', '00B', '01', '02', '03', '04', '05'],
       modules: [
+        {
+          id: '00D', stage: '全局破題總覽', color: 'rose', hex: '#f43f5e', countable: false,
+          title: '🔥 三段實驗終極衝刺手冊（含 M113 25 題）',
+          path: '00d_exam3_ultimate_manual.html',
+          note: '完整拆解 7 頁衝刺 PDF（支援黑白底切換）｜3 關器官秒判視覺樹、6 系統 Yes/No、曲細精管核型表、25 題預測、M113 詳解＆拼字測驗',
+          keywords: '三段 終極手冊 衝刺 3關 決策樹 M113 真題 25題 預測 對偶輪換 補洞 貓頭鷹眼 Sertoli corona radiata stratum granulosum 雙胞胎 三兄弟 Stage 1 Stage 2 Stage 3'
+        },
+        {
+          id: '00C', stage: '全局破題總覽', color: 'emerald', hex: '#10b981', countable: false,
+          title: '🔬 實驗跑台決策樹＆Summary（六大單元）',
+          path: '00c_lab_decision_trees.html',
+          note: '線上跑台辨圖專用！男性/女性生殖、泌尿、皮膚、呼吸、內分泌六單元決策樹、全數玻片編號、手寫口訣與 Summary 拼字測驗',
+          keywords: '跑台 決策樹 實驗 Summary 玻片編號 93W7206 NQ-1-f NQ-2-a NQ-3-d 93W7236 H8700 93W7260 NR-1-a NR-1-g H8495 NR-6-a NP-1-b 93W7120 H8232 93W7130 H8245 NQ-7-a H7495 93W7019 93W7034 YL-02 93W4847 H7870 NO-7-a 93W4875 93W6912 Ho216e H7746 K-2-a NK-1-a 31-6718 NK-5-a Chromophobe Nabothian Theca externa Epiglottis'
+        },
         {
           id: '00', stage: '全局破題總覽', color: 'cyan', hex: '#38bdf8', countable: false,
           title: '整體切片判讀流程圖',

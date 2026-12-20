@@ -20,6 +20,7 @@
         <div class="tool-actions">
           <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
           <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+          <a class="btn btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/" target="_blank" rel="noopener">🏫 高醫虛擬顯微鏡 ↗</a>
           <a class="btn btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 Histology Guide 皮膚玻片箱 ↗</a>
         </div>
       </div>
@@ -30,6 +31,8 @@
           <button type="button" class="tab-btn" data-tab="slides">🖼️ 真實切片圖庫 (7 張)</button>
           <button type="button" class="tab-btn" data-tab="pk">⚔️ 必考比較表與細胞總覽</button>
           <button type="button" class="tab-btn" data-tab="drill">⌨️ 英文零容錯拼字測驗 (20 題)</button>
+        
+          <button type="button" class="tab-btn" data-tab="labtree">🔬 實驗跑台決策樹＆Summary</button>
         </nav>
         <div class="page-search-wrap">
           <input type="text" class="page-search-input" placeholder="🔍 搜尋皮膚構造（如：lucidum, Langerhans, apocrine, Meissner...）" />
@@ -179,7 +182,7 @@
     <section id="tab-slides" class="tab-panel">
       <div class="lead-banner">
         <div class="mnemonic-line">🖼️ 皮膚真實切片圖庫（Wikimedia Commons 開放授權 H&amp;E 實拍＋虛擬顯微鏡直達＋本機 Ctrl+V 私有貼圖槽）</div>
-        <p>已升級 <strong>Wikimedia 高速 CDN 批次載入＋自動防破圖引擎</strong>！點圖片放大，按「🔄 換一張實拍」可切換更多真實切片；若想把你自己在校內看玻片截的圖放進來練習，點卡片下方「📋 貼上本機圖」再按 <code>Ctrl+V</code>，圖只存於你的本機瀏覽器，絕不上傳 GitHub。</p>
+        <p>已升級 <strong>Wikimedia 高速 CDN 批次載入＋自動防破圖引擎</strong>！點圖片放大，按「🔄 換一張實拍」可切換更多真實切片；若想把你自己在校內看玻片截的圖放進來練習，點卡片下方「📋 貼上本機圖」再按 <code>Ctrl+V</code>，圖只存於你的本機瀏覽器，絕不上傳 GitHub。<strong>每張卡片皆已附上「🏫 高醫原片 ↗」直連高醫官方 CWS 虛擬顯微鏡</strong>，合規直看校內原片！</p>
       </div>
 
       <div class="slides-grid">
@@ -208,6 +211,8 @@
               <li><strong>無毛無皮脂：</strong>真皮乳頭深且規則，絕無毛囊與皮脂腺。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7495" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 H7495 厚皮 ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 NF-1-c ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -239,6 +244,8 @@
               <li><strong>膚色差異：</strong>白種人與黑種人切片（Ho6336f vs Ho6336f_2）的黑色素細胞數量相近，差異在 <span class="recall">Melanin（黑色素顆粒）</span>產量與分布。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho6336f" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 Ho6336f 白 ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho6336f_2" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 Ho6336f_2 黑 ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-090-thin-skin/11-slide-1.html" target="_blank" rel="noopener">🔬 40x 薄皮虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -270,6 +277,8 @@
               <li><strong>豎毛肌：</strong>一條斜走平滑肌束（<span class="recall">Arrector pili muscle</span>）緊貼皮脂腺下方，收縮可擠壓皮脂排出並起雞皮疙瘩。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7019" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 93W7019 頭皮 ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho635d" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 Ho635d Mallory ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -301,6 +310,7 @@
               <li><strong>開口位置不同：</strong>Eccrine 直接開到表皮；Apocrine 開口於 <span class="recall">Hair follicle</span>。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7034" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 93W7034 腋窩 ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slidebox/11-skin.html" target="_blank" rel="noopener">🔬 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -331,6 +341,7 @@
               <li><strong>分泌部對照：</strong>分泌部直徑較大、染色較淺（由 Dark cells、Clear cells 與最外層 <span class="recall">Myoepithelial cells</span> 構成）。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7478" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 H7478 汗腺 ↗</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
               <button type="button" class="btn btn-sm" data-reset-img>↺</button>
@@ -360,6 +371,8 @@
               <li><strong>內部構造：</strong>橢圓形被囊，內部扁平 Schwann cells 呈<strong>水平堆疊狀（如一疊硬幣）</strong>，感受低頻振動與輕觸覺。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 NF-1-c ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=YL-02" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 YL-02 IHC ↗</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
               <button type="button" class="btn btn-sm" data-reset-img>↺</button>
@@ -389,6 +402,7 @@
               <li><strong>精確位置：</strong>深部網狀層真皮（Deep reticular dermis）與 <span class="recall">Hypodermis（皮下組織）</span>。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 NF-1-c 深真皮 ↗</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
               <button type="button" class="btn btn-sm" data-reset-img>↺</button>
@@ -500,6 +514,120 @@
     </section>
 
     <!-- BOTTOM EXAM HINTS ACCORDION -->
+    
+    <!-- TAB 5: LAB PRACTICAL DECISION TREE & SUMMARY -->
+    <section id="tab-labtree" class="tab-panel">
+      
+      <div class="lab-hero" data-searchable>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div>
+            <strong style="font-size:1.03rem;">🔬 皮膚系統｜線上跑台看圖決策樹＆Summary 考點</strong>
+            <div style="font-size:12px;color:var(--text-sub);margin-top:2px;">對應實驗講義：林萱雅 助教｜用「角質厚度＋透明層＋毛囊」分厚皮/薄皮；用「扣除血管看核密度」分真皮兩層；用「紅色分泌掉看起來像白（Apocrine 才紅的）」秒殺腋窩大小汗腺！</div>
+          </div>
+          
+        </div>
+        <div class="slide-code-bar">
+          <span style="font-size:11.5px;font-weight:800;color:var(--emerald);">🏫 一鍵直開高醫官方原片（CWS 顯微鏡）：</span>
+          <a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7495" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：H7495">🏫 H7495 Palm (Thick skin) ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：NF-1-c">🏫 NF-1-c Human skin ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7019" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：93W7019">🏫 93W7019 Adult Scalp ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho635d" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：Ho635d">🏫 Ho635d Scalp (Mallory) ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho6336f" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：Ho6336f">🏫 Ho6336f Body skin (White) ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho6336f_2" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：Ho6336f_2">🏫 Ho6336f_2 Body skin (Black) ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7034" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：93W7034">🏫 93W7034 Axillary Skin ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7478" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：H7478">🏫 H7478 Sweat gland ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=YL-02" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：YL-02">🏫 YL-02 Mice footpad IHC ↗</a>
+        </div>
+      </div>
+
+      <div class="dtree-grid">
+        
+        <article class="dtree-card accent-amber" data-searchable>
+          <div class="dtree-head">
+            <h3>🌳 決策樹 A：表皮 5 層/4 層、膚色比較與真皮兩分層</h3>
+            <span class="badge b-amber">H7495 / NF-1-c / Ho6336f / Ho635d</span>
+          </div>
+          <pre class="dtree-pre">皮膚切片（表面：Keratinized stratified squamous epithelium）
+ ├── <span class="dt-key">【表皮判別】</span>厚皮 vs. 薄皮
+ │     ├── 角質超厚、見透明亮帶（5 層）、無毛囊、見螺旋 Sweat duct 穿出
+ │     │     └──▶<span class="dt-ans"> Thick skin（H7495 Palm / NF-1-c）</span>
+ │     │           <span class="dt-warn">※5 層：Stratum corneum → Stratum lucidum → Stratum granulosum → Stratum spinosum → Stratum basale</span>
+ │     │           <span class="dt-warn">※手寫筆記（Stratum granulosum）：「有些 blue 的顆粒」（嗜鹼性角質透明顆粒）</span>
+ │     └── 角質較薄、無透明層（4 層）、常伴毛囊與皮脂腺
+ │           └──▶<span class="dt-ans"> Thin skin（93W7034 Axillary / 93W7019 Scalp / Ho6336f）</span>
+ │                 <span class="dt-warn">※手寫筆記（Stratum granulosum）：「☆不一定每層都厚」（薄皮顆粒層可能極薄斷續）</span>
+ │                 <span class="dt-warn">※膚色比較（Ho6336f 白 vs. 黑）：皆有 Melanocytes；白人＝「Melanin 水解酵素功效強」</span>
+ │                 <span class="dt-warn">※Mallory&#x27;s stain（Ho635d）：Nuclei 紅、Collagen 深藍、RBC 棕</span>
+ │
+ └── <span class="dt-key">【真皮判別】</span><span class="dt-warn">★直接套用手寫口訣：「扣除血管後看細胞核密度」</span>
+       ├─ 緊貼表皮下方凸起（Dermal papillae）、Loose CT ──▶<span class="dt-ans"> Papillary layer（扣除血管後：核密度 ↑）</span>
+       └─ 佔真皮深部大面積、粗粉紅膠原束、Dense irregular CT ──▶<span class="dt-ans"> Reticular layer（扣除血管後：核密度 ↓）</span></pre>
+        </article>
+        <article class="dtree-card accent-amber" data-searchable>
+          <div class="dtree-head">
+            <h3>🌳 決策樹 B：毛囊、兩大汗腺 PK 與神經受器（含 YL-02 IHC）</h3>
+            <span class="badge b-amber">93W7019 / 93W7034 / H7478 / YL-02</span>
+          </div>
+          <pre class="dtree-pre">真皮／皮下附屬器與神經受器
+ ├── <span class="dt-key">【毛囊與皮脂腺（93W7019 Scalp）】</span>
+ │     ├─ 毛囊旁淡染泡沫狀無空腔腺體 ──▶<span class="dt-ans"> Sebaceous gland ｜ 旁斜走平滑肌 ──▶ Arrector pili muscle</span>
+ │     └─ 毛囊深部由外到內：Connective tissue sheath → External root sheath → Internal root sheath → Cortex
+ │        （底端膨大＝Hair bulb，凹入處＝Papilla）
+ │
+ ├── <span class="dt-key">【兩大汗腺 PK（93W7034 Axillary / H7478）】</span>
+ │     <span class="dt-warn">★共同點：Duct segment 皆為 Stratified cuboidal epi. ※筆記：「染色較深」（成群淡粉中深紫紅兩層＝Duct！）</span>
+ │     ├─ 管腔小、分泌段 Pseudostratified columnar（全身分布）──▶<span class="dt-ans"> Eccrine sweat gland</span>
+ │     └─ 管腔超大、分泌段 Simple cuboidal/columnar（腋下、乳暈，伴毛囊）──▶<span class="dt-ans"> Apocrine sweat gland</span>
+ │           <span class="dt-warn">※手寫秒殺點：「紅色分泌掉的話，會看起來像白的（Apocrine 才紅的）」</span>
+ │
+ └── <span class="dt-key">【皮膚神經受器（NF-1-c H&amp;E / YL-02 黃褐色 IHC）】</span>
+       ├─ 淺層，塞在真皮乳頭（Papillary layer）：<span class="dt-warn">※筆記「平行排列的絲狀」──▶</span><span class="dt-ans"> Meissner&#x27;s corpuscle</span>
+       │    （<span class="dt-warn">※YL-02 IHC 呈現棕色團塊，旁伸向表皮細絲＝Free nerve ending）</span>
+       └─ 深層巨大，常伴粗大 Nerve fiber bundles：<span class="dt-warn">※筆記「同心圓排列」──▶</span><span class="dt-ans"> Pacinian corpuscle</span>
+            （<span class="dt-warn">※精確位置解答：位於「真皮深部 Reticular layer」與「皮下組織 Hypodermis」交界處！）</span></pre>
+        </article>
+      </div>
+
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>📋 講義 Summary 跑台必考名詞＆看片秒殺對照表</span>
+          <span class="badge b-emerald">開右上「👁️ 背誦遮罩」即可遮住英文盲測</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th style="width:22%;">器官與玻片編號</th>
+                <th style="width:48%;">Summary 必考英文名詞（遮罩盲測區）</th>
+                <th style="width:30%;">手寫筆記＆看片秒殺點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-searchable>
+                <td><strong>Thick & Thin skin (<a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7495" target="_blank" rel="noopener" title="直開高醫原片 H7495">H7495↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="直開高醫原片 NF-1-c">NF-1-c↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho6336f" target="_blank" rel="noopener" title="直開高醫原片 Ho6336f">Ho6336f↗</a>)</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Epidermis (Stratum corneum, lucidum, granulosum, spinosum, basale), Dermis (Papillary layer, Reticular layer), Hypodermis, Melanocyte / Melanin</span></td>
+                <td>厚皮 5 層＋藍顆粒；薄皮顆粒層不一定厚；真皮扣除血管看核密度</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Scalp & Hair (<a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7019" target="_blank" rel="noopener" title="直開高醫原片 93W7019">93W7019↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho635d" target="_blank" rel="noopener" title="直開高醫原片 Ho635d">Ho635d↗</a>)</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Hair follicle, Connective tissue sheath, External root sheath, Internal root sheath, Cortex, Hair bulb, Papilla, Sebaceous gland, Arrector pili muscle</span></td>
+                <td>冷門 Summary 詞：Connective tissue sheath！Ho635d Mallory 膠原深藍</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Sweat glands (<a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W7034" target="_blank" rel="noopener" title="直開高醫原片 93W7034">93W7034↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7478" target="_blank" rel="noopener" title="直開高醫原片 H7478">H7478↗</a>)</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Eccrine sweat gland, Apocrine sweat gland, Secretory segment, Duct segment (Stratified cuboidal)</span></td>
+                <td>Duct 染色較深；Apocrine 管腔超大＋會出現紅色分泌物</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Receptors (<a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NF-1-c" target="_blank" rel="noopener" title="直開高醫原片 NF-1-c">NF-1-c↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=YL-02" target="_blank" rel="noopener" title="直開高醫原片 YL-02">YL-02↗</a> IHC)</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Meissner's corpuscle, Pacinian corpuscle, Free nerve ending, Nerve fiber bundle</span></td>
+                <td>Meissner 平行絲狀在乳頭層；Pacinian 同心圓在深網狀層＆皮下</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="trap-box" data-searchable>
+        <strong style="color:var(--rose);">⚠️ 跑台看圖＆E-learning 拼字防雷（必看！）：</strong>
+        <ul style="padding-left:18px;margin-top:6px;display:flex;flex-direction:column;gap:4px;">
+          <li><strong>易漏掉的冷門 Summary 名詞（講義 p.28）：</strong>務必多看兩眼 <code>Connective tissue sheath</code>（毛囊最外層）與 <code>Nerve fiber bundle</code>，避免跑台一指就忘記英文拼法！</li><li><strong>Apocrine 紅色分泌物陷阱：</strong>Apocrine 頂端未吐出前可見鮮紅分泌顆粒／blebs，若已排出該處會看似偏白——記住手寫金句「會出現鮮明紅色分泌物的就是 Apocrine」，且管腔比 Eccrine 大上數倍。</li>
+        </ul>
+      </div>
+    </section>
+
     <details class="exam-card" open>
       <summary>
         <span>📝 皮膚系統｜高頻考點與必殺陷阱提示卡</span>

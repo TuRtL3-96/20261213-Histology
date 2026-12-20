@@ -1,21 +1,21 @@
 ========================================================================
-全學期組織學互動判讀與刷題總控台 v3 (Histology Interactive Atlas · v3)
+全學期組織學「紙筆＋實驗跑台＋三段終極衝刺手冊」互動總控台 v6
 ========================================================================
 
-【v3 重大升級項目】
-1. ★ 新增「00B｜全學期人名結構・特殊染色法・同名雙胞胎總整理」互動模組（00b_eponyms_stains.html）：
-   - 完整收錄六大階段 54 個人名／特殊命名構造（含階段篩選、背誦遮罩、一鍵跳轉各章）
-   - 完整收錄附錄一：10 大特殊組織染色法（Wright's, Verhoeff's, Van Gieson, Masson's, Mallory-Azan, PAS, Mucicarmine, Cajal's silver, Orange G, Toluidine blue）
-   - 完整收錄附錄二：6 組同名／近音必殺雙胞胎＆三兄弟（Bowman 三兄弟、Langerhans 雙胞胎、Hering vs. Herring、Henle、Meissner、Purkinje）
-   - 內建 40 題「人名＆特殊染色法」零容錯英文拼字測驗！
-   - 同步將各系統對應的人名與特殊染色重點補充回 01–11 個別章節底部提示卡。
+【v6 重大升級：將 7 頁《三段終極判讀與衝刺手冊》PDF 完整拆解成黑白底互動網頁！】
+1. ★ 新增「00D｜三段實驗終極衝刺手冊」（00d_exam3_ultimate_manual.html）：
+   - 完整支援 🌙 黑底（深色護眼）／ ☀️ 白底（紙張高對比）即時無縫切換，並與主控台同步！
+   - 內含 5 大互動分頁，100% 保留 PDF 全部 7 頁文字與 3 張高解析視覺決策樹圖表：
+     (1) 🗺️ 3 關秒判器官視覺樹（Stage 1–3）：保留 3 張原始視覺圖（點圖放大縮放＋一鍵切換「🌓 圖表深色濾鏡」），下方同步提供純 HTML 黑白底自適應卡片與各章跳轉鈕。
+     (2) 🔍 六大系統 Yes/No 邏輯與核型表：6 系統細部規則、Sertoli cell「貓頭鷹眼」原理、曲細精管 5 細胞核型表，全部英文名詞支援「👁️ 背誦遮罩」盲測。
+     (3) 🎯 25 題超聚焦預測＆雙胞胎口訣：M113 基本盤 vs. 今年頭號對偶輪換 vs. 去年 0 題必防補洞矩陣＋三大雙胞胎切片口訣卡。
+     (4) 📝 M113 三段 25 題全詳解（Q1–Q25）：支援依 5 大系統篩選、即時搜尋與背誦遮罩盲測（保留 Q6 stratum granulosum / corona radiata 爭議提醒）。
+     (5) ⌨️ M113 25 題零容錯英文拼字測驗：直接把去年 25 題拿來練鍵盤手打！
 
-2. ★ 徹底解決線上切片圖片抓不到的問題（v3 智慧圖庫引擎）：
-   - 全面改用核實存在之 Wikimedia Commons 檔名，徹底移除會觸發 HTTP 429 限流的 Special:FilePath 轉址。
-   - 改由 assets/histo_core.js 以單次批次 CORS API 直接解析高速 CDN 網址（upload.wikimedia.org），加上 no-referrer 與本機快取。
-   - 自動防破圖自癒：若單一圖片缺檔或連線異常，自動呼叫 Wikimedia Commons 即時搜圖 API 補載最相關的真實顯微照片。
-   - 新增「🔄 換一張實拍」按鈕：每張切片卡片皆可一鍵切換同器官的多張不同真實切片，訓練面對「非課堂玻片」的實戰能力！
+2. 完整保留 v1–v5 所有功能：
+   - 00 整體判讀流程圖、00B 人名結構＆特殊染色＆雙胞胎總表、00C 六大單元線上跑台決策樹＆Summary 41 題拼字
+   - 全站 348 處高醫官方 CWS 虛擬顯微鏡一鍵直連、Wikimedia 高速 CDN 實拍＋本機 Ctrl+V 私有貼圖槽
+   - 全學期 11 大系統互動網頁＋76 題中英文紙筆考題速查
 
-【如何部署到 GitHub Pages】
-1. 解壓縮 histology_atlas_v3_complete.zip，將內含的全部檔案與資料夾（index.html、histo_registry.js、00_master_flowchart.html、00b_eponyms_stains.html、assets/、exam_focus/、other_chapters/）上傳覆蓋至 GitHub 倉庫根目錄並 Commit changes。
-2. 至 Settings -> Pages -> Branch: main / (root) -> Save，靜待約 1 分鐘即可於電腦、平板、手機瀏覽。
+【部署至 GitHub Pages】
+解壓縮 histology_atlas_v6_exam3_manual.zip 後，將內含的全部檔案與資料夾（共 23 個檔案，務必包含新增的 00d_exam3_ultimate_manual.html 與 assets/exam3_charts/ 資料夾）上傳覆蓋至 GitHub 倉庫根目錄並 Commit changes，於 Settings -> Pages 啟用 main / (root) 即可線上瀏覽。

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>組織學全學期互動判讀與刷題總控台 v3｜Histology Atlas</title>
+  <title>組織學全學期互動判讀與刷題總控台 v6｜Histology Atlas</title>
   <style>
     :root {
       --bg-app: #05070b;
@@ -42,6 +42,8 @@
     .btn.primary:hover { background: rgba(16, 185, 129, 0.28); border-color: var(--emerald); color: #fff; }
     .btn.exam-btn { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.55); color: #fde68a; }
     .btn.exam-btn:hover { background: rgba(245, 158, 11, 0.30); border-color: var(--amber); color: #fff; }
+    .btn.fire-btn { background: linear-gradient(135deg, rgba(244, 63, 94, 0.22), rgba(245, 158, 11, 0.22)); border-color: rgba(244, 63, 94, 0.6); color: #fda4af; font-weight: 800; }
+    .btn.fire-btn:hover { background: linear-gradient(135deg, rgba(244, 63, 94, 0.38), rgba(245, 158, 11, 0.36)); border-color: var(--rose); color: #fff; }
     .btn-sm { padding: 4px 8px; font-size: 11.5px; }
 
     /* ---------------- VIEW 1: HOME HUB ---------------- */
@@ -254,6 +256,8 @@
     html.atlas-light .btn:hover { background: #e2e8f0; border-color: #0284c7; color: #0f172a; }
     html.atlas-light .btn.primary { background: rgba(5, 150, 105, 0.12); color: #047857; }
     html.atlas-light .btn.exam-btn { background: #fef3c7; color: #92400e; }
+    html.atlas-light .btn.fire-btn { background: #fff1f2; border-color: #e11d48; color: #be123c; }
+    html.atlas-light .btn.fire-btn:hover { background: #e11d48; color: #fff; }
     html.atlas-light #home-view { background: #eef2f6; }
     html.atlas-light .hero-card { background: linear-gradient(135deg, #fff 0%, #f8fafc 60%, #eff6ff 100%); box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07); }
     html.atlas-light .hero-card h1, html.atlas-light .stat-val, html.atlas-light .region-name, html.atlas-light .search-hit-title, html.atlas-light .sidebar-head-title { color: #0f172a; }
@@ -285,11 +289,11 @@
       <div class="hero-card">
         <div>
           <div class="hero-title-row">
-            <h1 id="site-title">組織學全學期互動判讀與刷題總控台 v3</h1>
-            <span class="hero-tag" id="total-models-tag">13 個互動網頁</span>
+            <h1 id="site-title">組織學全學期互動判讀與刷題總控台 v6</h1>
+            <span class="hero-tag" id="total-models-tag">15 個互動網頁</span>
           </div>
           <p class="hero-sub" id="site-subtitle">
-            全學期 11 大系統＋整體判讀流程圖＋「00B 人名結構＆特殊染色＆雙胞胎總表」一次整合！已全面升級 Wikimedia 高速 CDN 批次載圖與防破圖自動搜圖引擎！所有章節皆含互動 SVG 圖、Wikimedia 開放授權真實切片、虛擬顯微鏡直達、本機 Ctrl+V 私有貼圖槽、英文零容錯拼字測驗，以及 4 份考題完整中英文考點整理。
+            全學期 11 大系統＋整體判讀流程圖＋「00B 人名結構＆特殊染色＆雙胞胎總表」一次整合！★ v4 全新加入「🔬 00C 線上跑台看圖決策樹＆講義 Summary 總控頁」（涵蓋男女生殖、泌尿、皮膚、呼吸、內分泌 6 大單元與各章獨立分頁），筆試＋跑台一次制霸！★ v5 全站玻片編號已全面接通「🏫 高醫官方 CWS 虛擬顯微鏡」一鍵直開連結（合規外連、零版權疑慮）。★ v6 新增「🔥 00D 三段實驗終極衝刺手冊」（完整拆解 7 頁 PDF、3 張高畫質視覺決策樹＋M113 25 題詳解與拼字盲測，全頁支援黑白底自由切換）！所有章節皆含互動 SVG 圖、Wikimedia 開放授權真實切片、虛擬顯微鏡直達、本機 Ctrl+V 私有貼圖槽、英文零容錯拼字測驗，以及 4 份考題完整中英文考點整理。
           </p>
         </div>
         <div class="hero-stats">
@@ -302,9 +306,12 @@
             <button class="theme-opt active" data-set-theme="dark" type="button">🌙 黑底</button>
             <button class="theme-opt" data-set-theme="light" type="button">☀️ 白底</button>
           </div>
+          <button class="btn fire-btn" id="btn-open-manual-home" type="button">🔥 三段終極衝刺手冊</button>
+          <button class="btn primary" id="btn-open-labtree-home" type="button">🔬 線上跑台決策樹</button>
           <button class="btn exam-btn" id="btn-open-eponyms-home" type="button">🏷️ 人名與染色總表</button>
           <button class="btn exam-btn" id="btn-open-exam-home" type="button">📝 4 份考題中英文速查</button>
-          <button class="btn primary" id="btn-open-guide" type="button">🚀 GitHub 部署教學</button>
+          <a class="btn primary" href="https://anatomy.kmu.edu.tw/Vslide/" target="_blank" rel="noopener">🏫 高醫虛擬顯微鏡 ↗</a>
+          <button class="btn" id="btn-open-guide" type="button">🚀 GitHub 部署教學</button>
         </div>
       </div>
 
@@ -333,6 +340,9 @@
         <div class="region-switcher" id="region-switcher"></div>
       </div>
       <div class="topbar-right">
+        <a class="btn primary btn-sm" href="https://anatomy.kmu.edu.tw/Vslide/" target="_blank" rel="noopener">🏫 高醫玻片庫↗</a>
+        <button class="btn fire-btn btn-sm" id="btn-open-manual-ws" type="button">🔥 終極衝刺手冊</button>
+        <button class="btn primary btn-sm" id="btn-open-labtree-ws" type="button">🔬 跑台決策樹</button>
         <button class="btn exam-btn btn-sm" id="btn-open-eponyms-ws" type="button">🏷️ 人名＆染色</button>
         <button class="btn exam-btn btn-sm" id="btn-open-exam-ws" type="button">📝 考題速查</button>
         <div class="theme-seg" role="group" aria-label="背景底色切換">
@@ -701,6 +711,10 @@
         examModal.classList.remove('open');
         openRegion(b.dataset.er, b.dataset.em);
       });
+      document.getElementById('btn-open-manual-home').addEventListener('click', () => openRegion('exam_focus', '00D'));
+      document.getElementById('btn-open-manual-ws').addEventListener('click', () => openRegion('exam_focus', '00D'));
+      document.getElementById('btn-open-labtree-home').addEventListener('click', () => openRegion('exam_focus', '00C'));
+      document.getElementById('btn-open-labtree-ws').addEventListener('click', () => openRegion('exam_focus', '00C'));
       document.getElementById('btn-open-eponyms-home').addEventListener('click', () => openRegion('exam_focus', '00B'));
       document.getElementById('btn-open-eponyms-ws').addEventListener('click', () => openRegion('exam_focus', '00B'));
       document.getElementById('btn-open-exam-home').addEventListener('click', () => examModal.classList.add('open'));

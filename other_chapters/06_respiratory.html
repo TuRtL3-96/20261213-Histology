@@ -20,6 +20,7 @@
         <div class="tool-actions">
           <button type="button" class="btn btn-gold" data-toggle-recall>👁️ 背誦遮罩</button>
           <button type="button" class="btn" data-toggle-theme>🌙 黑底</button>
+          <a class="btn btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/" target="_blank" rel="noopener">🏫 高醫虛擬顯微鏡 ↗</a>
           <a class="btn btn-cyan" href="https://histologyguide.com/slidebox/17-respiratory-system.html" target="_blank" rel="noopener">🔬 Histology Guide 玻片箱 ↗</a>
         </div>
       </div>
@@ -30,6 +31,8 @@
           <button type="button" class="tab-btn" data-tab="slides">🖼️ 真實切片圖庫 (3 張)</button>
           <button type="button" class="tab-btn" data-tab="pk">⚔️ 必考比較表與重點整理</button>
           <button type="button" class="tab-btn" data-tab="drill">⌨️ 英文零容錯拼字測驗 (10 題)</button>
+        
+          <button type="button" class="tab-btn" data-tab="labtree">🔬 實驗跑台決策樹＆Summary</button>
         </nav>
         <div class="page-search-wrap">
           <input type="text" class="page-search-input" placeholder="🔍 搜尋呼吸系統（如：vocal folds, olfactory, bronchiole, Club, pneumocyte, surfactant...）" />
@@ -102,7 +105,7 @@
     <section id="tab-slides" class="tab-panel">
       <div class="lead-banner">
         <div class="mnemonic-line">🖼️ 呼吸系統（Respiratory System）真實切片圖庫（Wikimedia 開放授權實拍＋40x 虛擬顯微鏡＋本機 Ctrl+V 貼圖槽）</div>
-        <p>已升級 <strong>Wikimedia 高速 CDN 批次載入＋自動防破圖引擎</strong>！點圖片可放大縮放，按「🔄 換一張實拍」可即時切換其他真實切片練習；按「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可替換成你的個人複習截圖（僅存於本機 IndexedDB，絕不上傳 GitHub）。</p>
+        <p>已升級 <strong>Wikimedia 高速 CDN 批次載入＋自動防破圖引擎</strong>！點圖片可放大縮放，按「🔄 換一張實拍」可即時切換其他真實切片練習；按「📋 貼上本機圖」再按 <code>Ctrl+V</code> 可替換成你的個人複習截圖（僅存於本機 IndexedDB，絕不上傳 GitHub）。<strong>每張卡片皆已附上「🏫 高醫原片 ↗」直連高醫官方 CWS 虛擬顯微鏡</strong>，既看得到校內原片又遵守版權規範！</p>
       </div>
       <div class="slides-grid">
         <article class="slide-card" data-slide-id="resp_s1_trachea" data-wiki-file="Trachea_histology.jpg" data-wiki-query="trachea respiratory epithelium hyaline cartilage histology" data-searchable>
@@ -127,6 +130,8 @@
               <li><strong>管壁：</strong>黏膜下見漿黏液腺體，外包 <span class="recall">Hyaline cartilage</span>。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W4875" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 93W4875 氣管 ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NO-5-a" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 NO-5-a ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-136-trachea/17-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -158,6 +163,8 @@
               <li><strong>周圍蕾絲狀網格：</strong>即為肺泡囊與肺泡隔（Alveolar septa）。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W6912" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 93W6912 支氣管 ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho216e" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 Ho216e 肺AZAN ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-138-lung/17-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -189,6 +196,8 @@
               <li><strong>Type II：</strong>圓立方突出角落，覆蓋 <span class="recall">5%</span> 表面積，分泌 <span class="recall">Surfactant</span> 並分化成 Type I。</li>
             </ul>
             <div class="slide-actions">
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7746" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 H7746 肺H&E ↗</a>
+              <a class="btn btn-sm btn-kmu" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho216e" target="_blank" rel="noopener" title="直開高醫解剖學科官方 CWS 虛擬顯微鏡">🏫 高醫 Ho216e ↗</a>
               <a class="btn btn-sm btn-cyan" href="https://histologyguide.com/slideview/MH-139-lung/17-slide-1.html" target="_blank" rel="noopener">🔬 40x 虛擬顯微鏡</a>
               <button type="button" class="btn btn-sm btn-emerald" data-arm-paste>📋 貼上本機圖</button>
               <label class="btn btn-sm">📂 選檔<input type="file" accept="image/*" style="display:none;" /></label>
@@ -219,6 +228,147 @@
 
     <section id="tab-drill" class="tab-panel">
       <div class="card"><div id="ch-spelling-drill"></div></div>
+    </section>
+
+    
+    <!-- TAB 5: LAB PRACTICAL DECISION TREE & SUMMARY -->
+    <section id="tab-labtree" class="tab-panel">
+      
+      <div class="lab-hero" data-searchable>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+          <div>
+            <strong style="font-size:1.03rem;">🔬 呼吸系統｜線上跑台看圖決策樹＆Summary 考點</strong>
+            <div style="font-size:12px;color:var(--text-sub);margin-top:2px;">對應實驗講義：林萱雅 助教｜上呼吸道分「鼻腔 / 會厭彈性軟骨 / 喉部 Ventricle 骨骼肌」；大氣道分「C 形軟骨 Trachea vs. 軟骨板 Bronchus」；肺實質內抓緊 p.48 紅虛線（有無軟骨與腺體）一路切到 Type I alveolar cell！</div>
+          </div>
+          
+        </div>
+        <div class="slide-code-bar">
+          <span style="font-size:11.5px;font-weight:800;color:var(--emerald);">🏫 一鍵直開高醫官方原片（CWS 顯微鏡）：</span>
+          <a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W4847" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：93W4847">🏫 93W4847 Nasal epithelium ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7870" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：H7870">🏫 H7870 Epiglottis ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NO-7-a" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：NO-7-a">🏫 NO-7-a Larynx ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7855" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：H7855">🏫 H7855 Vocal cord ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W4875" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：93W4875">🏫 93W4875 Trachea & Esophagus ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=A-1-d" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：A-1-d">🏫 A-1-d Trachea & Esophagus ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NO-5-a" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：NO-5-a">🏫 NO-5-a Trachea ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W6912" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：93W6912">🏫 93W6912 Bronchus ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho216e" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：Ho216e">🏫 Ho216e Lung (AZAN) ↗</a><a class="slide-code-pill kmu-pill" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7746" target="_blank" rel="noopener" title="於新分頁開啟高醫 CWS 官方顯微鏡：H7746">🏫 H7746 Lung (H&E) ↗</a>
+        </div>
+      </div>
+
+      <div class="dtree-grid">
+        
+        <article class="dtree-card accent-cyan" data-searchable>
+          <div class="dtree-head">
+            <h3>🌳 決策樹 C：上呼吸道三劍客（Nasal cavity / Epiglottis / Larynx & Vocal cord）</h3>
+            <span class="badge b-cyan">93W4847 / H7870 / NO-7-a / H7855</span>
+          </div>
+          <pre class="dtree-pre">上呼吸道切片（無肺泡海綿網）
+ ├── 見左右對稱鼻中膈（Nasal septum）＋捲曲鼻甲（Conchae）＋旁鼻竇空腔
+ │     └──▶<span class="dt-ans"> Nasal cavity（93W4847）<span class="dt-warn">※筆記防誤判：大空隙裂痕是「染色被沖掉(裂)」</span></span>
+ │           ├─ 一般呼吸區：PsCCE（有杯狀細胞）
+ │           └─ 鼻腔上半部（較厚）：<span class="dt-warn">※筆記「*Lack goblet cell 鼻腔上半部」──▶</span><span class="dt-ans"> Olfactory mucosa / Olfactory epithelium</span>
+ │                └─ 下接 Lamina propria 必認：Olfactory gland（漿液腺）、Olfactory nerves（神經束）
+ │
+ ├── 單片細長舌頭／迴力鏢狀，正中央貫穿一整條深染<span class="dt-key">【Elastic cartilage (EC)】</span>
+ │     └──▶<span class="dt-ans"> Epiglottis（H7870）</span>
+ │           ├─ 舌面（口腔側）：Stratified squamous epithelium (SSE)
+ │           ├─ 喉面（氣道側）：Pseudostratified columnar ciliated epithelium (PsCCE)（<span class="dt-warn">★筆記紅星：Goblet cell！）</span>
+ │           └─ 中間結締組織：Lamina propria ＋ Mixed gland
+ │
+ └── 上下兩片嘴唇狀皺褶夾一個深凹口袋（Ventricle），下方塞滿超厚粉紅骨骼肌
+       └──▶<span class="dt-ans"> Larynx / Vocal cord（NO-7-a / H7855）</span>
+             ├─ 上方假聲帶（False vocal cord）：PsCCE ＋ 腺體 ＋ Lymphatic tissue
+             ├─ 中間凹腔 ──▶<span class="dt-ans"> Ventricle</span>
+             └─ 下方真聲帶 ──▶<span class="dt-ans"> Vocal fold（切換為 Stratified squamous epi.）</span>
+                  └─ 下方緻密彈性纖維 ──▶<span class="dt-ans"> Vocal ligament ＋ 深層橫紋骨骼肌 ──▶ Vocalis muscle</span></pre>
+        </article>
+        <article class="dtree-card accent-cyan" data-searchable>
+          <div class="dtree-head">
+            <h3>🌳 決策樹 D：氣管 Trachea vs. 支氣管 Bronchus</h3>
+            <span class="badge b-cyan">93W4875 / A-1-d / NO-5-a / 93W6912</span>
+          </div>
+          <pre class="dtree-pre">單一大型氣道橫切面（周圍無肺泡海綿網，內襯皆為 PsCCE＋Goblet cells＋Mixed glands）
+ ├── 完整<span class="dt-key">【C 形透明軟骨環（Hyaline cartilage）】</span>＋缺口平滑肌<span class="dt-key">【Trachealis muscle】</span>
+ │     <span class="dt-warn">※低倍秒認：常與 Esophagus（SSE）及 Carotid artery 同片出現！</span>
+ │     └──▶<span class="dt-ans"> Trachea（93W4875 / A-1-d / NO-5-a）</span>
+ │           <span class="dt-warn">※4 層：Mucosa（PsCCE＋厚 Basement membrane）→ Submucosa → Cartilage → Adventitia</span>
+ │
+ └── 軟骨已拆成一塊塊不連續的<span class="dt-key">【Cartilage plates】</span>圍成一圈
+       └──▶<span class="dt-ans"> Bronchus（93W6912）</span>
+             └─ 必認：Cartilage plate、PsCCE、Goblet cell、Smooth muscle、Mixed glands：
+                  ├─ 胞質淡白泡沫狀 ──▶<span class="dt-ans"> Mucus acinus (MA)</span>
+                  └─ 胞質深紫粉紅狀 ──▶<span class="dt-ans"> Serous acinus (SA)</span></pre>
+        </article>
+        <article class="dtree-card accent-cyan" data-searchable>
+          <div class="dtree-head">
+            <h3>🌳 決策樹 E：肺內氣道退化樹（Lung：Ho216e AZAN 藍紫 / H7746 H&E 粉紅）</h3>
+            <span class="badge b-cyan">p.48 紅虛線一路切到底</span>
+          </div>
+          <pre class="dtree-pre">肺實質內氣道管腔（滿視野蕾絲蜂巢肺泡，旁常伴行大血管 BV）
+ ├── <span class="dt-key">【第一刀：管壁裡還有 Cartilage plates 或 Glands（哪怕只剩一小塊）？】</span>
+ │     └── YES ──▶<span class="dt-ans"> Intrapulmonary Bronchus（肺內支氣管；PsCCE＋平滑肌環）</span>
+ │
+ └── <span class="dt-key">【NO：無軟骨、無腺體！已跨過 p.48 紅虛線】</span>──▶<span class="dt-ans"> 進入 Bronchiole 家族</span>
+       ├── <span class="dt-key">【第二刀：管壁上皮「完整連續封閉」還是「被肺泡打斷出現缺口」？】</span>
+       │     ├─ 管壁完整連續、波浪皺褶、外包發達平滑肌 ──▶<span class="dt-ans"> Bronchiole / 管徑更小單層柱立方 ──▶ Terminal bronchiole</span>
+       │     └─ 管壁「不連續」（Simple cuboidal 一段一段被肺泡開口切開）──▶<span class="dt-ans"> Respiratory bronchiole (RB)</span>
+       │
+       └── <span class="dt-key">【第三刀：已無立方上皮壁，只剩長條走廊或單顆氣囊】</span>
+             ├─ 長條通道，兩側全是肺泡開口、節點僅剩小平滑肌鈕扣 ──▶<span class="dt-ans"> Alveolar duct (AD)</span>
+             ├─ 數個肺泡共同匯聚之末端空間 ────────────────────────▶<span class="dt-ans"> Alveolar sac</span>
+             └─ 單顆極薄氣囊（扁平細長核＝<span class="dt-warn">★Summary 指定：Type I alveolar cell）──▶</span><span class="dt-ans"> Alveoli</span></pre>
+        </article>
+      </div>
+
+      <div class="card" data-searchable>
+        <div class="card-title">
+          <span>📋 講義 Summary 跑台必考名詞＆看片秒殺對照表</span>
+          <span class="badge b-emerald">開右上「👁️ 背誦遮罩」即可遮住英文盲測</span>
+        </div>
+        <div class="table-wrap">
+          <table class="pk-table">
+            <thead>
+              <tr>
+                <th style="width:22%;">器官與玻片編號</th>
+                <th style="width:48%;">Summary 必考英文名詞（遮罩盲測區）</th>
+                <th style="width:30%;">手寫筆記＆看片秒殺點</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W4847" target="_blank" rel="noopener" title="直開高醫原片 93W4847">93W4847↗</a> Nasal epithelium</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Olfactory epithelium, Olfactory mucosa, Lamina propria, Olfactory gland, Olfactory nerves</span></td>
+                <td>鼻腔上半部缺 Goblet cell；大裂隙是染色被沖掉</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NO-7-a" target="_blank" rel="noopener" title="直開高醫原片 NO-7-a">NO-7-a↗</a> Larynx / <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7855" target="_blank" rel="noopener" title="直開高醫原片 H7855">H7855↗</a> Vocal cord</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Vocal fold, Ventricle, Vocalis muscle, Vocal ligament, Pseudostratified columnar ciliated epithelium, Stratified squamous epithelium</span></td>
+                <td>認 Ventricle 凹槽；真聲帶為 SSE＋下方骨骼肌</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7870" target="_blank" rel="noopener" title="直開高醫原片 H7870">H7870↗</a> Epiglottis</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Mixed gland, Elastic cartilage, Lamina propria, Goblet cell, Pseudostratified columnar ciliated epithelium, Stratified squamous epithelium</span></td>
+                <td>中央貫穿 Elastic cartilage；喉面紅星 Goblet cell</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W4875" target="_blank" rel="noopener" title="直開高醫原片 93W4875">93W4875↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=A-1-d" target="_blank" rel="noopener" title="直開高醫原片 A-1-d">A-1-d↗</a>, <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=NO-5-a" target="_blank" rel="noopener" title="直開高醫原片 NO-5-a">NO-5-a↗</a> Trachea</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Mucosa, Submucosa, Cartilage, Adventitia, Trachealis muscle, Goblet cell, Basement membrane</span></td>
+                <td>C 形透明軟骨＋Trachealis muscle＋常鄰接食道</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=93W6912" target="_blank" rel="noopener" title="直開高醫原片 93W6912">93W6912↗</a> Bronchus</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Cartilage plate, Goblet cell, Smooth muscle (※p.66誤植Trachealis), Mucus acinus, Serous acinus, Pseudostratified columnar ciliated epithelium</span></td>
+                <td>不連續軟骨板＋MA 淡白 / SA 深染</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong><a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=Ho216e" target="_blank" rel="noopener" title="直開高醫原片 Ho216e">Ho216e↗</a> (AZAN), <a class="kmu-inline-code" href="https://anatomy.kmu.edu.tw/Vslide/viewer.html?s=H7746" target="_blank" rel="noopener" title="直開高醫原片 H7746">H7746↗</a> (H&E) Lung</strong></td>
+                <td><span class="recall" style="font-family:var(--font-mono);font-size:0.82rem;color:var(--cyan);font-weight:700;">Bronchus, Cartilage plate, Pseudostratified columnar ciliated epithelium, Bronchiole, Respiratory bronchiole, Alveolar duct, Alveolar sac, Alveoli, Type I alveolar cell</span></td>
+                <td>有無軟骨腺體切 Bronchus/Bronchiole；上皮不連續切 RB</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="trap-box" data-searchable>
+        <strong style="color:var(--rose);">⚠️ 跑台看圖＆E-learning 拼字防雷（必看！）：</strong>
+        <ul style="padding-left:18px;margin-top:6px;display:flex;flex-direction:column;gap:4px;">
+          <li><strong>⚠️ 講義 Summary 2 大勘誤提醒（p.66）：</strong>① <code>Epiglottis</code>（雙 t）在清單與 Summary 漏 t 寫成 Epiglotis，請記標準拼法；② <code>93W6912 Bronchus</code> 那列 Summary 誤植了 <code>Trachealis muscle</code>（氣管肌屬 Trachea；支氣管正確是 <code>Smooth muscle</code>）。</li><li><strong>呼吸 Summary 必記冷門詞：</strong>明確指定考 <code>Type I alveolar cell</code>（非 Type II），以及支氣管混合腺的 <code>Mucus acinus</code>（淡白）與 <code>Serous acinus</code>（深紫紅）！</li>
+        </ul>
+      </div>
     </section>
 
     <details class="exam-card" open>
